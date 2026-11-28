@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T09:28:42.579Z",
+    "generated_at": "2026-11-28T17:46:22.514Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,35 +27,56 @@
   "news": {
     "hormuz": [
       {
-        "title": "The 19+ best deals worth shopping from Target’s Black Friday sale",
-        "source": "NBC News",
-        "url": "https://www.nbcnews.com/select/shopping/target-black-friday-deals-2026-rcna611469",
-        "published": "2026-11-27T08:53:05Z",
+        "title": "Kyiv offers Black Sea ceasefire, as Putin expands Russia’s navy",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy",
+        "published": "2026-11-27T17:44:33Z",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Stocks rise and keep Wall Street on track to close out an erratic week with big gains",
+        "source": "Pittsburgh Post-Gazette",
+        "url": "https://www.post-gazette.com/business/personal-finance/stock-markets-today-november-27-2026-2KMWD23HNN7BAM2FQEDY3KOQKU/",
+        "published": "2026-11-27T17:42:59Z",
         "sentiment": "watch"
       },
       {
-        "title": "Iraq Delays Up to 30 Million Barrels of Crude Oil Shipments",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Delays-Up-to-30-Million-Barrels-of-Crude-Oil-Shipments.html",
-        "published": "2026-11-27T08:30:00Z",
+        "title": "Mecca pact allies condemn ‘heinous’ Houthi attacks on Saudi Arabia",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia",
+        "published": "2026-11-27T17:41:24Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Unlockt Brands Best of Korean Skincare Sets 8-Piece Set for $18 + free shipping w/ $35",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Unlockt-Brands-Best-of-Korean-Skincare-Sets-8-Piece-Set-for-18-free-shipping-w-35/22437894.html",
+        "published": "2026-11-27T17:35:23Z",
         "sentiment": "watch"
       },
       {
-        "title": "Brent to test $100 in coming days, says Mirae Asset Sharekhan; here's why",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/markets/news/brent-to-test-100-in-coming-days-says-mirae-asset-sharekhan-here-s-why-126112700506_1.html",
-        "published": "2026-11-27T08:00:21Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Thanksgiving Gas Prices Near Record High Despite Dramatic 60-Cent Drop, yet Drivers Still Face Holiday Sticker Shock",
-        "source": "Naturalnews.com",
-        "url": "https://www.naturalnews.com/2026-11-27-thanksgiving-gas-record-high-holiday-sticker-shock.html",
-        "published": "2026-11-27T06:00:00Z",
-        "sentiment": "watch"
+        "title": "U.S. strikes another merchant ship as its blockade of Iranian ports continues",
+        "source": "Yahoo Entertainment",
+        "url": "https://www.yahoo.com/news/us/articles/us-military-says-disabled-another-172316006.html",
+        "published": "2026-11-27T17:23:16Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
+        "published": "2026-11-27T15:37:27Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Baghdad Moves to Seize Control of Kurdish Oil and Borders",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Energy-General/Baghdad-Moves-to-Seize-Control-of-Kurdish-Oil-and-Borders.html",
+        "published": "2026-11-27T12:30:00Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Retired Rear Admiral: US 'Ignored The Lessons' From Ukraine's Battlefield",
         "source": "Radio Free Europe/ Radio Liberty",
@@ -75,20 +96,6 @@
         "source": "Skepticalscience.com",
         "url": "https://skepticalscience.com/new_research_2026_48.html",
         "published": "2026-11-26T06:23:21Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Taiwan Is the West Berlin of Our Time",
-        "source": "Freerepublic.com",
-        "url": "https://freerepublic.com/focus/f-news/4404180/posts",
-        "published": "2026-11-24T19:25:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Not an alliance, but a strategic web: How India and Japan are tightening the net on China",
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/defence/news/not-an-alliance-but-a-strategic-web-how-india-and-japan-are-tightening-the-net-on-china/articleshow/136105300.cms",
-        "published": "2026-11-23T14:04:21Z",
         "sentiment": "watch"
       }
     ],
