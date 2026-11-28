@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T17:46:22.514Z",
+    "generated_at": "2026-11-28T23:32:48.912Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,39 +27,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "Kyiv offers Black Sea ceasefire, as Putin expands Russia’s navy",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy",
-        "published": "2026-11-27T17:44:33Z",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Stocks rise and keep Wall Street on track to close out an erratic week with big gains",
-        "source": "Pittsburgh Post-Gazette",
-        "url": "https://www.post-gazette.com/business/personal-finance/stock-markets-today-november-27-2026-2KMWD23HNN7BAM2FQEDY3KOQKU/",
-        "published": "2026-11-27T17:42:59Z",
+        "title": "Black Friday delivers some of the year's lowest prices",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/deals/black-friday-sales",
+        "published": "2026-11-27T23:30:03Z",
         "sentiment": "watch"
       },
       {
-        "title": "Mecca pact allies condemn ‘heinous’ Houthi attacks on Saudi Arabia",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia",
-        "published": "2026-11-27T17:41:24Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Unlockt Brands Best of Korean Skincare Sets 8-Piece Set for $18 + free shipping w/ $35",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Unlockt-Brands-Best-of-Korean-Skincare-Sets-8-Piece-Set-for-18-free-shipping-w-35/22437894.html",
-        "published": "2026-11-27T17:35:23Z",
+        "title": "iGarden K70 review: It climbs the walls, scrubs the waterline and runs for up to seven hours",
+        "source": "The Gadgeteer",
+        "url": "https://the-gadgeteer.com/2026/11/27/igarden-k70-review/",
+        "published": "2026-11-27T23:27:09Z",
         "sentiment": "watch"
       },
       {
-        "title": "U.S. strikes another merchant ship as its blockade of Iranian ports continues",
-        "source": "Yahoo Entertainment",
-        "url": "https://www.yahoo.com/news/us/articles/us-military-says-disabled-another-172316006.html",
-        "published": "2026-11-27T17:23:16Z",
+        "title": "Oil Swings with Rising ME Attacks in Focus",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/oil_swings_with_rising_me_attacks_in_focus-27-nov-2026-185191-article/",
+        "published": "2026-11-27T21:16:15Z",
         "sentiment": "danger"
+      },
+      {
+        "title": "Mecca pact nations condemn Houthi attacks, vow cooperation",
+        "source": "Free Malaysia Today",
+        "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/28/mecca-pact-nations-condemn-houthi-attacks-vow-cooperation",
+        "published": "2026-11-27T21:08:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Black Friday air fryer deals for every kind of cook",
+        "source": "Business Insider",
+        "url": "https://www.businessinsider.com/guides/deals/best-black-friday-air-fryer-deals-2026-11-27",
+        "published": "2026-11-27T20:25:57Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
