@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T03:57:33.576Z",
+    "generated_at": "2026-11-29T13:12:30.394Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Diteryy Magnetic Dry Erase Calendar & Planner Board Set for Fridge w/ Markers $5.99 + Free Shipping w/ Prime or on $35+",
+        "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation",
+        "published": "2026-11-28T12:56:53Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+        "source": "UN News",
+        "url": "https://news.un.org/en/story/2026/11/1168881",
+        "published": "2026-11-28T12:00:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "8-Inch ROCKY IronClad Steel Toe Waterproof Work Boot (Brown, 11) $35.00",
         "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20424363-diteryy-magnetic-dry-erase-calendar-planner-board-set-for-fridge-w-markers-5-99-free-shipping-w-prime-or-on-35",
-        "published": "2026-11-28T03:44:43Z",
+        "url": "https://slickdeals.net/f/20426496-8-inch-rocky-ironclad-steel-toe-waterproof-work-boot-brown-11-35-00",
+        "published": "2026-11-28T10:57:53Z",
         "sentiment": "watch"
       },
       {
-        "title": "Oil Prices Today: Brent Slips To $95 On Friday But Snaps Losing Streak With First Weekly Gain Of November",
-        "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508",
-        "published": "2026-11-28T03:03:33Z",
+        "title": "From boardrooms to battlefields, the rules are changing",
+        "source": "Livemint",
+        "url": "https://www.livemint.com/opinion/columns/jensen-huang-donald-trump-volodymyr-zelensky-nvidia-tariffs-russia-ukraine-war-11795846120687.html",
+        "published": "2026-11-28T10:33:15Z",
         "sentiment": "watch"
       },
       {
-        "title": "Strait Of Hormuz Latest: Iran Claims More Tankers Hit Mines As Traffic Plunges And Gulf Tensions Keep Rising",
-        "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/iran-claims-tankers-hit-mines-strait-hormuz-1879510",
-        "published": "2026-11-28T03:03:02Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "24-Pack 0.46-Oz LesserEvil Himalayan Gold Salt Organic Popcorn $4.48 w/ S&S + Free Shipping w/ Prime or on $35+",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20423478-24-pack-0-46-oz-lesserevil-himalayan-gold-salt-organic-popcorn-4-48-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-11-28T01:47:53Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "US military disables merchant ship accused of trying to evade Iran port blockade",
-        "source": "WISHTV.com",
-        "url": "https://www.wishtv.com/news/international/us-military-disables-merchant-ship-accused-of-trying-to-evade-iran-port-blockade/",
-        "published": "2026-11-27T23:36:17Z",
+        "title": "Festive & wedding season demand may push India's retail inflation higher, warns govt",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/festive-and-wedding-season-demand-may-push-indias-retail-inflation-higher-warns-finance-ministry/articleshow/136243149.cms",
+        "published": "2026-11-28T10:18:12Z",
         "sentiment": "danger"
       }
     ],
@@ -102,7 +102,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "red",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
