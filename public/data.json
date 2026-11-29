@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T13:12:30.394Z",
+    "generated_at": "2026-11-29T21:20:55.967Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,42 +27,63 @@
   "news": {
     "hormuz": [
       {
-        "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation",
-        "published": "2026-11-28T12:56:53Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-        "source": "UN News",
-        "url": "https://news.un.org/en/story/2026/11/1168881",
-        "published": "2026-11-28T12:00:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "8-Inch ROCKY IronClad Steel Toe Waterproof Work Boot (Brown, 11) $35.00",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20426496-8-inch-rocky-ironclad-steel-toe-waterproof-work-boot-brown-11-35-00",
-        "published": "2026-11-28T10:57:53Z",
+        "title": "Ailun Privacy Screen Protector for iPhone 18 Pro 6.3\" 3-Pack for $7 + free shipping w/ Prime",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Ailun-Privacy-Screen-Protector-for-iPhone-18-Pro-6-3-3-Pack-for-7-free-shipping-w-Prime/22444004.html",
+        "published": "2026-11-28T20:23:14Z",
         "sentiment": "watch"
       },
       {
-        "title": "From boardrooms to battlefields, the rules are changing",
-        "source": "Livemint",
-        "url": "https://www.livemint.com/opinion/columns/jensen-huang-donald-trump-volodymyr-zelensky-nvidia-tariffs-russia-ukraine-war-11795846120687.html",
-        "published": "2026-11-28T10:33:15Z",
+        "title": "HBADA Black Friday Sale",
+        "source": "Uncrate.com",
+        "url": "https://uncrate.com/hbada-black-friday-sale/",
+        "published": "2026-11-28T17:30:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Festive & wedding season demand may push India's retail inflation higher, warns govt",
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/business/india-business/festive-and-wedding-season-demand-may-push-indias-retail-inflation-higher-warns-finance-ministry/articleshow/136243149.cms",
-        "published": "2026-11-28T10:18:12Z",
-        "sentiment": "danger"
+        "title": "Fuel price retreat brings relief to drivers and central banks",
+        "source": "Economictimes.com",
+        "url": "https://m.economictimes.com/news/international/world-news/fuel-price-retreat-brings-relief-to-drivers-and-central-banks/articleshow/136252433.cms",
+        "published": "2026-11-28T17:24:40Z",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Jack Black Beard Lube Conditioning Shave for $15 + free shipping w/ Prime",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Jack-Black-Beard-Lube-Conditioning-Shave-for-15-free-shipping-w-Prime/22443700.html",
+        "published": "2026-11-28T16:42:18Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "GTA 6 Graphics Rendering: What We Know So Far",
+        "source": "Ben3d.ca",
+        "url": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+        "published": "2026-11-28T16:35:03Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Taiwan’s Fate: Off the Agenda but on the Table",
+        "source": "Fair Observer",
+        "url": "https://www.fairobserver.com/geopolitical-philosophy/taiwans-fate-off-the-agenda-but-on-the-table/",
+        "published": "2026-11-28T17:53:31Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Taiwan's ruling DPP loses Taipei mayoral race as KMT retains capital and New Taipei",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/taiwans-ruling-dpp-loses-taipei-mayoral-race-as-kmt-retains-capital-and-new-taipei/articleshow/136251227.cms",
+        "published": "2026-11-28T16:25:18Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "China tensions loom as Taiwan's ruling party loses bid to reclaim Taipei mayor's office",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/china-tensions-loom-as-taiwans-ruling-party-loses-bid-to-reclaim-taipei-mayors-office/articleshow/136249924.cms",
+        "published": "2026-11-28T15:46:54Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Taiwan votes in local elections to choose mayors, other leaders",
         "source": "Al Jazeera English",
@@ -76,33 +97,12 @@
         "url": "https://gcaptain.com/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
         "published": "2026-11-27T15:37:27Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "Baghdad Moves to Seize Control of Kurdish Oil and Borders",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/Baghdad-Moves-to-Seize-Control-of-Kurdish-Oil-and-Borders.html",
-        "published": "2026-11-27T12:30:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Retired Rear Admiral: US 'Ignored The Lessons' From Ukraine's Battlefield",
-        "source": "Radio Free Europe/ Radio Liberty",
-        "url": "https://www.rferl.org/a/retired-us-rear-admiral-mark-montgomery-sees-coordinated-challenge-from-russia-iran-and-their-allies/33906216.html",
-        "published": "2026-11-26T09:22:33Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Forget petrodollars, ‘chip-dollars’ show U.S. power now flows from tech dominance—but the new currency regime is ‘inherently riskier,’ analyst says",
-        "source": "Fortune",
-        "url": "https://fortune.com/2026/11/26/dollar-dominance-petrodollars-chipdollars-chip-trade-surplus-ai-boom-tech-stocks/",
-        "published": "2026-11-26T07:00:00Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
