@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T23:32:48.912Z",
+    "generated_at": "2026-11-29T03:57:33.576Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,42 +27,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Black Friday delivers some of the year's lowest prices",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/deals/black-friday-sales",
-        "published": "2026-11-27T23:30:03Z",
+        "title": "Diteryy Magnetic Dry Erase Calendar & Planner Board Set for Fridge w/ Markers $5.99 + Free Shipping w/ Prime or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20424363-diteryy-magnetic-dry-erase-calendar-planner-board-set-for-fridge-w-markers-5-99-free-shipping-w-prime-or-on-35",
+        "published": "2026-11-28T03:44:43Z",
         "sentiment": "watch"
       },
       {
-        "title": "iGarden K70 review: It climbs the walls, scrubs the waterline and runs for up to seven hours",
-        "source": "The Gadgeteer",
-        "url": "https://the-gadgeteer.com/2026/11/27/igarden-k70-review/",
-        "published": "2026-11-27T23:27:09Z",
+        "title": "Oil Prices Today: Brent Slips To $95 On Friday But Snaps Losing Streak With First Weekly Gain Of November",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508",
+        "published": "2026-11-28T03:03:33Z",
         "sentiment": "watch"
       },
       {
-        "title": "Oil Swings with Rising ME Attacks in Focus",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/oil_swings_with_rising_me_attacks_in_focus-27-nov-2026-185191-article/",
-        "published": "2026-11-27T21:16:15Z",
+        "title": "Strait Of Hormuz Latest: Iran Claims More Tankers Hit Mines As Traffic Plunges And Gulf Tensions Keep Rising",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/iran-claims-tankers-hit-mines-strait-hormuz-1879510",
+        "published": "2026-11-28T03:03:02Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "24-Pack 0.46-Oz LesserEvil Himalayan Gold Salt Organic Popcorn $4.48 w/ S&S + Free Shipping w/ Prime or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20423478-24-pack-0-46-oz-lesserevil-himalayan-gold-salt-organic-popcorn-4-48-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-11-28T01:47:53Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "US military disables merchant ship accused of trying to evade Iran port blockade",
+        "source": "WISHTV.com",
+        "url": "https://www.wishtv.com/news/international/us-military-disables-merchant-ship-accused-of-trying-to-evade-iran-port-blockade/",
+        "published": "2026-11-27T23:36:17Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "Mecca pact nations condemn Houthi attacks, vow cooperation",
-        "source": "Free Malaysia Today",
-        "url": "https://www.freemalaysiatoday.com/category/highlight/2026/11/28/mecca-pact-nations-condemn-houthi-attacks-vow-cooperation",
-        "published": "2026-11-27T21:08:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Black Friday air fryer deals for every kind of cook",
-        "source": "Business Insider",
-        "url": "https://www.businessinsider.com/guides/deals/best-black-friday-air-fryer-deals-2026-11-27",
-        "published": "2026-11-27T20:25:57Z",
-        "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Taiwan votes in local elections to choose mayors, other leaders",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders",
+        "published": "2026-11-28T02:05:27Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
         "source": "gcaptain.com",
@@ -89,13 +96,6 @@
         "source": "Fortune",
         "url": "https://fortune.com/2026/11/26/dollar-dominance-petrodollars-chipdollars-chip-trade-surplus-ai-boom-tech-stocks/",
         "published": "2026-11-26T07:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Skeptical Science New Research for Week #48 2026",
-        "source": "Skepticalscience.com",
-        "url": "https://skepticalscience.com/new_research_2026_48.html",
-        "published": "2026-11-26T06:23:21Z",
         "sentiment": "watch"
       }
     ],
