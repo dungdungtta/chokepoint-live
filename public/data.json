@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T13:19:13.156Z",
+    "generated_at": "2026-12-01T04:07:28.714Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,31 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Why the proposed India-West Asia-Europe trade route remains difficult to realise",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
-        "published": "2026-11-29T11:41:15Z",
+        "title": "Major OPEC+ members end meeting without disclosing 2027 production targets",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/markets/commodities/major-opec-members-end-meeting-without-disclosing-2027-production-targets/article71759575.ece",
+        "published": "2026-11-30T03:44:52Z",
         "sentiment": "watch"
       },
       {
-        "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-        "source": "NPR",
-        "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-        "published": "2026-11-29T11:29:44Z",
-        "sentiment": "danger"
+        "title": "Mitsui O.S.K. Lines Stock And Energy Shipping Plays As Freight Risks Stay Elevated",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/c222e705b1e603d4",
+        "published": "2026-11-30T03:29:04Z",
+        "sentiment": "watch"
       },
       {
-        "title": "Houthis threaten Saudi ports as coalition mounts response",
-        "source": "RTE",
-        "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/",
-        "published": "2026-11-29T11:06:33Z",
-        "sentiment": "danger"
+        "title": "‘The Gilded Age’ Stars Carrie Coon and Morgan Spector Break Down That Disastrous Presidential Dinner: ‘It’s Devastating for Her’",
+        "source": "Variety",
+        "url": "https://variety.com/2026/tv/news/carrie-coon-morgan-spector-gilded-age-dinner-1236960517/",
+        "published": "2026-11-30T03:01:00Z",
+        "sentiment": "watch"
       },
       {
-        "title": "As Trump, Xi and Putin met, India was more than a spectator",
-        "source": "Rt-english.com",
-        "url": "https://rt-english.com/india/649448-trump-xi-and-putin-shenzhen-india/",
-        "published": "2026-11-29T10:28:36Z",
+        "title": "US Military Blows Up Iranian Unmanned Surface Vessel Attempting to Lay Sea Mines in Strait of Hormuz (VIDEO)",
+        "source": "Thegatewaypundit.com",
+        "url": "https://www.thegatewaypundit.com/2026/11/us-military-blows-up-iranian-unmanned-surface-vessel/",
+        "published": "2026-11-30T02:40:12Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Tarte Maracuja Juicy Plumping Lip Oil (Various Colors) $9.50 w/ S&S",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20438421-tarte-maracuja-juicy-plumping-lip-oil-various-colors-9-50-w-s-s",
+        "published": "2026-11-30T02:39:11Z",
         "sentiment": "watch"
       }
     ],
