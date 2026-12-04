@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T09:58:27.086Z",
+    "generated_at": "2026-12-04T18:57:01.601Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,32 +27,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "How the courts could still sink Trump’s deep-sea mining plans",
-        "source": "Grist",
-        "url": "https://grist.org/oceans/courts-trump-deep-sea-mining-plans-minerals/",
-        "published": "2026-12-03T09:45:00Z",
+        "title": "“People Are Willing to Accept the Iranian Traffic System.”– Lloyd’s List Intelligence",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/",
+        "published": "2026-12-03T17:23:57Z",
         "sentiment": "watch"
       },
       {
-        "title": "Oil falls as investors weigh mounting supply against Gulf shipping attacks",
-        "source": "CNA",
-        "url": "https://www.channelnewsasia.com/business/oil-falls-investors-weigh-mounting-supply-against-gulf-shipping-attacks-6600926",
-        "published": "2026-12-03T09:19:16Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "The End of ‘Trumpism’ & the Promise of A Better Future",
-        "source": "Peoplesreview.com.np",
-        "url": "https://peoplesreview.com.np/2026/12/03/the-end-of-trumpism-the-promise-of-a-better-future/",
-        "published": "2026-12-03T08:45:00Z",
+        "title": "Amazon - SheaMoisture Amla Oil Hair Bonding Oil with Frizz Control, 3.3 oz $4.37",
+        "source": "Dealcatcher.com",
+        "url": "https://www.dealcatcher.com/deals/health-beauty/personal-care/sheamoisture-amla-oil-hair-bonding-oil-with-frizz-oz-491668",
+        "published": "2026-12-03T17:19:51Z",
         "sentiment": "watch"
       },
       {
-        "title": "Gold prices crash 21% since US-Iran war began: Why is safe-haven rally missing this time? Key factors explained",
-        "source": "Livemint",
-        "url": "https://www.livemint.com/money/personal-finance/gold-prices-crash-21-since-us-iran-war-began-why-is-safe-haven-rally-missing-this-time-key-factors-explained-11796280892914.html",
-        "published": "2026-12-03T08:19:07Z",
+        "title": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Energy-General/Why-US-Gasoline-Prices-Have-Plunged-by-Nearly-1-Per-Gallon.html",
+        "published": "2026-12-03T17:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high/",
+        "published": "2026-12-03T16:52:08Z",
         "sentiment": "danger"
+      },
+      {
+        "title": "6.8-Oz Urban Hydration Vanilla Everything Oil $2.95 + Free Shipping w/ Walmart+ or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20468301-6-8-oz-urban-hydration-vanilla-everything-oil-2-95-free-shipping-w-walmart-or-on-35",
+        "published": "2026-12-03T16:24:47Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
