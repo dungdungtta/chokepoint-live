@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T09:50:39.635Z",
+    "generated_at": "2026-12-05T18:43:27.853Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,35 +27,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Iran’s Revolutionary Guards Say Three Oil Tankers Hit Naval Mines in Strait of Hormuz",
+        "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
         "source": "gcaptain.com",
-        "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/",
-        "published": "2026-12-04T09:40:35Z",
+        "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+        "published": "2026-12-04T18:14:05Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Israeli opposition leader Eisenkot still working on forming government, and other Mideast news - Newsday",
+        "source": "Newsday",
+        "url": "https://www.newsday.com/news/nation/mideast-iran-saudi-yemen-israel-december-4-2026-m66888",
+        "published": "2026-12-04T17:03:46Z",
         "sentiment": "watch"
       },
       {
-        "title": "Twenty Indian sailors killed in ship attacks this year – envoy",
-        "source": "Rt-english.com",
-        "url": "https://rt-english.com/india/649681-indian-seafarers-shipping-attacks/",
-        "published": "2026-12-04T07:47:38Z",
-        "sentiment": "danger"
+        "title": "Countries again delay decision on global fee for shipping emissions",
+        "source": "KSAT San Antonio",
+        "url": "https://www.ksat.com/business/2026/12/04/countries-again-delay-decision-on-global-fee-for-shipping-emissions/",
+        "published": "2026-12-04T16:41:57Z",
+        "sentiment": "watch"
       },
       {
-        "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
-        "source": "Abcnews.com",
-        "url": "https://abcnews.com/Business/wireStory/iran-courts-neighbors-seeks-relief-us-blockade-sanctions-138656774",
-        "published": "2026-12-04T07:17:24Z",
-        "sentiment": "danger"
+        "title": "CSP Elite Baseball Development Podcast – Pinch Hit Friday #98: The Biggest Throwing Program Mistake",
+        "source": "Ericcressey.com",
+        "url": "https://ericcressey.com/csp-elite-baseball-development-podcast-pinch-hit-friday-98-biggest-throwing-program-mistake/",
+        "published": "2026-12-04T16:12:31Z",
+        "sentiment": "watch"
       },
       {
-        "title": "Saving dryer lint in an empty toilet paper roll: what is it for and why is it recommended",
-        "source": "Homedit.com",
-        "url": "https://www.homedit.com/saving-dryer-lint-in-an-empty-toilet-paper-roll-what-is-it-for-and-why-is-it-recommended-9g6a-m2/",
-        "published": "2026-12-04T07:00:35Z",
+        "title": "Nail Fungus Treatment Pen 3-Pack for $10 + free shipping w/ Prime",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Nail-Fungus-Treatment-Pen-3-Pack-for-10-free-shipping-w-Prime/22465017.html",
+        "published": "2026-12-04T16:04:10Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "I Was in Counterintelligence. The Nvidia Scandal Is a Nightmare.",
+        "source": "The Atlantic",
+        "url": "https://www.theatlantic.com/ideas/2026/12/we-wont-know-for-years-how-much-harm-jensen-huang-did/689650/?utm_source=feed",
+        "published": "2026-12-04T11:00:00Z",
+        "sentiment": "watch"
+      },
       {
         "title": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
         "source": "Fox News",
@@ -82,13 +96,6 @@
         "source": "VOA News",
         "url": "https://www.voanews.com/a/us-congratulates-taiwan-on-local-elections-rejects-interference-allegations-20261202/8230468.html",
         "published": "2026-12-02T20:18:28Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "US says Taiwan must be able to exercise its democracy free from Chinese intimidation",
-        "source": "CNA",
-        "url": "https://www.channelnewsasia.com/east-asia/us-taiwan-democracy-free-chinese-intimidation-6597661",
-        "published": "2026-12-02T01:16:59Z",
         "sentiment": "watch"
       }
     ],
