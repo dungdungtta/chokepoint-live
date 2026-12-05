@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T18:57:01.601Z",
+    "generated_at": "2026-12-05T01:42:10.608Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,42 +27,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "“People Are Willing to Accept the Iranian Traffic System.”– Lloyd’s List Intelligence",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/people-are-willing-to-accept-the-iranian-traffic-system-lloyds-list-intelligence/",
-        "published": "2026-12-03T17:23:57Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Amazon - SheaMoisture Amla Oil Hair Bonding Oil with Frizz Control, 3.3 oz $4.37",
-        "source": "Dealcatcher.com",
-        "url": "https://www.dealcatcher.com/deals/health-beauty/personal-care/sheamoisture-amla-oil-hair-bonding-oil-with-frizz-oz-491668",
-        "published": "2026-12-03T17:19:51Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
+        "title": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives",
         "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/Why-US-Gasoline-Prices-Have-Plunged-by-Nearly-1-Per-Gallon.html",
-        "published": "2026-12-03T17:00:00Z",
+        "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Is-Fighting-Over-Market-Share-Before-the-Glut-Even-Arrives.html",
+        "published": "2026-12-04T01:00:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high/",
-        "published": "2026-12-03T16:52:08Z",
-        "sentiment": "danger"
+        "title": "Washington’s Somaliland Calculation",
+        "source": "Hoover.org",
+        "url": "https://www.hoover.org/research/washingtons-somaliland-calculation",
+        "published": "2026-12-04T00:00:00Z",
+        "sentiment": "watch"
       },
       {
-        "title": "6.8-Oz Urban Hydration Vanilla Everything Oil $2.95 + Free Shipping w/ Walmart+ or on $35+",
+        "title": "I stopped babysitting candles because of these 3 scents from Pura",
+        "source": "New York Post",
+        "url": "https://nypost.com/shopping/pura-smart-fragrance-diffuser-review/",
+        "published": "2026-12-03T21:30:18Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "[NEW] $5.79 or $5.50 | Oil Eater Original 1 Gallon Cleaner, Degreaser at Amazon",
         "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20468301-6-8-oz-urban-hydration-vanilla-everything-oil-2-95-free-shipping-w-walmart-or-on-35",
-        "published": "2026-12-03T16:24:47Z",
+        "url": "https://slickdeals.net/f/20469753-new-5-79-or-5-50-oil-eater-original-1-gallon-cleaner-degreaser-at-amazon",
+        "published": "2026-12-03T20:50:46Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Amazon - Neutrogena Oil-Free Acne Face Wash with 2% Salicylic Acid, 4.2 oz $3.47",
+        "source": "Dealcatcher.com",
+        "url": "https://www.dealcatcher.com/deals/health-beauty/makeup-skincare/neutrogena-oil-free-acne-face-wash-with-salicylic-oz-491973",
+        "published": "2026-12-03T20:28:31Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Washington’s Somaliland Calculation",
+        "source": "Hoover.org",
+        "url": "https://www.hoover.org/research/washingtons-somaliland-calculation",
+        "published": "2026-12-04T00:00:00Z",
+        "sentiment": "watch"
+      },
       {
         "title": "The week that was in international affairs: Spain takes a Right-turn, Nato debates downing Russian missiles",
         "source": "The Times of India",
@@ -89,13 +96,6 @@
         "source": "Free Malaysia Today",
         "url": "https://www.freemalaysiatoday.com/category/world/2026/12/01/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
         "published": "2026-12-01T04:11:15Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "The Waters That End Empires",
-        "source": "The Intercept",
-        "url": "https://theintercept.com/2026/11/30/iran-strait-hormuz-maritime-chokepoint/",
-        "published": "2026-11-30T14:00:00Z",
         "sentiment": "watch"
       }
     ],
