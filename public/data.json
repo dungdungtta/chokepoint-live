@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T01:42:10.608Z",
+    "generated_at": "2026-12-05T09:50:39.635Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,42 +27,42 @@
   "news": {
     "hormuz": [
       {
-        "title": "OPEC+ Is Fighting Over Market Share Before the Glut Even Arrives",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Crude-Oil/OPEC-Is-Fighting-Over-Market-Share-Before-the-Glut-Even-Arrives.html",
-        "published": "2026-12-04T01:00:00Z",
+        "title": "Iran’s Revolutionary Guards Say Three Oil Tankers Hit Naval Mines in Strait of Hormuz",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/",
+        "published": "2026-12-04T09:40:35Z",
         "sentiment": "watch"
       },
       {
-        "title": "Washington’s Somaliland Calculation",
-        "source": "Hoover.org",
-        "url": "https://www.hoover.org/research/washingtons-somaliland-calculation",
-        "published": "2026-12-04T00:00:00Z",
-        "sentiment": "watch"
+        "title": "Twenty Indian sailors killed in ship attacks this year – envoy",
+        "source": "Rt-english.com",
+        "url": "https://rt-english.com/india/649681-indian-seafarers-shipping-attacks/",
+        "published": "2026-12-04T07:47:38Z",
+        "sentiment": "danger"
       },
       {
-        "title": "I stopped babysitting candles because of these 3 scents from Pura",
-        "source": "New York Post",
-        "url": "https://nypost.com/shopping/pura-smart-fragrance-diffuser-review/",
-        "published": "2026-12-03T21:30:18Z",
-        "sentiment": "watch"
+        "title": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+        "source": "Abcnews.com",
+        "url": "https://abcnews.com/Business/wireStory/iran-courts-neighbors-seeks-relief-us-blockade-sanctions-138656774",
+        "published": "2026-12-04T07:17:24Z",
+        "sentiment": "danger"
       },
       {
-        "title": "[NEW] $5.79 or $5.50 | Oil Eater Original 1 Gallon Cleaner, Degreaser at Amazon",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20469753-new-5-79-or-5-50-oil-eater-original-1-gallon-cleaner-degreaser-at-amazon",
-        "published": "2026-12-03T20:50:46Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Amazon - Neutrogena Oil-Free Acne Face Wash with 2% Salicylic Acid, 4.2 oz $3.47",
-        "source": "Dealcatcher.com",
-        "url": "https://www.dealcatcher.com/deals/health-beauty/makeup-skincare/neutrogena-oil-free-acne-face-wash-with-salicylic-oz-491973",
-        "published": "2026-12-03T20:28:31Z",
+        "title": "Saving dryer lint in an empty toilet paper roll: what is it for and why is it recommended",
+        "source": "Homedit.com",
+        "url": "https://www.homedit.com/saving-dryer-lint-in-an-empty-toilet-paper-roll-what-is-it-for-and-why-is-it-recommended-9g6a-m2/",
+        "published": "2026-12-04T07:00:35Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/politics/chinas-space-weapon-test-raises-stakes-taiwan-crisis-former-us-arms-control-official-warns",
+        "published": "2026-12-04T02:41:25Z",
+        "sentiment": "danger"
+      },
       {
         "title": "Washington’s Somaliland Calculation",
         "source": "Hoover.org",
@@ -90,20 +90,13 @@
         "url": "https://www.channelnewsasia.com/east-asia/us-taiwan-democracy-free-chinese-intimidation-6597661",
         "published": "2026-12-02T01:16:59Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "China hosts Taiwan’s opposition, repeats call for ‘reunification’",
-        "source": "Free Malaysia Today",
-        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/01/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
-        "published": "2026-12-01T04:11:15Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
     "hormuz": "amber",
-    "taiwan": "yellow",
+    "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
     "panama": "yellow",
