@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T17:24:51.834Z",
+    "generated_at": "2026-12-06T23:34:57.542Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Hormuz for uranium? UN chief floats deal as Iran-US war takes economic toll",
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/world/middle-east/hormuz-for-uranium-un-chief-floats-deal-as-iran-us-war-takes-economic-toll/articleshow/136484875.cms",
-        "published": "2026-12-05T15:58:07Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Indian-flagged oil tanker targeted in projectile attack near UAE’s Fujairah: Sonowal",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/news/indian-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujairah-sonowal/article71781140.ece",
-        "published": "2026-12-05T15:35:30Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+        "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
         "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat",
-        "published": "2026-12-05T14:15:48Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Key Ingredient for Canada Pipelines Climbs",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/key_ingredient_for_canada_pipelines_climbs-05-dec-2026-185244-article/",
-        "published": "2026-12-05T12:00:00Z",
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+        "published": "2026-12-05T23:34:18Z",
         "sentiment": "watch"
       },
       {
-        "title": "Book review Smil “How the world really works”",
-        "source": "Energyskeptic.com",
-        "url": "https://energyskeptic.com/2026/book-review-smil-how-the-world-really-works/",
-        "published": "2026-12-05T11:45:07Z",
+        "title": "6-Oz OGX Argan Oil of Morocco Curl-Defining Styling Cream $5.83 w/ S&S + Free Shipping w/ Prime or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20483085-6-oz-ogx-argan-oil-of-morocco-curl-defining-styling-cream-5-83-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-05T22:49:01Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Iran claims five oil tankers explode, catch fire in Strait of Hormuz during crude transfers",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-five-oil-tankers-explode-catch-fire-in-strait-of-hormuz-during-crude-transfers/articleshow/136489480.cms",
+        "published": "2026-12-05T22:11:52Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
+        "source": "Dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16347925/US-Iran-fighter-jet-Strait-Hormuz.html",
+        "published": "2026-12-05T22:06:46Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "1975 Honda CB360T at No Reserve",
+        "source": "Bringatrailer.com",
+        "url": "https://bringatrailer.com/listing/1975-honda-cb360t-21/",
+        "published": "2026-12-05T21:30:06Z",
         "sentiment": "watch"
       }
     ],
@@ -102,7 +102,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
+    "hormuz": "amber",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
