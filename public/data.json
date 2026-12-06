@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T18:43:27.853Z",
+    "generated_at": "2026-12-06T00:37:21.989Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
-        "published": "2026-12-04T18:14:05Z",
+        "title": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/economy/2026/12/04/oil-prices-drop-as-u-s-production-makes-up-for-strait-of-hormuz-shortages/",
+        "published": "2026-12-04T23:40:45Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Iran Calls for Unified Middle Eastern Currency",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/middle-east/2026/12/04/iran-calls-for-unified-middle-eastern-currency/",
+        "published": "2026-12-04T23:06:08Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "OECD Lifts Global Growth Forecast, but Warns Buffers Are Wearing Thin",
+        "source": "WWD",
+        "url": "https://wwd.com/sourcing-journal/trade/oecd-growth-forecast-outlook-2027-1239481798/",
+        "published": "2026-12-04T22:25:21Z",
         "sentiment": "danger"
       },
       {
-        "title": "Israeli opposition leader Eisenkot still working on forming government, and other Mideast news - Newsday",
-        "source": "Newsday",
-        "url": "https://www.newsday.com/news/nation/mideast-iran-saudi-yemen-israel-december-4-2026-m66888",
-        "published": "2026-12-04T17:03:46Z",
+        "title": "1963 Dodge 330 Ram Charger 426 Lightweight Two-Door Sedan",
+        "source": "Bringatrailer.com",
+        "url": "https://bringatrailer.com/listing/1963-dodge-330-6/",
+        "published": "2026-12-04T21:30:06Z",
         "sentiment": "watch"
       },
       {
-        "title": "Countries again delay decision on global fee for shipping emissions",
-        "source": "KSAT San Antonio",
-        "url": "https://www.ksat.com/business/2026/12/04/countries-again-delay-decision-on-global-fee-for-shipping-emissions/",
-        "published": "2026-12-04T16:41:57Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "CSP Elite Baseball Development Podcast – Pinch Hit Friday #98: The Biggest Throwing Program Mistake",
-        "source": "Ericcressey.com",
-        "url": "https://ericcressey.com/csp-elite-baseball-development-podcast-pinch-hit-friday-98-biggest-throwing-program-mistake/",
-        "published": "2026-12-04T16:12:31Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Nail Fungus Treatment Pen 3-Pack for $10 + free shipping w/ Prime",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Nail-Fungus-Treatment-Pen-3-Pack-for-10-free-shipping-w-Prime/22465017.html",
-        "published": "2026-12-04T16:04:10Z",
+        "title": "U.S. Forces Destroy Second IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/politics/2026/12/04/u-s-forces-destroy-second-irgc-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz/",
+        "published": "2026-12-04T21:29:13Z",
         "sentiment": "watch"
       }
     ],
