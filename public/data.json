@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T00:37:21.989Z",
+    "generated_at": "2026-12-06T08:16:21.152Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
-        "source": "Breitbart News",
-        "url": "https://www.breitbart.com/economy/2026/12/04/oil-prices-drop-as-u-s-production-makes-up-for-strait-of-hormuz-shortages/",
-        "published": "2026-12-04T23:40:45Z",
+        "title": "Trump confirms rescue of pilot after loss of US fighter jet",
+        "source": "The Punch",
+        "url": "https://punchng.com/trump-confirms-rescue-of-pilot-after-loss-of-us-fighter-jet/",
+        "published": "2026-12-05T06:51:56Z",
         "sentiment": "watch"
       },
       {
-        "title": "Iran Calls for Unified Middle Eastern Currency",
-        "source": "Breitbart News",
-        "url": "https://www.breitbart.com/middle-east/2026/12/04/iran-calls-for-unified-middle-eastern-currency/",
-        "published": "2026-12-04T23:06:08Z",
+        "title": "Oil Prices Fall More Than 2% as U.S. Crude Stockpiles Rise for Fourth Straight Week",
+        "source": "Naturalnews.com",
+        "url": "https://www.naturalnews.com/2026-12-05-us-crude-stockpiles-rise-fourth-straight-week.html",
+        "published": "2026-12-05T06:00:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "OECD Lifts Global Growth Forecast, but Warns Buffers Are Wearing Thin",
-        "source": "WWD",
-        "url": "https://wwd.com/sourcing-journal/trade/oecd-growth-forecast-outlook-2027-1239481798/",
-        "published": "2026-12-04T22:25:21Z",
+        "title": "Why is the Caspian Sea dying?",
+        "source": "Lifesciencesworld.com",
+        "url": "https://www.lifesciencesworld.com/why-is-the-caspian-sea-dying/",
+        "published": "2026-12-05T03:12:24Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Senate Democrats Move to Defund What Trump Calls “the Best Blockade in Naval History,” a Loss That Would Weaken America’s Hold on Global Oil",
+        "source": "Thegatewaypundit.com",
+        "url": "https://www.thegatewaypundit.com/2026/12/senate-democrats-move-defund-what-trump-calls-best/",
+        "published": "2026-12-05T02:20:40Z",
         "sentiment": "danger"
       },
       {
-        "title": "1963 Dodge 330 Ram Charger 426 Lightweight Two-Door Sedan",
-        "source": "Bringatrailer.com",
-        "url": "https://bringatrailer.com/listing/1963-dodge-330-6/",
-        "published": "2026-12-04T21:30:06Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "U.S. Forces Destroy Second IRGC Sea Drone Attempting to Lay Mines in Strait of Hormuz",
-        "source": "Breitbart News",
-        "url": "https://www.breitbart.com/politics/2026/12/04/u-s-forces-destroy-second-irgc-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz/",
-        "published": "2026-12-04T21:29:13Z",
+        "title": "Defence Secretary Wes Streeting signals support for Nato to shoot down Russian missiles and drones - as five are killed in blast at nuclear weapons research base",
+        "source": "Dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16346761/Defence-Secretary-Wes-Streeting-Nato-shoot-Russian-missiles-drones-five-killed-blast-nuclear-weapons-research-base.html",
+        "published": "2026-12-05T01:50:41Z",
         "sentiment": "watch"
       }
     ],
