@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T23:34:57.542Z",
+    "generated_at": "2026-12-07T04:40:47.991Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
-        "published": "2026-12-05T23:34:18Z",
+        "title": "Strait of Hormuz Status Today: Shipping Stays Near Standstill as US F-16 Goes Down and Hundreds of Ships Wait",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/strait-hormuz-shipping-crisis-us-iran-1879866",
+        "published": "2026-12-06T04:20:31Z",
         "sentiment": "watch"
       },
       {
-        "title": "6-Oz OGX Argan Oil of Morocco Curl-Defining Styling Cream $5.83 w/ S&S + Free Shipping w/ Prime or on $35+",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20483085-6-oz-ogx-argan-oil-of-morocco-curl-defining-styling-cream-5-83-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-05T22:49:01Z",
+        "title": "'Exceptionally dangerous' clock ticks as Trump courts disaster before Dem takeover: expert",
+        "source": "Raw Story",
+        "url": "https://www.rawstory.com/trump-iran-2678635577/",
+        "published": "2026-12-06T03:48:01Z",
         "sentiment": "watch"
       },
       {
-        "title": "Iran claims five oil tankers explode, catch fire in Strait of Hormuz during crude transfers",
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-claims-five-oil-tankers-explode-catch-fire-in-strait-of-hormuz-during-crude-transfers/articleshow/136489480.cms",
-        "published": "2026-12-05T22:11:52Z",
+        "title": "CIA director: By end of month, Iran will have no more oil revenue",
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/politics/national-security/cia-director-end-month-iran-will-no-oil-revenue-rcna613046",
+        "published": "2026-12-06T02:21:28Z",
         "sentiment": "watch"
       },
       {
-        "title": "US and Iran in war of words over who shot down F-16 fighter jet over the Strait of Hormuz",
-        "source": "Dailymail.com",
-        "url": "https://www.dailymail.com/news/article-16347925/US-Iran-fighter-jet-Strait-Hormuz.html",
-        "published": "2026-12-05T22:06:46Z",
-        "sentiment": "danger"
+        "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html",
+        "published": "2026-12-06T00:00:00Z",
+        "sentiment": "watch"
       },
       {
-        "title": "1975 Honda CB360T at No Reserve",
+        "title": "1979 Honda CB750F Super Sport at No Reserve",
         "source": "Bringatrailer.com",
-        "url": "https://bringatrailer.com/listing/1975-honda-cb360t-21/",
-        "published": "2026-12-05T21:30:06Z",
+        "url": "https://bringatrailer.com/listing/1979-honda-cb750f-super-sport-13/",
+        "published": "2026-12-05T23:35:05Z",
         "sentiment": "watch"
       }
     ],
