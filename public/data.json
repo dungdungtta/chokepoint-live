@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T16:23:54.687Z",
+    "generated_at": "2026-12-08T05:21:21.389Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
-        "published": "2026-12-06T16:00:00Z",
+        "title": "First Alert Kitchen Fire Extinguisher $12.99",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20489784-first-alert-kitchen-fire-extinguisher-12-99",
+        "published": "2026-12-07T04:34:55Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "India supertanker among vessels attacked off UAE over the weekend",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend/article71785682.ece",
+        "published": "2026-12-07T04:30:16Z",
         "sentiment": "danger"
       },
       {
-        "title": "Indian refiners likely to continue to procure crude from W Asia, South America in December",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/markets/commodities/indian-refiners-likely-to-continue-to-procure-crude-from-w-asia-s-america-in-december/article71784172.ece",
-        "published": "2026-12-06T14:53:42Z",
-        "sentiment": "watch"
+        "title": "U.S. Military Disables Tanker Attempting to Violate Iran Blockade — $35 Billion+ in Oil Exports Prevented",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/politics/2026/12/06/u-s-military-disables-tanker-attempting-violate-iran-blockade-35-billion-oil-exports-prevented/",
+        "published": "2026-12-07T02:59:28Z",
+        "sentiment": "danger"
       },
       {
-        "title": "Amazon - Amazon Grocery Organic Refined Coconut Oil, 30 Oz $4.88",
-        "source": "Dealcatcher.com",
-        "url": "https://www.dealcatcher.com/deals/grocery/pantry-staples/amazon-grocery-organic-refined-coconut-oz-495320",
-        "published": "2026-12-06T14:42:21Z",
-        "sentiment": "watch"
+        "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+        "published": "2026-12-07T02:47:29Z",
+        "sentiment": "danger"
       },
       {
-        "title": "Energy Edits Newsletter for December 6, 2026",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/newsletter/bl-energy/energy-edits-newsletter-for-december-6-2026/article71783707.ece",
-        "published": "2026-12-06T12:27:09Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Five oil tankers catch fire during covert Hormuz operation – Iran (VIDEO)",
-        "source": "Rt-english.com",
-        "url": "https://rt-english.com/news/649738-five-tankers-fire-hormuz/",
-        "published": "2026-12-06T12:20:31Z",
+        "title": "lumantir-bots added to PyPI",
+        "source": "Pypi.org",
+        "url": "https://pypi.org/project/lumantir-bots/",
+        "published": "2026-12-07T02:31:29Z",
         "sentiment": "watch"
       }
     ],
@@ -102,7 +102,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "red",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
