@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T05:21:21.389Z",
+    "generated_at": "2026-12-08T17:04:22.017Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "First Alert Kitchen Fire Extinguisher $12.99",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20489784-first-alert-kitchen-fire-extinguisher-12-99",
-        "published": "2026-12-07T04:34:55Z",
+        "title": "Why a Weaker OPEC Could Be Bad News for American Oil Producers",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Energy-General/Why-a-Weaker-OPEC-Could-Be-Bad-News-for-American-Oil-Producers.html",
+        "published": "2026-12-07T17:00:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "India supertanker among vessels attacked off UAE over the weekend",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend/article71785682.ece",
-        "published": "2026-12-07T04:30:16Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "U.S. Military Disables Tanker Attempting to Violate Iran Blockade — $35 Billion+ in Oil Exports Prevented",
+        "title": "Iranian Truckers Persist as Strike Enters Third Week and Inflation Keeps Rising",
         "source": "Breitbart News",
-        "url": "https://www.breitbart.com/politics/2026/12/06/u-s-military-disables-tanker-attempting-violate-iran-blockade-35-billion-oil-exports-prevented/",
-        "published": "2026-12-07T02:59:28Z",
+        "url": "https://www.breitbart.com/middle-east/2026/12/07/iranian-truckers-persist-as-strike-enters-third-week-inflation-keeps-rising/",
+        "published": "2026-12-07T16:42:49Z",
         "sentiment": "danger"
       },
       {
-        "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-        "published": "2026-12-07T02:47:29Z",
+        "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+        "published": "2026-12-07T16:24:41Z",
         "sentiment": "danger"
       },
       {
-        "title": "lumantir-bots added to PyPI",
-        "source": "Pypi.org",
-        "url": "https://pypi.org/project/lumantir-bots/",
-        "published": "2026-12-07T02:31:29Z",
+        "title": "Greece Invest Ahead: The new €20 billion investment roadmap and the sectors being prioritised",
+        "source": "Protothema.gr",
+        "url": "https://en.protothema.gr/2026/12/07/greece-invest-ahead-the-new-e20-billion-investment-roadmap-and-the-sectors-being-prioritised/",
+        "published": "2026-12-07T16:23:05Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/",
+        "published": "2026-12-07T16:20:25Z",
         "sentiment": "watch"
       }
     ],
@@ -102,7 +102,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
+    "hormuz": "amber",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
