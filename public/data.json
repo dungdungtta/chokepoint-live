@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T17:04:22.017Z",
+    "generated_at": "2026-12-09T02:40:28.958Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,39 +27,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "Why a Weaker OPEC Could Be Bad News for American Oil Producers",
+        "title": "Markets set to open higher as oil prices slip below $90",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/markets/markets-set-to-open-higher-as-oil-prices-slip-below-90/article71789875.ece",
+        "published": "2026-12-08T02:38:08Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
+        "source": "Economictimes.com",
+        "url": "https://m.economictimes.com/news/international/world-news/us-removes-8-iran-linked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping/articleshow/136545847.cms",
+        "published": "2026-12-08T02:21:28Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Libya’s Oil Revival Threatened by Spillover From the Ukraine War",
         "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/Why-a-Weaker-OPEC-Could-Be-Bad-News-for-American-Oil-Producers.html",
-        "published": "2026-12-07T17:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Iranian Truckers Persist as Strike Enters Third Week and Inflation Keeps Rising",
-        "source": "Breitbart News",
-        "url": "https://www.breitbart.com/middle-east/2026/12/07/iranian-truckers-persist-as-strike-enters-third-week-inflation-keeps-rising/",
-        "published": "2026-12-07T16:42:49Z",
+        "url": "https://oilprice.com/Geopolitics/Africa/Libyas-Oil-Revival-Threatened-by-Spillover-From-the-Ukraine-War.html",
+        "published": "2026-12-08T01:00:00Z",
         "sentiment": "danger"
       },
       {
-        "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
-        "published": "2026-12-07T16:24:41Z",
+        "title": "Qatar LNG Squeeze to Extend into 2029",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html",
+        "published": "2026-12-08T00:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Iran steps up attacks in the Strait of Hormuz — but CIA says Trump is waiting out desperate regime",
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/07/world-news/iran-steps-up-attacks-in-the-strait-of-hormuz-but-cia-says-trump-is-waiting-out-desperate-regime/",
+        "published": "2026-12-07T23:21:44Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "Greece Invest Ahead: The new €20 billion investment roadmap and the sectors being prioritised",
-        "source": "Protothema.gr",
-        "url": "https://en.protothema.gr/2026/12/07/greece-invest-ahead-the-new-e20-billion-investment-roadmap-and-the-sectors-being-prioritised/",
-        "published": "2026-12-07T16:23:05Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/",
-        "published": "2026-12-07T16:20:25Z",
-        "sentiment": "watch"
       }
     ],
     "taiwan": [
