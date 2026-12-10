@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T15:33:38.502Z",
+    "generated_at": "2026-12-10T05:58:00.712Z",
     "source": "direct",
     "ttl_seconds": 900
   },
   "indicators": {
     "brent": {
-      "price": 98.28,
-      "change_pct": -0.9,
-      "date": "2026-12-01",
+      "price": 101.36,
+      "change_pct": 6.5,
+      "date": "2026-12-08",
       "unit": "USD/bbl"
     },
     "freight": {
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "US issues new Iran-related sanctions",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/e6b98f29b86a0b09",
-        "published": "2026-12-08T15:19:11Z",
+        "title": "Gifts For The Man Who Has Everything",
+        "source": "Blessthisstuff.com",
+        "url": "https://www.blessthisstuff.com/stuff/living/misc-living/gifts-for-the-man-who-has-everything/",
+        "published": "2026-12-09T05:00:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Amazon - Vaseline Cocoa Radiant Body Gel Oil with Cocoa Butter, 12 oz $7.78",
-        "source": "Dealcatcher.com",
-        "url": "https://www.dealcatcher.com/deals/health-beauty/makeup-skincare/vaseline-cocoa-radiant-body-gel-oil-with-cocoa-oz-497355",
-        "published": "2026-12-08T15:05:19Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "India allows refiners to use China, Hong Kong vessels to import oil, gas",
+        "title": "Crude oil prices edge higher on reports of continued attacks on vessels, energy infra",
         "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece",
-        "published": "2026-12-08T15:02:12Z",
+        "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-edge-higher-on-reports-of-continued-attacks-on-vessels-energy-infra/article71794145.ece",
+        "published": "2026-12-09T04:25:10Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "13-Oz Ogx Anti-Breakage Keratin Oil Strengthening Conditioner w/ Argan Oil $4.03 w/ S&S + Free Shipping w/ Prime or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20501931-13-oz-ogx-anti-breakage-keratin-oil-strengthening-conditioner-w-argan-oil-4-03-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-09T03:45:20Z",
         "sentiment": "watch"
       },
       {
-        "title": "US bases a ‘source of insecurity’ for host nations – Iranian FM",
-        "source": "Rt-english.com",
-        "url": "https://rt-english.com/news/649811-iran-us-military-bases-middle-east-security/",
-        "published": "2026-12-08T14:32:40Z",
+        "title": "India lifts curbs on Chinese tankers for Gulf oil imports",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-lifts-curbs-on-chinese-tankers-for-gulf-oil-imports",
+        "published": "2026-12-09T03:22:44Z",
         "sentiment": "watch"
       },
       {
-        "title": "Bessent tightens noose around Iran by targeting shadow oil network - Fox Business",
-        "source": "Google News",
-        "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGQzWGxuZFFYLU55Z0ZUaHk0cUR2WXcydzFTQkptd1NxRHZlUGhmV3NnUW9oMTVBNE56UVVaZHhSN0ptS0hHSjJ0SXpSMlRBOFFvcFpCZXpHNTJmY0IyZmw3UEpJa01HeGY1NGVFbUgyVmhqWGs4QWI2dXByY3RXY29CczdINnlUMzAtajR4NGpVRVNCRnNsaVR0TDJ6RXNz0gGmAUFVX3lxTE14NXFESW1wVEtWMy1jdzJCT2poQW52czhxM3BSdHZYUS1sZmNNS2tUR25ZbHd2V1hrazZyWE1tSG5QaDhKS0ZybmRNZFpZSEc0ZGM4SWpwbG40Z1BzVnRGVlgtRUJXbW1UMGVSb196b2oyRWhyeVhkRDlkcUlTdUlkXzUxMi1CSjFyaWdUMnk1dDNaWnZVU0pIeFQ4X3ZoTzl1NlRwRlE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBSbpPoxH5u3kZPJdHFs9ie7PBr_hXgEt0twj8Jtke_3rPW9ZzLixMZJKvU0R9EJ7sKYWDke9xOPVw83bzBkY26WQ_-ThLK",
-        "published": "2026-12-08T14:30:00Z",
+        "title": "Select Accounts: 10-Oz 365 by Whole Foods Market Organic Hoisin Sauce $2.64 w/ S&S + Free Shipping w/ Prime or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20501775-select-accounts-10-oz-365-by-whole-foods-market-organic-hoisin-sauce-2-64-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-09T03:14:42Z",
         "sentiment": "watch"
       }
     ],
