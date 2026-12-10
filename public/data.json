@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T05:58:00.712Z",
+    "generated_at": "2026-12-10T22:25:00.951Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,42 +27,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Gifts For The Man Who Has Everything",
-        "source": "Blessthisstuff.com",
-        "url": "https://www.blessthisstuff.com/stuff/living/misc-living/gifts-for-the-man-who-has-everything/",
-        "published": "2026-12-09T05:00:00Z",
+        "title": "US push for regime change in Iran has backfired – ex-UK diplomat (VIDEO)",
+        "source": "Rt-english.com",
+        "url": "https://rt-english.com/news/649876-us-iran-regime-change-failure/",
+        "published": "2026-12-09T22:08:42Z",
         "sentiment": "watch"
       },
       {
-        "title": "Crude oil prices edge higher on reports of continued attacks on vessels, energy infra",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-edge-higher-on-reports-of-continued-attacks-on-vessels-energy-infra/article71794145.ece",
-        "published": "2026-12-09T04:25:10Z",
+        "title": "Iraq’s Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Iraqs-Pivot-Toward-Egypt-Could-Reshape-Middle-Eastern-Energy-Flows.html",
+        "published": "2026-12-09T21:00:00Z",
         "sentiment": "danger"
       },
       {
-        "title": "13-Oz Ogx Anti-Breakage Keratin Oil Strengthening Conditioner w/ Argan Oil $4.03 w/ S&S + Free Shipping w/ Prime or on $35+",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20501931-13-oz-ogx-anti-breakage-keratin-oil-strengthening-conditioner-w-argan-oil-4-03-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-09T03:45:20Z",
+        "title": "How I Learned To Stop Worrying About The Strategic Petroleum Reserve",
+        "source": "The Daily Caller",
+        "url": "https://dailycaller.com/2026/12/09/opinion-strategic-petroleum-reserve-david-blackmon/",
+        "published": "2026-12-09T20:28:27Z",
         "sentiment": "watch"
       },
       {
-        "title": "India lifts curbs on Chinese tankers for Gulf oil imports",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-lifts-curbs-on-chinese-tankers-for-gulf-oil-imports",
-        "published": "2026-12-09T03:22:44Z",
+        "title": "WorkPro 7-Piece Pliers Set for $14 + free shipping w/ $35",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Work-Pro-7-Piece-Pliers-Set-for-14-free-shipping-w-35/22482046.html",
+        "published": "2026-12-09T20:01:12Z",
         "sentiment": "watch"
       },
       {
-        "title": "Select Accounts: 10-Oz 365 by Whole Foods Market Organic Hoisin Sauce $2.64 w/ S&S + Free Shipping w/ Prime or on $35+",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20501775-select-accounts-10-oz-365-by-whole-foods-market-organic-hoisin-sauce-2-64-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-09T03:14:42Z",
+        "title": "Doug Casey on the Coming Collapse of Saudi Arabia—and What It Means for the Dollar",
+        "source": "Activistpost.com",
+        "url": "https://activistpost.com/doug-casey-on-the-coming-collapse-of-saudi-arabia-and-what-it-means-for-the-dollar/",
+        "published": "2026-12-09T20:00:00Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "China unveils swarm and strike drones at air show",
+        "source": "Free Malaysia Today",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/09/china-displays-swarm-and-strike-drones-at-air-show-as-rivals-assess-capabilities",
+        "published": "2026-12-09T07:03:00Z",
+        "sentiment": "danger"
+      },
       {
         "title": "Experts cast doubt on China's 'complete turnaround' with Australia - and how the country is woefully underprepared if conflict breaks out with the superpower",
         "source": "Dailymail.com",
@@ -89,13 +96,6 @@
         "source": "Hoover.org",
         "url": "https://www.hoover.org/research/washingtons-somaliland-calculation",
         "published": "2026-12-04T00:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "The week that was in international affairs: Spain takes a Right-turn, Nato debates downing Russian missiles",
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/toi-blogs/beyond-borders/the-week-that-was-in-international-affairs-spain-takes-a-right-turn-nato-debates-downing-russian-missiles/articleshow/136398911.cms",
-        "published": "2026-12-03T03:23:56Z",
         "sentiment": "watch"
       }
     ],
