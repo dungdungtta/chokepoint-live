@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T04:33:38.204Z",
+    "generated_at": "2026-12-12T20:11:34.218Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,42 +27,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+        "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
+        "published": "2026-12-11T19:21:07Z",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "IRGC Navy Chief Says Hormuz “Effectively Closed” as Tankers Are Hit Off the UAE and Inside the Strait",
+        "source": "Thegatewaypundit.com",
+        "url": "https://www.thegatewaypundit.com/2026/12/irgc-navy-chief-says-hormuz-effectively-closed-as/",
+        "published": "2026-12-11T19:00:45Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
         "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-        "published": "2026-12-11T04:27:10Z",
+        "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+        "published": "2026-12-11T18:52:51Z",
         "sentiment": "danger"
       },
       {
-        "title": "Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Standard-Chartered-Strategic-Stockpiling-Putting-a-Floor-Under-Oil-in-2027.html",
-        "published": "2026-12-11T01:00:00Z",
+        "title": "Goldman Sachs Reports Strong Recovery In Gulf Oil Shipments Amid Regional Conflict",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/532c102f7202b60e",
+        "published": "2026-12-11T17:55:10Z",
         "sentiment": "watch"
       },
       {
-        "title": "Navy defends US, European warships in Nigerian waters",
-        "source": "The Punch",
-        "url": "https://punchng.com/navy-defends-us-european-warships-in-nigerian-waters/",
-        "published": "2026-12-10T23:52:27Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "25+ last-minute gifts that don’t look like you left shopping until now",
-        "source": "NBC News",
-        "url": "https://www.nbcnews.com/select/shopping/best-last-minute-gifts-rcna613965",
-        "published": "2026-12-10T23:50:10Z",
+        "title": "Amazon - 160ml Ceramic Essential Oil Diffuser with Timer & 7-Color Light $21.16",
+        "source": "Dealcatcher.com",
+        "url": "https://www.dealcatcher.com/deals/household/tools/ceramic-essential-oil-diffuser-with-timer-light-503559",
+        "published": "2026-12-11T17:13:45Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "US House demands end to Iran war in fresh rebuke to Trump",
-        "source": "The Punch",
-        "url": "https://punchng.com/us-house-demands-end-to-iran-war-in-fresh-rebuke-to-trump/",
-        "published": "2026-12-10T23:12:09Z",
-        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "Links 12/11/2026",
+        "source": "Nakedcapitalism.com",
+        "url": "https://www.nakedcapitalism.com/2026/12/links-12-11-2026.html",
+        "published": "2026-12-11T11:55:33Z",
+        "sentiment": "watch"
+      },
       {
         "title": "China is 'beginning to erode' a 'decisive advantage' of the US military, experts say",
         "source": "Fox News",
@@ -90,19 +97,12 @@
         "url": "https://www.theatlantic.com/ideas/2026/12/we-wont-know-for-years-how-much-harm-jensen-huang-did/689650/?utm_source=feed",
         "published": "2026-12-04T11:00:00Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/politics/chinas-space-weapon-test-raises-stakes-taiwan-crisis-former-us-arms-control-official-warns",
-        "published": "2026-12-04T02:41:25Z",
-        "sentiment": "danger"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
+    "hormuz": "amber",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
