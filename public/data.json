@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T11:43:52.992Z",
+    "generated_at": "2026-12-12T04:33:38.204Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,35 +27,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Nifty breaks 4-day winning streak as US Fed’s hawkish outlook & IT sell-off weigh; Reliance, JSW Steel top losers",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/markets/nifty-breaks-4-day-winning-streak-as-us-feds-hawkish-outlook-it-sell-off-weigh-reliance-jsw-steel-top-losers/article71799361.ece",
-        "published": "2026-12-10T11:03:41Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "24-Oz Badia Lemon Pepper Seasoning $3.99 + Free Shipping w/ Prime or on $35+",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20508903-24-oz-badia-lemon-pepper-seasoning-3-99-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-10T10:14:31Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Japan deepens Middle East oil ties despite Iran war risks",
-        "source": "CNA",
-        "url": "https://www.channelnewsasia.com/business/japan-deepens-middle-east-oil-ties-despite-iran-war-risks-6689386",
-        "published": "2026-12-10T09:15:55Z",
+        "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+        "published": "2026-12-11T04:27:10Z",
         "sentiment": "danger"
       },
       {
-        "title": "A brief overview of the main incidents in industrial cybersecurity. Q3 2026",
-        "source": "Kaspersky.com",
-        "url": "https://ics-cert.kaspersky.com/publications/a-brief-overview-of-the-main-incidents-in-industrial-cybersecurity-q3-2026/",
-        "published": "2026-12-10T09:00:00Z",
+        "title": "Standard Chartered: Strategic Stockpiling Putting a Floor Under Oil in 2027",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Standard-Chartered-Strategic-Stockpiling-Putting-a-Floor-Under-Oil-in-2027.html",
+        "published": "2026-12-11T01:00:00Z",
         "sentiment": "watch"
+      },
+      {
+        "title": "Navy defends US, European warships in Nigerian waters",
+        "source": "The Punch",
+        "url": "https://punchng.com/navy-defends-us-european-warships-in-nigerian-waters/",
+        "published": "2026-12-10T23:52:27Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "25+ last-minute gifts that don’t look like you left shopping until now",
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/select/shopping/best-last-minute-gifts-rcna613965",
+        "published": "2026-12-10T23:50:10Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "US House demands end to Iran war in fresh rebuke to Trump",
+        "source": "The Punch",
+        "url": "https://punchng.com/us-house-demands-end-to-iran-war-in-fresh-rebuke-to-trump/",
+        "published": "2026-12-10T23:12:09Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "China is 'beginning to erode' a 'decisive advantage' of the US military, experts say",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/politics/china-beginning-erode-decisive-advantage-us-military-experts-say",
+        "published": "2026-12-10T14:43:14Z",
+        "sentiment": "watch"
+      },
       {
         "title": "China unveils swarm and strike drones at air show",
         "source": "Free Malaysia Today",
@@ -83,19 +97,12 @@
         "url": "https://www.foxnews.com/politics/chinas-space-weapon-test-raises-stakes-taiwan-crisis-former-us-arms-control-official-warns",
         "published": "2026-12-04T02:41:25Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "Washington’s Somaliland Calculation",
-        "source": "Hoover.org",
-        "url": "https://www.hoover.org/research/washingtons-somaliland-calculation",
-        "published": "2026-12-04T00:00:00Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "red",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
