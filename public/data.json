@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T20:11:34.218Z",
+    "generated_at": "2026-12-13T08:41:01.394Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/",
-        "published": "2026-12-11T19:21:07Z",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "IRGC Navy Chief Says Hormuz “Effectively Closed” as Tankers Are Hit Off the UAE and Inside the Strait",
-        "source": "Thegatewaypundit.com",
-        "url": "https://www.thegatewaypundit.com/2026/12/irgc-navy-chief-says-hormuz-effectively-closed-as/",
-        "published": "2026-12-11T19:00:45Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-        "published": "2026-12-11T18:52:51Z",
+        "title": "Oil prices fall as new Israeli government eases risk of unilateral Iran attack",
+        "source": "Haaretz",
+        "url": "https://www.haaretz.com/middle-east-news/2026-12-12/ty-article/oil-prices-fall-as-new-israeli-government-eases-risk-of-unilateral-iran-attack/000001a2-68a0-d54c-aff7-efb02daf0000",
+        "published": "2026-12-12T06:55:05Z",
         "sentiment": "danger"
       },
       {
-        "title": "Goldman Sachs Reports Strong Recovery In Gulf Oil Shipments Amid Regional Conflict",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/532c102f7202b60e",
-        "published": "2026-12-11T17:55:10Z",
+        "title": "In Paris, the treasures of a forgotten art collector are the event of the cultural season",
+        "source": "The Irish Times",
+        "url": "https://www.irishtimes.com/culture/art/2026/12/12/in-paris-the-treasures-of-a-forgotten-art-collector-are-the-event-of-the-cultural-season/",
+        "published": "2026-12-12T05:30:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Amazon - 160ml Ceramic Essential Oil Diffuser with Timer & 7-Color Light $21.16",
-        "source": "Dealcatcher.com",
-        "url": "https://www.dealcatcher.com/deals/household/tools/ceramic-essential-oil-diffuser-with-timer-light-503559",
-        "published": "2026-12-11T17:13:45Z",
+        "title": "Checkme BP2A Blood Pressure Monitor for $45 + free shipping",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Checkme-BP2-A-Blood-Pressure-Monitor-for-45-free-shipping/22489796.html",
+        "published": "2026-12-12T05:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Oil falls to lowest level since August amid US economy slowdown concerns",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/oil-falls-to-lowest-level-since-august-amid-us-economy-slowdown-concerns-126121200050_1.html",
+        "published": "2026-12-12T01:52:40Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Oil: Brent crude falls below $85 as prices post weekly losses of more than 6% amid Iran developments",
+        "source": "Protothema.gr",
+        "url": "https://en.protothema.gr/2026/12/12/oil-brent-crude-falls-below-85-as-prices-post-weekly-losses-of-more-than-6-amid-iran-developments/",
+        "published": "2026-12-12T00:17:22Z",
         "sentiment": "watch"
       }
     ],
