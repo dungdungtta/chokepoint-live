@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T08:41:01.394Z",
+    "generated_at": "2026-12-14T00:10:56.219Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,39 +27,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "Oil prices fall as new Israeli government eases risk of unilateral Iran attack",
-        "source": "Haaretz",
-        "url": "https://www.haaretz.com/middle-east-news/2026-12-12/ty-article/oil-prices-fall-as-new-israeli-government-eases-risk-of-unilateral-iran-attack/000001a2-68a0-d54c-aff7-efb02daf0000",
-        "published": "2026-12-12T06:55:05Z",
+        "title": "Dominican Republic baseball club owner who advised President Luis Abinader pleads guilty in drug case",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/outkick-sports/dominican-republic-baseball-club-owner-advised-president-luis-abinader-pleads-guilty-drug-case",
+        "published": "2026-12-12T17:42:39Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Rubio Previews Foreign Policy Priorities for 2027",
+        "source": "Thegatewaypundit.com",
+        "url": "https://www.thegatewaypundit.com/2026/12/rubio-previews-foreign-policy-priorities-2027/",
+        "published": "2026-12-12T17:00:58Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Iran’s Energy, Public Health Crises Deepen Amid Mounting US Economic Pressure",
+        "source": "Algemeiner",
+        "url": "https://www.algemeiner.com/2026/12/11/irans-energy-public-health-crises-deepen-amid-mounting-us-economic-pressure/",
+        "published": "2026-12-12T16:25:49Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Strait Of Hormuz Crisis: US Urges Shipowners To Send More Tankers As Attacks Rise And Traffic Stays Depressed",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/us-urges-oil-tankers-through-strait-hormuz-1880367",
+        "published": "2026-12-12T15:06:06Z",
         "sentiment": "danger"
       },
       {
-        "title": "In Paris, the treasures of a forgotten art collector are the event of the cultural season",
-        "source": "The Irish Times",
-        "url": "https://www.irishtimes.com/culture/art/2026/12/12/in-paris-the-treasures-of-a-forgotten-art-collector-are-the-event-of-the-cultural-season/",
-        "published": "2026-12-12T05:30:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Checkme BP2A Blood Pressure Monitor for $45 + free shipping",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Checkme-BP2-A-Blood-Pressure-Monitor-for-45-free-shipping/22489796.html",
-        "published": "2026-12-12T05:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Oil falls to lowest level since August amid US economy slowdown concerns",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/world-news/oil-falls-to-lowest-level-since-august-amid-us-economy-slowdown-concerns-126121200050_1.html",
-        "published": "2026-12-12T01:52:40Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Oil: Brent crude falls below $85 as prices post weekly losses of more than 6% amid Iran developments",
-        "source": "Protothema.gr",
-        "url": "https://en.protothema.gr/2026/12/12/oil-brent-crude-falls-below-85-as-prices-post-weekly-losses-of-more-than-6-amid-iran-developments/",
-        "published": "2026-12-12T00:17:22Z",
-        "sentiment": "watch"
+        "title": "Oil Prices Plunge To Lowest Since August As Netanyahu Ouster And House Iran War Vote Drain Risk Premium",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/oil-prices-fall-middle-east-tensions-ease-1880369",
+        "published": "2026-12-12T15:05:23Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
