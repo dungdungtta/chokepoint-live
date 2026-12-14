@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T00:10:56.219Z",
+    "generated_at": "2026-12-14T14:21:06.199Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,42 +27,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Dominican Republic baseball club owner who advised President Luis Abinader pleads guilty in drug case",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/outkick-sports/dominican-republic-baseball-club-owner-advised-president-luis-abinader-pleads-guilty-drug-case",
-        "published": "2026-12-12T17:42:39Z",
+        "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+        "published": "2026-12-13T13:40:54Z",
         "sentiment": "watch"
       },
       {
-        "title": "Rubio Previews Foreign Policy Priorities for 2027",
-        "source": "Thegatewaypundit.com",
-        "url": "https://www.thegatewaypundit.com/2026/12/rubio-previews-foreign-policy-priorities-2027/",
-        "published": "2026-12-12T17:00:58Z",
+        "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
+        "source": "Science Daily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
+        "published": "2026-12-13T13:10:55Z",
         "sentiment": "watch"
       },
       {
-        "title": "Iran’s Energy, Public Health Crises Deepen Amid Mounting US Economic Pressure",
-        "source": "Algemeiner",
-        "url": "https://www.algemeiner.com/2026/12/11/irans-energy-public-health-crises-deepen-amid-mounting-us-economic-pressure/",
-        "published": "2026-12-12T16:25:49Z",
+        "title": "Fidan urges Russia, Ukraine to back Türkiye’s Black Sea proposal",
+        "source": "Hurriyet Daily News",
+        "url": "https://www.hurriyetdailynews.com/fidan-urges-russia-ukraine-to-back-turkiyes-black-sea-proposal-230497",
+        "published": "2026-12-13T11:48:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Strait Of Hormuz Crisis: US Urges Shipowners To Send More Tankers As Attacks Rise And Traffic Stays Depressed",
-        "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/us-urges-oil-tankers-through-strait-hormuz-1880367",
-        "published": "2026-12-12T15:06:06Z",
-        "sentiment": "danger"
+        "title": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others",
+        "published": "2026-12-13T10:42:33Z",
+        "sentiment": "watch"
       },
       {
-        "title": "Oil Prices Plunge To Lowest Since August As Netanyahu Ouster And House Iran War Vote Drain Risk Premium",
-        "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/oil-prices-fall-middle-east-tensions-ease-1880369",
-        "published": "2026-12-12T15:05:23Z",
-        "sentiment": "danger"
+        "title": "Israelis hold rallies as police arrest anti-govt protesters in Tel Aviv",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/israelis-hold-rallies-as-police-arrest-anti-govt-protesters-in-tel-aviv-126121300367_1.html",
+        "published": "2026-12-13T09:10:20Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Gridlock Despite Bonhomie: 4 Things To Watch At The Trump-Xi G20 Summit",
+        "source": "Radio Free Europe/ Radio Liberty",
+        "url": "https://www.rferl.org/a/china-trump-us-xi-g20-summit-meeting/33917089.html",
+        "published": "2026-12-13T07:34:18Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Links 12/11/2026",
         "source": "Nakedcapitalism.com",
@@ -89,13 +96,6 @@
         "source": "Dailymail.com",
         "url": "https://www.dailymail.com/news/article-16325709/Experts-cast-doubt-Chinas-complete-turnaround-Australia-country-woefully-underprepared-conflict-breaks-superpower.html",
         "published": "2026-12-05T08:59:43Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "I Was in Counterintelligence. The Nvidia Scandal Is a Nightmare.",
-        "source": "The Atlantic",
-        "url": "https://www.theatlantic.com/ideas/2026/12/we-wont-know-for-years-how-much-harm-jensen-huang-did/689650/?utm_source=feed",
-        "published": "2026-12-04T11:00:00Z",
         "sentiment": "watch"
       }
     ],
