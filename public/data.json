@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T16:15:57.039Z",
+    "generated_at": "2026-12-16T23:13:02.996Z",
     "source": "direct",
     "ttl_seconds": 900
   },
   "indicators": {
     "brent": {
-      "price": 101.36,
-      "change_pct": 6.5,
-      "date": "2026-12-08",
+      "price": 83.33,
+      "change_pct": -1.1,
+      "date": "2026-12-15",
       "unit": "USD/bbl"
     },
     "freight": {
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Show HN: WorldStats Live – live statistics for 217 countries, official sources",
-        "source": "Worldstatslive.com",
-        "url": "https://worldstatslive.com/",
-        "published": "2026-12-15T15:36:33Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Strait Of Hormuz News Today: Qatari LNG Tanker Catches Fire As Wave Of Attacks Hits Ships In Vital Oil Route",
-        "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/qatari-lng-tanker-fire-strait-hormuz-attacks-1880555",
-        "published": "2026-12-15T15:33:58Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Iran Launches 'Blockade-Breaking' Campaign As US Keeps Pressure On Shipowners To Take 'More Risk'",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/geopolitical/iran-launches-blockade-breaking-campaign-us-keeps-pressure-shipowners",
-        "published": "2026-12-15T14:20:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "eBay Live Fragrance Auctions for $1 starts + shipping varies",
+        "title": "Body Restore Aromatherapy Shower Steamers 15-Pack for $19 + free shipping w/ Prime",
         "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/eBay-Live-Fragrance-Auctions-for-1-starts-shipping-varies/22505098.html",
-        "published": "2026-12-15T14:04:39Z",
+        "url": "https://www.dealnews.com/Body-Restore-Aromatherapy-Shower-Steamers-15-Pack-for-19-free-shipping-w-Prime/22505660.html",
+        "published": "2026-12-15T21:28:30Z",
         "sentiment": "watch"
       },
       {
-        "title": "1957 Ford Thunderbird",
-        "source": "Bringatrailer.com",
-        "url": "https://bringatrailer.com/listing/1957-ford-thunderbird-494/",
-        "published": "2026-12-15T13:25:16Z",
+        "title": "Oil Slides as Glut Fears Eclipse Tanker Attacks",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article/",
+        "published": "2026-12-15T20:55:01Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Russian Crude at Sea Hits Record 155 Million Barrels",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Russian-Crude-at-Sea-Hits-Record-155-Million-Barrels.html",
+        "published": "2026-12-15T20:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Amazon - Neutrogena Rapid Wrinkle Repair Retinol Face Oil, 1 oz $10.37",
+        "source": "Dealcatcher.com",
+        "url": "https://www.dealcatcher.com/deals/health-beauty/makeup-skincare/neutrogena-rapid-wrinkle-repair-retinol-face-oz-508466",
+        "published": "2026-12-15T19:26:24Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "The Antwerp Six’s Maverick Spirit Ran Through Art Antwerp’s Latest Edition",
+        "source": "Observer",
+        "url": "https://observer.com/2026/12/artists-galleries-art-antwerp-art-fair-sales-report/",
+        "published": "2026-12-15T18:54:23Z",
         "sentiment": "watch"
       }
     ],
