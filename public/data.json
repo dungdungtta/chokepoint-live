@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T11:37:25.891Z",
+    "generated_at": "2026-12-16T05:15:35.518Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -12,9 +12,9 @@
       "unit": "USD/bbl"
     },
     "freight": {
-      "freight_index": 195.6,
-      "change_pct": 2.8,
-      "date": "2026-10-01",
+      "freight_index": 194.9,
+      "change_pct": 0.4,
+      "date": "2026-11-01",
       "unit": "index (WPU30 proxy)"
     },
     "helium": {
@@ -27,42 +27,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Why has Iran struck Kuwait’s airbase again?",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
-        "published": "2026-12-14T10:38:50Z",
+        "title": "How War and Blockade will change Iran’s Oil Sales: Destination to Landing Port",
+        "source": "Juancole.com",
+        "url": "https://www.juancole.com/2026/12/blockade-destination-landing.html",
+        "published": "2026-12-15T05:04:54Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "WorkPro 322-Piece Mechanics Tool Set w/ Bag for $55 + free shipping",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/products/Work-Pro/Work-Pro-322-Piece-Mechanics-Tool-Set-w-Bag/572307.html",
+        "published": "2026-12-15T02:28:47Z",
         "sentiment": "watch"
       },
       {
-        "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
-        "published": "2026-12-14T10:30:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Analyst Looks Beyond Headline Crude Prices",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/analyst_looks_beyond_headline_crude_prices-14-dec-2026-185303-article/",
-        "published": "2026-12-14T10:29:44Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "A Gurgaon man paid Rs 19,568 for car repairs after Bharti AXA refused his accident claim over 20% NCB had offered; consumer commission orders refund with 9% interest and Rs 26,000 compensation",
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/city/gurgaon/a-gurgaon-man-paid-rs-19568-for-car-repairs-after-bharti-axa-refused-his-accident-claim-over-20-ncb-had-offered-consumer-commission-orders-refund-with-9-interest-and-rs-26000-compensation/articleshow/136723728.cms",
-        "published": "2026-12-14T10:16:45Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Weekly Climate and Energy News Roundup #718",
+        "title": "Another Neo-Colonialist Climate Tax Bites the Dust",
         "source": "Wattsupwiththat.com",
-        "url": "https://wattsupwiththat.com/2026/12/14/weekly-climate-and-energy-news-roundup-718/",
-        "published": "2026-12-14T10:00:00Z",
+        "url": "https://wattsupwiththat.com/2026/12/14/another-neo-colonialist-climate-tax-bites-the-dust/",
+        "published": "2026-12-15T02:00:00Z",
         "sentiment": "watch"
+      },
+      {
+        "title": "While preparing for government job exams, she discovered Korean skincare in 2015; years later, this Mizoram entrepreneur makes sunscreen with bamboo water and works with local farmers",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/life-style/people/while-preparing-for-government-job-exams-she-discovered-korean-skincare-in-2015-years-later-this-mizoram-entrepreneur-makes-sunscreen-with-bamboo-water-and-works-with-local-farmers/articleshow/136720551.cms",
+        "published": "2026-12-15T01:39:44Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Navy deploys 16 warships, UAVs to secure Nigerian waters",
+        "source": "The Punch",
+        "url": "https://punchng.com/navy-deploys-16-warships-uavs-to-secure-nigerian-waters/",
+        "published": "2026-12-15T00:08:01Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "Four Key Talking Points for Trump and Xi at the G20",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Geopolitics/Asia/Four-Key-Talking-Points-for-Trump-and-Xi-at-the-G20.html",
+        "published": "2026-12-14T15:00:00Z",
+        "sentiment": "watch"
+      },
       {
         "title": "What could go wrong in 2027? Here are eight risks to the global economy",
         "source": "Economictimes.com",
@@ -89,13 +96,6 @@
         "source": "Nakedcapitalism.com",
         "url": "https://www.nakedcapitalism.com/2026/12/links-12-11-2026.html",
         "published": "2026-12-11T11:55:33Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "China is 'beginning to erode' a 'decisive advantage' of the US military, experts say",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/politics/china-beginning-erode-decisive-advantage-us-military-experts-say",
-        "published": "2026-12-10T14:43:14Z",
         "sentiment": "watch"
       }
     ],
