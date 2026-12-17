@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T23:13:02.996Z",
+    "generated_at": "2026-12-17T03:18:53.218Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Body Restore Aromatherapy Shower Steamers 15-Pack for $19 + free shipping w/ Prime",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Body-Restore-Aromatherapy-Shower-Steamers-15-Pack-for-19-free-shipping-w-Prime/22505660.html",
-        "published": "2026-12-15T21:28:30Z",
+        "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/markets/news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-126121600101_1.html",
+        "published": "2026-12-16T03:06:05Z",
         "sentiment": "watch"
       },
       {
-        "title": "Oil Slides as Glut Fears Eclipse Tanker Attacks",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article/",
-        "published": "2026-12-15T20:55:01Z",
+        "title": "Oil prices bounce back from four-month low, but weak demand limits recovery",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-bounce-back-from-four-month-lows-but-weak-demand-limits-recovery/articleshow/136775882.cms",
+        "published": "2026-12-16T02:54:06Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Oil prices edge higher after unexpected decline in US stockpiles",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-after-unexpected-decline-in-us-stockpiles-126121600098_1.html",
+        "published": "2026-12-16T02:43:23Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Oil Price Today (December 16): Brent crude rises to $83, but near 4-month lows as supplies ease amid fresh attacks. Where are prices headed?",
+        "source": "Economictimes.com",
+        "url": "https://m.economictimes.com/markets/commodities/news/oil-price-today-december-16-brent-crude-rises-to-83-but-near-4-month-lows-as-supplies-ease-amid-fresh-attacks-where-are-prices-headed/articleshow/136775556.cms",
+        "published": "2026-12-16T02:15:07Z",
         "sentiment": "danger"
       },
       {
-        "title": "Russian Crude at Sea Hits Record 155 Million Barrels",
+        "title": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
         "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Russian-Crude-at-Sea-Hits-Record-155-Million-Barrels.html",
-        "published": "2026-12-15T20:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Amazon - Neutrogena Rapid Wrinkle Repair Retinol Face Oil, 1 oz $10.37",
-        "source": "Dealcatcher.com",
-        "url": "https://www.dealcatcher.com/deals/health-beauty/makeup-skincare/neutrogena-rapid-wrinkle-repair-retinol-face-oz-508466",
-        "published": "2026-12-15T19:26:24Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "The Antwerp Six’s Maverick Spirit Ran Through Art Antwerp’s Latest Edition",
-        "source": "Observer",
-        "url": "https://observer.com/2026/12/artists-galleries-art-antwerp-art-fair-sales-report/",
-        "published": "2026-12-15T18:54:23Z",
+        "url": "https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html",
+        "published": "2026-12-16T01:00:00Z",
         "sentiment": "watch"
       }
     ],
