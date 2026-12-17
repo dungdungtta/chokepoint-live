@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T16:50:58.227Z",
+    "generated_at": "2026-12-17T21:04:07.846Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,6 +27,27 @@
   "news": {
     "hormuz": [
       {
+        "title": "Mitsotakis from Brussels: We will seek more funding in the EU budget – EU-India agreement opens up a market of 1.5 billion people for Greek products",
+        "source": "Protothema.gr",
+        "url": "https://en.protothema.gr/2026/12/16/mitsotakis-from-brussels-we-will-seek-more-funding-in-the-eu-budget-eu-india-agreement-opens-up-a-market-of-1-5-billion-people-for-greek-products/",
+        "published": "2026-12-16T19:31:00Z",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Pentagon Plans to Send Troops to Guantanamo Bay to Conduct Training Exercises: Report",
+        "source": "Military.com",
+        "url": "https://www.military.com/pentagon-plans-to-send-troops-to-guantanamo-bay-to-conduct-training-exercises-report",
+        "published": "2026-12-16T18:07:44Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Metals/Commodities/Iron-Ore-Hits-a-Four-Year-Low-With-a-Bigger-Surplus-Coming-in-2027.html",
+        "published": "2026-12-16T17:30:00Z",
+        "sentiment": "watch"
+      },
+      {
         "title": "Oil and gas mergers and acquisitions surged in Canada in 2026, boosted by high crude prices, policy shifts",
         "source": "CBC News",
         "url": "https://www.cbc.ca/news/canada/calgary/oil-and-gas-mergers-and-acquisitions-surged-in-canada-in-2026-boosted-by-high-crude-prices-policy-shifts-9.7463827",
@@ -39,30 +60,16 @@
         "url": "https://www.nplusonemag.com/issue-55/reviews/children-of-a-lesser-god/",
         "published": "2026-12-16T15:19:27Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "USA, Mideast Oil States Discuss Unlocking Sanctioned Tankers",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/usa_mideast_oil_states_discuss_unlocking_sanctioned_tankers-16-dec-2026-185329-article/",
-        "published": "2026-12-16T15:08:50Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Hawks derailed US-Russia diesel deal – Lavrov",
-        "source": "Rt-english.com",
-        "url": "https://rt-english.com/news/650233-opponents-derailed-us-russia-diesel-deal-lavrov/",
-        "published": "2026-12-16T14:53:18Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
-        "source": "Breitbart News",
-        "url": "https://www.breitbart.com/middle-east/2026/12/16/saudis-slash-oil-production-amid-houthi-attacks-and-hormuz-threats/",
-        "published": "2026-12-16T14:52:14Z",
-        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "Coffee Break: US Congressional Dems Already Disappointing on Multiple Fronts",
+        "source": "Nakedcapitalism.com",
+        "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
+        "published": "2026-12-16T19:00:34Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Futures Rise (Again) On Anthropic Buzz, Ignoring NYT's Latest Jensen Hit As Dollar Hits 20-Month High",
         "source": "Zerohedge.com",
@@ -90,19 +97,12 @@
         "url": "https://oilprice.com/Geopolitics/Asia/Four-Key-Talking-Points-for-Trump-and-Xi-at-the-G20.html",
         "published": "2026-12-14T15:00:00Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "What could go wrong in 2027? Here are eight risks to the global economy",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/news/economy/finance/what-could-go-wrong-in-2027-here-are-eight-risks-to-the-global-economy-openai-nvidia-lg-energy-solution-binance-jpmorgan-debt-crisis-usa-iran-war-impact-on-taiwan-china-conflict-taiwan-semiconductor-crisis-climate-change-indian-economy/articleshow/136716408.cms",
-        "published": "2026-12-14T08:18:31Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "yellow",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
