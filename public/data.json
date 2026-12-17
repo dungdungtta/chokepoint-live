@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T10:24:44.093Z",
+    "generated_at": "2026-12-17T16:50:58.227Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,42 +27,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/",
-        "published": "2026-12-16T10:14:09Z",
+        "title": "Oil and gas mergers and acquisitions surged in Canada in 2026, boosted by high crude prices, policy shifts",
+        "source": "CBC News",
+        "url": "https://www.cbc.ca/news/canada/calgary/oil-and-gas-mergers-and-acquisitions-surged-in-canada-in-2026-boosted-by-high-crude-prices-policy-shifts-9.7463827",
+        "published": "2026-12-16T16:29:24Z",
         "sentiment": "watch"
       },
       {
-        "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
-        "published": "2026-12-16T10:12:03Z",
+        "title": "Children of a Lesser God",
+        "source": "Nplusonemag.com",
+        "url": "https://www.nplusonemag.com/issue-55/reviews/children-of-a-lesser-god/",
+        "published": "2026-12-16T15:19:27Z",
         "sentiment": "watch"
       },
       {
-        "title": "To Stop Trump’s Corruption, Look No Further Than Latin America",
-        "source": "The American Prospect",
-        "url": "https://prospect.org/2026/12/16/to-stop-trumps-corruption-look-no-further-than-latin-america/",
-        "published": "2026-12-16T10:00:00Z",
+        "title": "USA, Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/usa_mideast_oil_states_discuss_unlocking_sanctioned_tankers-16-dec-2026-185329-article/",
+        "published": "2026-12-16T15:08:50Z",
         "sentiment": "watch"
       },
       {
-        "title": "Oil Rebounds After Tuesday’s Losses Amid Gulf Shipping Threats",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/9c3f63218aebafc3",
-        "published": "2026-12-16T09:19:06Z",
-        "sentiment": "danger"
+        "title": "Hawks derailed US-Russia diesel deal – Lavrov",
+        "source": "Rt-english.com",
+        "url": "https://rt-english.com/news/650233-opponents-derailed-us-russia-diesel-deal-lavrov/",
+        "published": "2026-12-16T14:53:18Z",
+        "sentiment": "watch"
       },
       {
-        "title": "Age of forever wars: Why global conflicts are becoming harder to conclude",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/world-news/the-age-of-forever-wars-why-global-conflicts-becoming-harder-to-conclude-126121600515_1.html",
-        "published": "2026-12-16T09:02:40Z",
+        "title": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/middle-east/2026/12/16/saudis-slash-oil-production-amid-houthi-attacks-and-hormuz-threats/",
+        "published": "2026-12-16T14:52:14Z",
         "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "Futures Rise (Again) On Anthropic Buzz, Ignoring NYT's Latest Jensen Hit As Dollar Hits 20-Month High",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/markets/futures-rise-again-anthropic-buzz-ignoring-nyts-latest-jensen-hit-dollar-hits-20-month-high",
+        "published": "2026-12-16T13:20:36Z",
+        "sentiment": "watch"
+      },
       {
         "title": "More US chips for China but little else on menu at Trump-Xi G20 dinner",
         "source": "ABC News (AU)",
@@ -90,20 +97,13 @@
         "url": "https://m.economictimes.com/news/economy/finance/what-could-go-wrong-in-2027-here-are-eight-risks-to-the-global-economy-openai-nvidia-lg-energy-solution-binance-jpmorgan-debt-crisis-usa-iran-war-impact-on-taiwan-china-conflict-taiwan-semiconductor-crisis-climate-change-indian-economy/articleshow/136716408.cms",
         "published": "2026-12-14T08:18:31Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "AI, crude oil, debt, and war: Eight risks for the global economy in 2027",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/world-news/ai-crude-oil-debt-and-war-eight-risks-for-the-global-economy-in-2027-126121400133_1.html",
-        "published": "2026-12-14T03:33:23Z",
-        "sentiment": "danger"
       }
     ],
     "malacca": []
   },
   "zones": {
     "hormuz": "amber",
-    "taiwan": "amber",
+    "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
     "panama": "yellow",
