@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T03:18:53.218Z",
+    "generated_at": "2026-12-17T10:24:44.093Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,42 +27,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/markets/news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-126121600101_1.html",
-        "published": "2026-12-16T03:06:05Z",
+        "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/",
+        "published": "2026-12-16T10:14:09Z",
         "sentiment": "watch"
       },
       {
-        "title": "Oil prices bounce back from four-month low, but weak demand limits recovery",
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-bounce-back-from-four-month-lows-but-weak-demand-limits-recovery/articleshow/136775882.cms",
-        "published": "2026-12-16T02:54:06Z",
+        "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+        "published": "2026-12-16T10:12:03Z",
         "sentiment": "watch"
       },
       {
-        "title": "Oil prices edge higher after unexpected decline in US stockpiles",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-after-unexpected-decline-in-us-stockpiles-126121600098_1.html",
-        "published": "2026-12-16T02:43:23Z",
+        "title": "To Stop Trump’s Corruption, Look No Further Than Latin America",
+        "source": "The American Prospect",
+        "url": "https://prospect.org/2026/12/16/to-stop-trumps-corruption-look-no-further-than-latin-america/",
+        "published": "2026-12-16T10:00:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Oil Price Today (December 16): Brent crude rises to $83, but near 4-month lows as supplies ease amid fresh attacks. Where are prices headed?",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/markets/commodities/news/oil-price-today-december-16-brent-crude-rises-to-83-but-near-4-month-lows-as-supplies-ease-amid-fresh-attacks-where-are-prices-headed/articleshow/136775556.cms",
-        "published": "2026-12-16T02:15:07Z",
+        "title": "Oil Rebounds After Tuesday’s Losses Amid Gulf Shipping Threats",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/9c3f63218aebafc3",
+        "published": "2026-12-16T09:19:06Z",
         "sentiment": "danger"
       },
       {
-        "title": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html",
-        "published": "2026-12-16T01:00:00Z",
-        "sentiment": "watch"
+        "title": "Age of forever wars: Why global conflicts are becoming harder to conclude",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/the-age-of-forever-wars-why-global-conflicts-becoming-harder-to-conclude-126121600515_1.html",
+        "published": "2026-12-16T09:02:40Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "More US chips for China but little else on menu at Trump-Xi G20 dinner",
+        "source": "ABC News (AU)",
+        "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
+        "published": "2026-12-16T07:13:41Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Futures Rise After Oracle Beat Masks $24 Billion Cash Bonfire, Nvidia Halts China Shipments",
         "source": "Zerohedge.com",
@@ -90,13 +97,6 @@
         "url": "https://www.business-standard.com/world-news/ai-crude-oil-debt-and-war-eight-risks-for-the-global-economy-in-2027-126121400133_1.html",
         "published": "2026-12-14T03:33:23Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "Gridlock Despite Bonhomie: 4 Things To Watch At The Trump-Xi G20 Summit",
-        "source": "Radio Free Europe/ Radio Liberty",
-        "url": "https://www.rferl.org/a/china-trump-us-xi-g20-summit-meeting/33917089.html",
-        "published": "2026-12-13T07:34:18Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
