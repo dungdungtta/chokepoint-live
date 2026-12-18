@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T00:40:02.932Z",
+    "generated_at": "2026-12-18T05:57:05.939Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,38 +27,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Four tankers burn near Hormuz in single afternoon – Iran (VIDEO)",
-        "source": "Rt-english.com",
-        "url": "https://rt-english.com/news/650258-iran-tankers-fire-hormuz/",
-        "published": "2026-12-17T00:36:41Z",
+        "title": "35 Last-Minute Gifts for The Women In Your Life That Show You’ve Been Paying Attention",
+        "source": "Primermagazine.com",
+        "url": "https://www.primermagazine.com/2026/spend/35-last-minute-gifts-for-the-women-in-your-life-that-show-youve-been-paying-attention",
+        "published": "2026-12-17T05:15:29Z",
         "sentiment": "watch"
       },
       {
-        "title": "Judicial interference, weak enforcement threaten Africa’s arbitration",
-        "source": "The Punch",
-        "url": "https://punchng.com/judicial-interference-weak-enforcement-threaten-africas-arbitration/",
-        "published": "2026-12-16T23:37:55Z",
+        "title": "Oil prices rise as tanker attacks in West Asia revive supply concerns",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-tanker-attacks-in-west-asia-revive-supply-concerns-126121700090_1.html",
+        "published": "2026-12-17T02:28:54Z",
         "sentiment": "danger"
       },
       {
-        "title": "Ampol Shares Tumble 8% As Viva Energy Refining Warning Sparks Fears For Australia's Other Remaining Refiner",
-        "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/ampol-shares-fall-viva-energy-refining-warning-1880718",
-        "published": "2026-12-16T23:34:20Z",
+        "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+        "source": "Economictimes.com",
+        "url": "https://m.economictimes.com/markets/commodities/news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns/articleshow/136806816.cms",
+        "published": "2026-12-17T02:03:15Z",
         "sentiment": "danger"
       },
       {
-        "title": "Viva Energy Shares Crash 15% After Geelong Refining Margin More Than Halves And Fuel Refiner Warns Of Loss",
-        "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/viva-energy-shares-geelong-refining-margins-fall-1880720",
-        "published": "2026-12-16T23:33:48Z",
-        "sentiment": "danger"
+        "title": "16-Oz Betty Crocker Reese's Peanut Butter Chip Brownie Mix $2.75 w/ S&S",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20543619-16-oz-betty-crocker-reese-s-peanut-butter-chip-brownie-mix-2-75-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-17T01:57:25Z",
+        "sentiment": "watch"
       },
       {
-        "title": "4-in-1 Himalayan Salt Lamp Essential Oil Diffuser for $23 + free shipping w/ Prime",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/4-in-1-Himalayan-Salt-Lamp-Essential-Oil-Diffuser-for-23-free-shipping-w-Prime/22509210.html",
-        "published": "2026-12-16T22:57:39Z",
+        "title": "A Tax Advisor's Email Led Computer History Museum Curators Past a Live WWII Bomb to 2,056 Abandoned Computers",
+        "source": "Lockergnome.com",
+        "url": "https://lockergnome.com/computer-history-museum-german-warehouse-lost-computers/",
+        "published": "2026-12-17T01:56:38Z",
         "sentiment": "watch"
       }
     ],
@@ -90,19 +90,12 @@
         "url": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments",
         "published": "2026-12-15T13:26:43Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "Four Key Talking Points for Trump and Xi at the G20",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Geopolitics/Asia/Four-Key-Talking-Points-for-Trump-and-Xi-at-the-G20.html",
-        "published": "2026-12-14T15:00:00Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
