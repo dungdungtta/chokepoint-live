@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T12:29:08.207Z",
+    "generated_at": "2026-12-18T17:51:02.914Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -27,42 +27,56 @@
   "news": {
     "hormuz": [
       {
-        "title": "Cable Snaps As BoE Shocks Markets With 5-4 Hold... Then Says It May Hike In February Anyway",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/markets/cable-snaps-boe-shocks-markets-5-4-hold-then-says-it-may-hike-february-anyway",
-        "published": "2026-12-17T12:20:34Z",
+        "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html",
+        "published": "2026-12-17T17:30:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Steelmaker Raises Bet on U.S. Oil Patch",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/77631253a6700407",
-        "published": "2026-12-17T12:02:03Z",
+        "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+        "published": "2026-12-17T16:37:34Z",
         "sentiment": "watch"
       },
       {
-        "title": "Current price of oil as of December 17, 2026",
-        "source": "Fortune",
-        "url": "https://fortune.com/article/price-of-oil-12-17-2026/",
-        "published": "2026-12-17T12:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Rivers boat mishap: Families bury final five victims, demand justice",
-        "source": "The Punch",
-        "url": "https://punchng.com/rivers-boat-mishap-families-bury-final-five-victims-demand-justice/",
-        "published": "2026-12-17T11:50:15Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Recovering Refinery Throughput to Boost Brent Demand",
+        "title": "Sanctioned Tanker Exits Hormuz With Transponders Switched On",
         "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/recovering_refinery_throughput_to_boost_brent_demand-17-dec-2026-185336-article/",
-        "published": "2026-12-17T11:27:25Z",
+        "url": "https://www.rigzone.com/news/wire/sanctioned_tanker_exits_hormuz_with_transponders_switched_on-17-dec-2026-185344-article/",
+        "published": "2026-12-17T16:28:01Z",
         "sentiment": "watch"
+      },
+      {
+        "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
+        "published": "2026-12-17T16:18:16Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Iran Expands Its Strikes Across the Gulf, but Is “Losing” Its Leverage in Negotiations: Markets Hold Firm, Oil Prices Stabilise",
+        "source": "Protothema.gr",
+        "url": "https://en.protothema.gr/2026/12/17/iran-expands-its-strikes-across-the-gulf-but-is-losing-its-leverage-in-negotiations-markets-hold-firm-oil-prices-stabilise/",
+        "published": "2026-12-17T16:05:00Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "Futures Surge On AI Deal Blitz Ahead Of Lutnick Grilling And Micron Earnings; BOE Surprises With Hold",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold",
+        "published": "2026-12-17T13:17:53Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner",
+        "source": "NBC News",
+        "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
+        "published": "2026-12-17T13:03:17Z",
+        "sentiment": "watch"
+      },
       {
         "title": "China's Liaoning aircraft carrier sets record with over two months of far-sea training",
         "source": "Economictimes.com",
@@ -76,26 +90,12 @@
         "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
         "published": "2026-12-16T19:00:34Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "Futures Rise (Again) On Anthropic Buzz, Ignoring NYT's Latest Jensen Hit As Dollar Hits 20-Month High",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/markets/futures-rise-again-anthropic-buzz-ignoring-nyts-latest-jensen-hit-dollar-hits-20-month-high",
-        "published": "2026-12-16T13:20:36Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "More US chips for China but little else on menu at Trump-Xi G20 dinner",
-        "source": "ABC News (AU)",
-        "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
-        "published": "2026-12-16T07:13:41Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "yellow",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
