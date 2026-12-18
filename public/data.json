@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T21:04:07.846Z",
+    "generated_at": "2026-12-18T00:40:02.932Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -18,47 +18,47 @@
       "unit": "index (WPU30 proxy)"
     },
     "helium": {
-      "price_index": 28.63,
-      "change_pct": 12.3,
-      "date": "2026-10-01",
+      "price_index": 28.43,
+      "change_pct": -0.7,
+      "date": "2026-11-01",
       "unit": "USD/MMBtu (EU nat-gas proxy)"
     }
   },
   "news": {
     "hormuz": [
       {
-        "title": "Mitsotakis from Brussels: We will seek more funding in the EU budget – EU-India agreement opens up a market of 1.5 billion people for Greek products",
-        "source": "Protothema.gr",
-        "url": "https://en.protothema.gr/2026/12/16/mitsotakis-from-brussels-we-will-seek-more-funding-in-the-eu-budget-eu-india-agreement-opens-up-a-market-of-1-5-billion-people-for-greek-products/",
-        "published": "2026-12-16T19:31:00Z",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Pentagon Plans to Send Troops to Guantanamo Bay to Conduct Training Exercises: Report",
-        "source": "Military.com",
-        "url": "https://www.military.com/pentagon-plans-to-send-troops-to-guantanamo-bay-to-conduct-training-exercises-report",
-        "published": "2026-12-16T18:07:44Z",
+        "title": "Four tankers burn near Hormuz in single afternoon – Iran (VIDEO)",
+        "source": "Rt-english.com",
+        "url": "https://rt-english.com/news/650258-iran-tankers-fire-hormuz/",
+        "published": "2026-12-17T00:36:41Z",
         "sentiment": "watch"
       },
       {
-        "title": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Metals/Commodities/Iron-Ore-Hits-a-Four-Year-Low-With-a-Bigger-Surplus-Coming-in-2027.html",
-        "published": "2026-12-16T17:30:00Z",
-        "sentiment": "watch"
+        "title": "Judicial interference, weak enforcement threaten Africa’s arbitration",
+        "source": "The Punch",
+        "url": "https://punchng.com/judicial-interference-weak-enforcement-threaten-africas-arbitration/",
+        "published": "2026-12-16T23:37:55Z",
+        "sentiment": "danger"
       },
       {
-        "title": "Oil and gas mergers and acquisitions surged in Canada in 2026, boosted by high crude prices, policy shifts",
-        "source": "CBC News",
-        "url": "https://www.cbc.ca/news/canada/calgary/oil-and-gas-mergers-and-acquisitions-surged-in-canada-in-2026-boosted-by-high-crude-prices-policy-shifts-9.7463827",
-        "published": "2026-12-16T16:29:24Z",
-        "sentiment": "watch"
+        "title": "Ampol Shares Tumble 8% As Viva Energy Refining Warning Sparks Fears For Australia's Other Remaining Refiner",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/ampol-shares-fall-viva-energy-refining-warning-1880718",
+        "published": "2026-12-16T23:34:20Z",
+        "sentiment": "danger"
       },
       {
-        "title": "Children of a Lesser God",
-        "source": "Nplusonemag.com",
-        "url": "https://www.nplusonemag.com/issue-55/reviews/children-of-a-lesser-god/",
-        "published": "2026-12-16T15:19:27Z",
+        "title": "Viva Energy Shares Crash 15% After Geelong Refining Margin More Than Halves And Fuel Refiner Warns Of Loss",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/viva-energy-shares-geelong-refining-margins-fall-1880720",
+        "published": "2026-12-16T23:33:48Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "4-in-1 Himalayan Salt Lamp Essential Oil Diffuser for $23 + free shipping w/ Prime",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/4-in-1-Himalayan-Salt-Lamp-Essential-Oil-Diffuser-for-23-free-shipping-w-Prime/22509210.html",
+        "published": "2026-12-16T22:57:39Z",
         "sentiment": "watch"
       }
     ],
@@ -102,7 +102,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "yellow",
+    "hormuz": "red",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
