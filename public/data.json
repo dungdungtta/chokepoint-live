@@ -1,14 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T17:51:02.914Z",
+    "generated_at": "2026-12-18T21:48:55.617Z",
     "source": "direct",
     "ttl_seconds": 900
   },
   "indicators": {
     "brent": {
-      "price": 83.33,
-      "change_pct": -1.1,
-      "date": "2026-12-15",
+      "price": null,
+      "change_pct": null,
       "unit": "USD/bbl"
     },
     "freight": {
@@ -27,42 +26,42 @@
   "news": {
     "hormuz": [
       {
-        "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html",
-        "published": "2026-12-17T17:30:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Iran Hits at Least Eight Oil Tankers in a Day",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
-        "published": "2026-12-17T16:37:34Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Sanctioned Tanker Exits Hormuz With Transponders Switched On",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/sanctioned_tanker_exits_hormuz_with_transponders_switched_on-17-dec-2026-185344-article/",
-        "published": "2026-12-17T16:28:01Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
-        "published": "2026-12-17T16:18:16Z",
+        "title": "2026 was supposed to be the year of declining coal use. Instead, it hit a record 8.9 billion metric tons because of the Iran war",
+        "source": "Fortune",
+        "url": "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/",
+        "published": "2026-12-17T21:09:38Z",
         "sentiment": "danger"
       },
       {
-        "title": "Iran Expands Its Strikes Across the Gulf, but Is “Losing” Its Leverage in Negotiations: Markets Hold Firm, Oil Prices Stabilise",
-        "source": "Protothema.gr",
-        "url": "https://en.protothema.gr/2026/12/17/iran-expands-its-strikes-across-the-gulf-but-is-losing-its-leverage-in-negotiations-markets-hold-firm-oil-prices-stabilise/",
-        "published": "2026-12-17T16:05:00Z",
+        "title": "Now New Zealand Is Telling Citizens To Stockpile Cash In Case AI-Assisted Cyberattacks Make It Impossible To Get Money Out Of The Banks",
+        "source": "Theeconomiccollapseblog.com",
+        "url": "http://theeconomiccollapseblog.com/now-new-zealand-is-telling-citizens-to-stockpile-cash-in-case-ai-assisted-cyberattacks-make-it-impossible-to-get-money-out-of-the-banks/",
+        "published": "2026-12-17T20:25:10Z",
         "sentiment": "danger"
+      },
+      {
+        "title": "Iran hits record eight oil tankers in the Strait of Hormuz as part of ‘new phase of management’",
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/17/world-news/iran-hits-record-eight-oil-tankers-in-the-strait-of-hormuz-as-part-of-new-phase-of-management/",
+        "published": "2026-12-17T20:14:04Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "For the first time, EVs outsell gas vehicles in China over one year",
+        "source": "CBC News",
+        "url": "https://www.cbc.ca/news/climate/what-on-earth-evs-china-9.7465108",
+        "published": "2026-12-17T19:00:00Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Japan drops controversial plan to alter strict nuclear weapons ban",
+        "source": "ABC News (AU)",
+        "url": "https://www.abc.net.au/news/2026-12-18/japan-shelves-plans-to-alter-nuclear-ban/107499178",
+        "published": "2026-12-17T19:28:12Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Futures Surge On AI Deal Blitz Ahead Of Lutnick Grilling And Micron Earnings; BOE Surprises With Hold",
         "source": "Zerohedge.com",
@@ -82,13 +81,6 @@
         "source": "Economictimes.com",
         "url": "https://m.economictimes.com/news/defence/chinas-liaoning-aircraft-carrier-sets-record-with-over-two-months-of-far-sea-training/articleshow/136820905.cms",
         "published": "2026-12-17T12:08:34Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Coffee Break: US Congressional Dems Already Disappointing on Multiple Fronts",
-        "source": "Nakedcapitalism.com",
-        "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
-        "published": "2026-12-16T19:00:34Z",
         "sentiment": "watch"
       }
     ],
