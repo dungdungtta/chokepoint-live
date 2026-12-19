@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T17:19:34.772Z",
+    "generated_at": "2026-12-19T20:27:29.587Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,31 @@
   "news": {
     "hormuz": [
       {
-        "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
-        "published": "2026-12-18T17:06:54Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Iran proves Trump wrong by hitting new record for shipping strikes: report",
-        "source": "Raw Story",
-        "url": "https://www.rawstory.com/strait-of-hormuz-trump-2678777108/",
-        "published": "2026-12-18T16:43:58Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Rohit Chopra: ‘We can no longer count on federal enforcement’ of consumer laws",
-        "source": "OCRegister",
-        "url": "https://www.ocregister.com/2026/12/18/rohit-chopra-we-can-no-longer-count-on-federal-enforcement-of-consumer-laws/",
-        "published": "2026-12-18T16:03:08Z",
+        "title": "Wright Says China Oil Deal Would Only Involve Private Business",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/wright_says_china_oil_deal_would_only_involve_private_business-18-dec-2026-185354-article/",
+        "published": "2026-12-18T20:00:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
+        "title": "The Question Man’s Uncomfortable Truths About the Future of Energy",
         "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
-        "published": "2026-12-18T16:00:00Z",
-        "sentiment": "danger"
+        "url": "https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html",
+        "published": "2026-12-18T20:00:00Z",
+        "sentiment": "watch"
       },
       {
-        "title": "Same Shock, Different Conclusions",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/markets/same-shock-different-conclusions",
-        "published": "2026-12-18T15:55:00Z",
+        "title": "Oil Change Bundle: 7qt Plastic Drain Pan, Long Reach Funnel, 7-Pk Autocraft Shop Towels & Permatex Orange Hand Cleaner $7 + Free S&H on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20556306-oil-change-bundle-7qt-plastic-drain-pan-long-reach-funnel-7-pk-autocraft-shop-towels-permatex-orange-hand-cleaner-7-free-s-h-on-35",
+        "published": "2026-12-18T19:33:39Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "China, India push for better terms in 2027 West Asia oil deals",
+        "source": "Economictimes.com",
+        "url": "https://m.economictimes.com/industry/energy/oil-gas/china-india-push-for-better-terms-in-2027-west-asia-oil-deals/articleshow/136861822.cms",
+        "published": "2026-12-18T18:45:33Z",
         "sentiment": "watch"
       }
     ],
@@ -101,7 +94,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
+    "hormuz": "yellow",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
