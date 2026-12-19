@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T20:27:29.587Z",
+    "generated_at": "2026-12-19T23:24:31.537Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,31 +26,38 @@
   "news": {
     "hormuz": [
       {
+        "title": "$36.42 + $8 WM cash, Royal Purple Duralec Super 15W-40 Diesel Motor Oil, Diesel Vehicles, 7.7 lbs, 1 Gallon",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20556942-36-42-8-wm-cash-royal-purple-duralec-super-15w-40-diesel-motor-oil-diesel-vehicles-7-7-lbs-1-gallon",
+        "published": "2026-12-18T22:29:30Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "As low as $42.88 +$10 Walmart cash, 5 quart jugs Royal Purple synthetic motor oil, Walmart",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20556921-as-low-as-42-88-10-walmart-cash-5-quart-jugs-royal-purple-synthetic-motor-oil-walmart",
+        "published": "2026-12-18T22:26:19Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "US expands Iran sanctions with new targets in seven countries",
+        "source": "Israelnationalnews.com",
+        "url": "https://www.israelnationalnews.com/news/439005",
+        "published": "2026-12-18T20:58:12Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Oil Posts Biggest Weekly Gain in Two Months",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article/",
+        "published": "2026-12-18T20:33:00Z",
+        "sentiment": "watch"
+      },
+      {
         "title": "Wright Says China Oil Deal Would Only Involve Private Business",
         "source": "Rigzone",
         "url": "https://www.rigzone.com/news/wire/wright_says_china_oil_deal_would_only_involve_private_business-18-dec-2026-185354-article/",
         "published": "2026-12-18T20:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "The Question Man’s Uncomfortable Truths About the Future of Energy",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/The-Question-Mans-Uncomfortable-Truths-About-the-Future-of-Energy.html",
-        "published": "2026-12-18T20:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Oil Change Bundle: 7qt Plastic Drain Pan, Long Reach Funnel, 7-Pk Autocraft Shop Towels & Permatex Orange Hand Cleaner $7 + Free S&H on $35+",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20556306-oil-change-bundle-7qt-plastic-drain-pan-long-reach-funnel-7-pk-autocraft-shop-towels-permatex-orange-hand-cleaner-7-free-s-h-on-35",
-        "published": "2026-12-18T19:33:39Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "China, India push for better terms in 2027 West Asia oil deals",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/industry/energy/oil-gas/china-india-push-for-better-terms-in-2027-west-asia-oil-deals/articleshow/136861822.cms",
-        "published": "2026-12-18T18:45:33Z",
         "sentiment": "watch"
       }
     ],
