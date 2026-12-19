@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T12:40:46.775Z",
+    "generated_at": "2026-12-19T17:19:34.772Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "The Red Sea Could Become the Next Strait of Hormuz",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/The-Red-Sea-Could-Become-the-Next-Strait-of-Hormuz.html",
-        "published": "2026-12-18T12:30:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html",
-        "published": "2026-12-18T12:30:00Z",
+        "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
+        "published": "2026-12-18T17:06:54Z",
         "sentiment": "danger"
       },
       {
-        "title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Bets-on-US-LNG-Exports-with-Rio-Grande-Expansion.html",
-        "published": "2026-12-18T12:30:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/Tanker-Attacks-Put-Iraqs-Oil-Lifeline-in-the-Crosshairs.html",
-        "published": "2026-12-18T12:30:00Z",
+        "title": "Iran proves Trump wrong by hitting new record for shipping strikes: report",
+        "source": "Raw Story",
+        "url": "https://www.rawstory.com/strait-of-hormuz-trump-2678777108/",
+        "published": "2026-12-18T16:43:58Z",
         "sentiment": "danger"
       },
       {
-        "title": "Current price of oil as of December 18, 2026",
-        "source": "Fortune",
-        "url": "https://fortune.com/article/price-of-oil-12-18-2026/",
-        "published": "2026-12-18T12:00:00Z",
+        "title": "Rohit Chopra: ‘We can no longer count on federal enforcement’ of consumer laws",
+        "source": "OCRegister",
+        "url": "https://www.ocregister.com/2026/12/18/rohit-chopra-we-can-no-longer-count-on-federal-enforcement-of-consumer-laws/",
+        "published": "2026-12-18T16:03:08Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
+        "published": "2026-12-18T16:00:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Same Shock, Different Conclusions",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/markets/same-shock-different-conclusions",
+        "published": "2026-12-18T15:55:00Z",
         "sentiment": "watch"
       }
     ],
@@ -101,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "red",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
