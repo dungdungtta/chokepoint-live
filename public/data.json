@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T06:19:55.899Z",
+    "generated_at": "2026-12-19T12:40:46.775Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Putin Warns Iran Conflict Has Shattered Regional Security Architecture, Raising Global Conflict Risks",
-        "source": "Naturalnews.com",
-        "url": "https://www.naturalnews.com/2026-12-18-putin-warns-iran-conflict-shattered-regional-security-architecture.html",
-        "published": "2026-12-18T06:00:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+        "title": "The Red Sea Could Become the Next Strait of Hormuz",
         "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
-        "published": "2026-12-18T05:50:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Iran Strikes Back: Record 8 Oil Tankers Struck in Gulf Region in One Night",
-        "source": "Juancole.com",
-        "url": "https://www.juancole.com/2026/12/strikes-record-tankers.html",
-        "published": "2026-12-18T05:15:09Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/markets/commodities/brent-crude-may-remain-at-80-90-a-barrel-through-2027-fall-below-80-only-in-q4-icici-report/article71829725.ece",
-        "published": "2026-12-18T04:15:54Z",
+        "url": "https://oilprice.com/Energy/Energy-General/The-Red-Sea-Could-Become-the-Next-Strait-of-Hormuz.html",
+        "published": "2026-12-18T12:30:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "11-Oz SheaMoisture Bond Repair Amla Oil Leave-In Conditioner $5.17 w/ S&S + Free Shipping w/ Prime or on $35+",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20551872-11-oz-sheamoisture-bond-repair-amla-oil-leave-in-conditioner-5-17-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-18T04:10:07Z",
+        "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html",
+        "published": "2026-12-18T12:30:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/TotalEnergies-Bets-on-US-LNG-Exports-with-Rio-Grande-Expansion.html",
+        "published": "2026-12-18T12:30:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Tanker Attacks Put Iraq’s Oil Lifeline in the Crosshairs",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Energy-General/Tanker-Attacks-Put-Iraqs-Oil-Lifeline-in-the-Crosshairs.html",
+        "published": "2026-12-18T12:30:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Current price of oil as of December 18, 2026",
+        "source": "Fortune",
+        "url": "https://fortune.com/article/price-of-oil-12-18-2026/",
+        "published": "2026-12-18T12:00:00Z",
         "sentiment": "watch"
       }
     ],
@@ -101,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
