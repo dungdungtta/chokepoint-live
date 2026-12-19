@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T21:48:55.617Z",
+    "generated_at": "2026-12-19T01:07:58.108Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,35 +26,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "2026 was supposed to be the year of declining coal use. Instead, it hit a record 8.9 billion metric tons because of the Iran war",
-        "source": "Fortune",
-        "url": "https://fortune.com/2026/12/17/iran-war-increased-coal-demand-record-8-9-billion-metric-tons/",
-        "published": "2026-12-17T21:09:38Z",
+        "title": "Iran hits 8 oil tankers across Middle East in 24 hours, highest daily toll since war began",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-hits-8-oil-tankers-across-middle-east-in-24-hours-highest-daily-toll-since-war-began/articleshow/136836727.cms",
+        "published": "2026-12-18T01:06:47Z",
         "sentiment": "danger"
       },
       {
-        "title": "Now New Zealand Is Telling Citizens To Stockpile Cash In Case AI-Assisted Cyberattacks Make It Impossible To Get Money Out Of The Banks",
-        "source": "Theeconomiccollapseblog.com",
-        "url": "http://theeconomiccollapseblog.com/now-new-zealand-is-telling-citizens-to-stockpile-cash-in-case-ai-assisted-cyberattacks-make-it-impossible-to-get-money-out-of-the-banks/",
-        "published": "2026-12-17T20:25:10Z",
+        "title": "Another year, another weird economy. Let’s unpack.",
+        "source": "NerdWallet",
+        "url": "https://www.nerdwallet.com/finance/news/2026-economy",
+        "published": "2026-12-17T22:32:49Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Oil Surges as Iran Intensifies Attacks",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/oil_surges_as_iran_intensifies_attacks-17-dec-2026-185345-article/",
+        "published": "2026-12-17T22:13:24Z",
         "sentiment": "danger"
       },
       {
-        "title": "Iran hits record eight oil tankers in the Strait of Hormuz as part of ‘new phase of management’",
-        "source": "New York Post",
-        "url": "https://nypost.com/2026/12/17/world-news/iran-hits-record-eight-oil-tankers-in-the-strait-of-hormuz-as-part-of-new-phase-of-management/",
-        "published": "2026-12-17T20:14:04Z",
+        "title": "Top Christmas Gifts For Pastors By Denomination",
+        "source": "Babylonbee.com",
+        "url": "https://babylonbee.com/news/top-christmas-gifts-for-pastors-by-denomination",
+        "published": "2026-12-17T22:08:16Z",
         "sentiment": "watch"
       },
       {
-        "title": "For the first time, EVs outsell gas vehicles in China over one year",
-        "source": "CBC News",
-        "url": "https://www.cbc.ca/news/climate/what-on-earth-evs-china-9.7465108",
-        "published": "2026-12-17T19:00:00Z",
-        "sentiment": "watch"
+        "title": "Archaeologist warns additional 375,000 rock images damaged by Pilbara industry",
+        "source": "ABC News (AU)",
+        "url": "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338",
+        "published": "2026-12-17T22:04:18Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "Sabah’s waters near Balabac shaping up as a critical chokepoint",
+        "source": "Free Malaysia Today",
+        "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/18/sabah-s-waters-near-balabac-shaping-up-as-a-critical-chokepoint",
+        "published": "2026-12-18T00:00:00Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Japan drops controversial plan to alter strict nuclear weapons ban",
         "source": "ABC News (AU)",
@@ -87,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "red",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
