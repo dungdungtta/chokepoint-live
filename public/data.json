@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T01:07:58.108Z",
+    "generated_at": "2026-12-19T06:19:55.899Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,39 +26,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "Iran hits 8 oil tankers across Middle East in 24 hours, highest daily toll since war began",
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-hits-8-oil-tankers-across-middle-east-in-24-hours-highest-daily-toll-since-war-began/articleshow/136836727.cms",
-        "published": "2026-12-18T01:06:47Z",
+        "title": "Putin Warns Iran Conflict Has Shattered Regional Security Architecture, Raising Global Conflict Risks",
+        "source": "Naturalnews.com",
+        "url": "https://www.naturalnews.com/2026-12-18-putin-warns-iran-conflict-shattered-regional-security-architecture.html",
+        "published": "2026-12-18T06:00:00Z",
         "sentiment": "danger"
       },
       {
-        "title": "Another year, another weird economy. Let’s unpack.",
-        "source": "NerdWallet",
-        "url": "https://www.nerdwallet.com/finance/news/2026-economy",
-        "published": "2026-12-17T22:32:49Z",
+        "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
+        "published": "2026-12-18T05:50:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Iran Strikes Back: Record 8 Oil Tankers Struck in Gulf Region in One Night",
+        "source": "Juancole.com",
+        "url": "https://www.juancole.com/2026/12/strikes-record-tankers.html",
+        "published": "2026-12-18T05:15:09Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/markets/commodities/brent-crude-may-remain-at-80-90-a-barrel-through-2027-fall-below-80-only-in-q4-icici-report/article71829725.ece",
+        "published": "2026-12-18T04:15:54Z",
         "sentiment": "watch"
       },
       {
-        "title": "Oil Surges as Iran Intensifies Attacks",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/oil_surges_as_iran_intensifies_attacks-17-dec-2026-185345-article/",
-        "published": "2026-12-17T22:13:24Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Top Christmas Gifts For Pastors By Denomination",
-        "source": "Babylonbee.com",
-        "url": "https://babylonbee.com/news/top-christmas-gifts-for-pastors-by-denomination",
-        "published": "2026-12-17T22:08:16Z",
+        "title": "11-Oz SheaMoisture Bond Repair Amla Oil Leave-In Conditioner $5.17 w/ S&S + Free Shipping w/ Prime or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20551872-11-oz-sheamoisture-bond-repair-amla-oil-leave-in-conditioner-5-17-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-18T04:10:07Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "Archaeologist warns additional 375,000 rock images damaged by Pilbara industry",
-        "source": "ABC News (AU)",
-        "url": "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338",
-        "published": "2026-12-17T22:04:18Z",
-        "sentiment": "danger"
       }
     ],
     "taiwan": [
