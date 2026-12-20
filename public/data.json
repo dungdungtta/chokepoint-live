@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T08:24:40.795Z",
+    "generated_at": "2026-12-20T14:45:30.673Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "US Threatens African Sahel States With Sanctions Over New Alliance With Iran",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/geopolitical/us-threatens-african-sahel-states-sanctions-over-new-alliance-iran",
-        "published": "2026-12-19T08:00:00Z",
-        "sentiment": "danger"
+        "title": "Vaseline 6.8-oz. Sunlit Glow Shimmering Body Oil for $2.50 w/ Sub & Save + free shipping w/ Prime",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Vaseline-6-8-oz-Sunlit-Glow-Shimmering-Body-Oil-for-2-50-w-Sub-Save-free-shipping-w-Prime/22519457.html",
+        "published": "2026-12-19T14:13:17Z",
+        "sentiment": "watch"
       },
       {
-        "title": "Strait of Hormuz Latest: Iran Hits Record Eight Ships in a Day as Mines, Fires and Oil Fears Shake Shipping",
+        "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+        "published": "2026-12-19T13:29:43Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "China-Bound Tankers Carrying Venezuelan Oil Make Sudden U-Turn, Clouding Beijing's Return to Post-Maduro Crude",
         "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/iran-escalates-attacks-strait-hormuz-shipping-1881009",
-        "published": "2026-12-19T06:06:13Z",
+        "url": "https://www.ibtimes.com.au/venezuelan-oil-tankers-reverse-course-china-1881065",
+        "published": "2026-12-19T12:41:47Z",
         "sentiment": "watch"
       },
       {
-        "title": "Iran strikes eight tankers in single day as Houthi-linked attack sinks Saudi vessel off Djibouti",
-        "source": "Naturalnews.com",
-        "url": "https://www.naturalnews.com/2026-12-19-iran-strikes-eight-tankers-in-single-day.html",
-        "published": "2026-12-19T06:00:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "6.8-Oz Vaseline Glazed & Glisten Sunlit Glow Body Gel Oil $2.50 w/ Coupon + S&S",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20558529-6-8-oz-vaseline-glazed-glisten-sunlit-glow-body-gel-oil-2-50-w-coupon-s-s",
-        "published": "2026-12-19T05:12:18Z",
+        "title": "41 Years In The Factory Crate! A 1985 Yamaha RZ500",
+        "source": "Silodrome.com",
+        "url": "https://silodrome.com/yamaha-rz500-motorcycle/",
+        "published": "2026-12-19T12:30:58Z",
         "sentiment": "watch"
       },
       {
-        "title": "Giraffe Tools Dream Garage Bundle of Air Hose Reel and Cord Reel $139.99 Free Shipping Costco.com",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20558421-giraffe-tools-dream-garage-bundle-of-air-hose-reel-and-cord-reel-139-99-free-shipping-costco-com",
-        "published": "2026-12-19T04:21:47Z",
+        "title": "Links 12/19/2026",
+        "source": "Nakedcapitalism.com",
+        "url": "https://www.nakedcapitalism.com/2026/12/links-12-19-2026.html",
+        "published": "2026-12-19T11:58:51Z",
         "sentiment": "watch"
       }
     ],
@@ -101,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "yellow",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
