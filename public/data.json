@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T19:13:20.481Z",
+    "generated_at": "2026-12-20T22:33:15.610Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,6 +26,27 @@
   "news": {
     "hormuz": [
       {
+        "title": "Yemen’s Houthis threaten Saudi ports after Ras Isa operation",
+        "source": "The Irish Times",
+        "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+        "published": "2026-12-19T21:40:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+        "source": "CNA",
+        "url": "https://www.channelnewsasia.com/world/yemen-houthi-threaten-saudi-port-ras-isa-6727426",
+        "published": "2026-12-19T19:43:26Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Houthis threaten Red Sea ports after Saudi strikes",
+        "source": "ABC News (AU)",
+        "url": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660",
+        "published": "2026-12-19T19:28:03Z",
+        "sentiment": "danger"
+      },
+      {
         "title": "Secretary Chris Wright: The Energy Humanist the World Needs",
         "source": "Wattsupwiththat.com",
         "url": "https://wattsupwiththat.com/2026/12/19/secretary-chris-wright-the-energy-humanist-the-world-needs/",
@@ -38,20 +59,6 @@
         "url": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/",
         "published": "2026-12-19T16:56:58Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "Black Sea drone attack targets oil tanker carrying two Indian seafarers",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/world-news/black-sea-drone-attack-targets-oil-tanker-carrying-two-indian-seafarers-126121900831_1.html",
-        "published": "2026-12-19T16:53:36Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Vaseline 6.8-oz. Sunlit Glow Shimmering Body Oil for $2.50 w/ Sub & Save + free shipping w/ Prime",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Vaseline-6-8-oz-Sunlit-Glow-Shimmering-Body-Oil-for-2-50-w-Sub-Save-free-shipping-w-Prime/22519457.html",
-        "published": "2026-12-19T14:13:17Z",
-        "sentiment": "watch"
       }
     ],
     "taiwan": [
@@ -94,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "red",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
