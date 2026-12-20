@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T02:14:05.421Z",
+    "generated_at": "2026-12-20T08:24:40.795Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "US sanctions two Indian companies, three executives over Iran oil trade",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/companies/news/us-sanctions-two-indian-companies-three-executives-over-iran-oil-trade-126121900060_1.html",
-        "published": "2026-12-19T02:13:27Z",
+        "title": "US Threatens African Sahel States With Sanctions Over New Alliance With Iran",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/geopolitical/us-threatens-african-sahel-states-sanctions-over-new-alliance-iran",
+        "published": "2026-12-19T08:00:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Strait of Hormuz Latest: Iran Hits Record Eight Ships in a Day as Mines, Fires and Oil Fears Shake Shipping",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/iran-escalates-attacks-strait-hormuz-shipping-1881009",
+        "published": "2026-12-19T06:06:13Z",
         "sentiment": "watch"
       },
       {
-        "title": "US sanctions firms in India, China, UAE and Pakistan over Iranian oil trade",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/economy/news/us-sanctions-firms-in-india-china-uae-and-pakistan-over-iranian-oil-trade-126121900066_1.html",
-        "published": "2026-12-19T02:10:02Z",
+        "title": "Iran strikes eight tankers in single day as Houthi-linked attack sinks Saudi vessel off Djibouti",
+        "source": "Naturalnews.com",
+        "url": "https://www.naturalnews.com/2026-12-19-iran-strikes-eight-tankers-in-single-day.html",
+        "published": "2026-12-19T06:00:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "6.8-Oz Vaseline Glazed & Glisten Sunlit Glow Body Gel Oil $2.50 w/ Coupon + S&S",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20558529-6-8-oz-vaseline-glazed-glisten-sunlit-glow-body-gel-oil-2-50-w-coupon-s-s",
+        "published": "2026-12-19T05:12:18Z",
         "sentiment": "watch"
       },
       {
-        "title": "US targets India-based firms in major Iran oil sanctions sweep across seven countries",
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/business/india-business/us-targets-india-based-firms-in-major-iran-oil-sanctions-sweep-across-seven-countries/articleshow/136866745.cms",
-        "published": "2026-12-19T01:38:03Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "1979 Honda CBX Super Sport",
-        "source": "Bringatrailer.com",
-        "url": "https://bringatrailer.com/listing/1979-honda-cbx-75/",
-        "published": "2026-12-19T00:35:50Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Original-Owner 1985 Yamaha RZ500 in Crate",
-        "source": "Bringatrailer.com",
-        "url": "https://bringatrailer.com/listing/1985-yamaha-rz500-11/",
-        "published": "2026-12-18T23:54:09Z",
+        "title": "Giraffe Tools Dream Garage Bundle of Air Hose Reel and Cord Reel $139.99 Free Shipping Costco.com",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20558421-giraffe-tools-dream-garage-bundle-of-air-hose-reel-and-cord-reel-139-99-free-shipping-costco-com",
+        "published": "2026-12-19T04:21:47Z",
         "sentiment": "watch"
       }
     ],
@@ -101,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "yellow",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
