@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T14:45:30.673Z",
+    "generated_at": "2026-12-20T19:13:20.481Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,31 @@
   "news": {
     "hormuz": [
       {
+        "title": "Secretary Chris Wright: The Energy Humanist the World Needs",
+        "source": "Wattsupwiththat.com",
+        "url": "https://wattsupwiththat.com/2026/12/19/secretary-chris-wright-the-energy-humanist-the-world-needs/",
+        "published": "2026-12-19T18:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+        "source": "New York Post",
+        "url": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/",
+        "published": "2026-12-19T16:56:58Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Black Sea drone attack targets oil tanker carrying two Indian seafarers",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/black-sea-drone-attack-targets-oil-tanker-carrying-two-indian-seafarers-126121900831_1.html",
+        "published": "2026-12-19T16:53:36Z",
+        "sentiment": "danger"
+      },
+      {
         "title": "Vaseline 6.8-oz. Sunlit Glow Shimmering Body Oil for $2.50 w/ Sub & Save + free shipping w/ Prime",
         "source": "Dealnews.com",
         "url": "https://www.dealnews.com/Vaseline-6-8-oz-Sunlit-Glow-Shimmering-Body-Oil-for-2-50-w-Sub-Save-free-shipping-w-Prime/22519457.html",
         "published": "2026-12-19T14:13:17Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
-        "published": "2026-12-19T13:29:43Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "China-Bound Tankers Carrying Venezuelan Oil Make Sudden U-Turn, Clouding Beijing's Return to Post-Maduro Crude",
-        "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/venezuelan-oil-tankers-reverse-course-china-1881065",
-        "published": "2026-12-19T12:41:47Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "41 Years In The Factory Crate! A 1985 Yamaha RZ500",
-        "source": "Silodrome.com",
-        "url": "https://silodrome.com/yamaha-rz500-motorcycle/",
-        "published": "2026-12-19T12:30:58Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Links 12/19/2026",
-        "source": "Nakedcapitalism.com",
-        "url": "https://www.nakedcapitalism.com/2026/12/links-12-19-2026.html",
-        "published": "2026-12-19T11:58:51Z",
         "sentiment": "watch"
       }
     ],
@@ -101,7 +94,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "yellow",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
