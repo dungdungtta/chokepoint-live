@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T01:35:28.570Z",
+    "generated_at": "2026-12-21T07:56:22.286Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Structural change in the global maritime network 1880-2020",
-        "source": "Nature.com",
-        "url": "https://www.nature.com/articles/s41467-026-81236-7",
-        "published": "2026-12-20T00:00:00Z",
+        "title": "6 Brass EDC Picks That Build a Rich Patina in Your Pocket",
+        "source": "The Gadgeteer",
+        "url": "https://the-gadgeteer.com/2026/12/20/brass-edc-gear-picks-rich-patina/",
+        "published": "2026-12-20T06:01:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Ending rejection of Agric exports",
-        "source": "The Punch",
-        "url": "https://punchng.com/ending-rejection-of-agric-exports/",
-        "published": "2026-12-19T23:51:34Z",
+        "title": "Britain’s Selective Sanctions: Cyber Allegations, Oil Evasion and Yemen Draw Scrutiny of U.K. Foreign Policy",
+        "source": "Naturalnews.com",
+        "url": "https://www.naturalnews.com/2026-12-20-britain-selective-sanctions-draw-scrutiny-foreign-policy.html",
+        "published": "2026-12-20T06:00:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Yemen’s Houthis threaten Saudi ports after Ras Isa operation",
-        "source": "The Irish Times",
-        "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
-        "published": "2026-12-19T21:40:00Z",
+        "title": "Strait of Hormuz energy flows restored to 80%, only Iranian oil blocked from leaving Middle East: Marco Rubio",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/news/world/strait-of-hormuz-energy-flows-restored-to-80-only-iranian-oil-blocked-from-leaving-middle-east-marco-rubio/article71837452.ece",
+        "published": "2026-12-20T05:53:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "How Nato states on Black Sea are being drawn into Ukraine war escalation",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/how-nato-states-on-black-sea-are-being-drawn-into-ukraine-war-escalation-126122000164_1.html",
+        "published": "2026-12-20T05:26:38Z",
         "sentiment": "danger"
       },
       {
-        "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
-        "source": "CNA",
-        "url": "https://www.channelnewsasia.com/world/yemen-houthi-threaten-saudi-port-ras-isa-6727426",
-        "published": "2026-12-19T19:43:26Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Houthis threaten Red Sea ports after Saudi strikes",
-        "source": "ABC News (AU)",
-        "url": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660",
-        "published": "2026-12-19T19:28:03Z",
+        "title": "Yemen’s Houthis reply to 130 Saudi Bombings with attacks on Power Plants, Refineries",
+        "source": "Juancole.com",
+        "url": "https://www.juancole.com/2026/12/houthis-bombings-refineries.html",
+        "published": "2026-12-20T05:15:48Z",
         "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "China Parades Its Shark-Nosed Reaper Rival, Days Before The US Restarts The Reaper Line",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/geopolitical/china-parades-its-shark-nosed-reaper-rival-days-us-restarts-reaper-line",
+        "published": "2026-12-20T02:30:00Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Sabah’s waters near Balabac shaping up as a critical chokepoint",
         "source": "Free Malaysia Today",
@@ -89,19 +96,12 @@
         "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
         "published": "2026-12-17T13:03:17Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "China's Liaoning aircraft carrier sets record with over two months of far-sea training",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/news/defence/chinas-liaoning-aircraft-carrier-sets-record-with-over-two-months-of-far-sea-training/articleshow/136820905.cms",
-        "published": "2026-12-17T12:08:34Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
