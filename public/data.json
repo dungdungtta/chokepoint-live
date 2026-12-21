@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T22:33:15.610Z",
+    "generated_at": "2026-12-21T01:35:28.570Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,6 +26,20 @@
   "news": {
     "hormuz": [
       {
+        "title": "Structural change in the global maritime network 1880-2020",
+        "source": "Nature.com",
+        "url": "https://www.nature.com/articles/s41467-026-81236-7",
+        "published": "2026-12-20T00:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Ending rejection of Agric exports",
+        "source": "The Punch",
+        "url": "https://punchng.com/ending-rejection-of-agric-exports/",
+        "published": "2026-12-19T23:51:34Z",
+        "sentiment": "watch"
+      },
+      {
         "title": "Yemen’s Houthis threaten Saudi ports after Ras Isa operation",
         "source": "The Irish Times",
         "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
@@ -44,20 +58,6 @@
         "source": "ABC News (AU)",
         "url": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660",
         "published": "2026-12-19T19:28:03Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Secretary Chris Wright: The Energy Humanist the World Needs",
-        "source": "Wattsupwiththat.com",
-        "url": "https://wattsupwiththat.com/2026/12/19/secretary-chris-wright-the-energy-humanist-the-world-needs/",
-        "published": "2026-12-19T18:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
-        "source": "New York Post",
-        "url": "https://nypost.com/2026/12/19/world-news/iran-steps-up-attacks-on-anchored-tankers-in-hormuz-strait/",
-        "published": "2026-12-19T16:56:58Z",
         "sentiment": "danger"
       }
     ],
