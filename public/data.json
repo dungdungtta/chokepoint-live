@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T00:20:26.378Z",
+    "generated_at": "2026-12-22T06:58:03.654Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Oil-Exports-through-Hormuz-Have-Rebounded-At-A-Cost.html",
-        "published": "2026-12-21T00:00:00Z",
+        "title": "The big ‘yes’ to an electoral law that will change the picture, wiretapping day, what they are saying (and expecting), a farewell to a much-loved man",
+        "source": "Protothema.gr",
+        "url": "https://en.protothema.gr/2026/12/21/the-big-yes-to-an-electoral-law-that-will-change-the-picture-wiretapping-day-what-they-are-saying-and-expecting-a-farewell-to-a-much-loved-man/",
+        "published": "2026-12-21T05:27:12Z",
         "sentiment": "watch"
       },
       {
-        "title": "There will be no escape from inflation in 2027 as Corporate America’s price hikes and Trump’s new tariffs take hold—also, don’t forget the Iran war",
-        "source": "Fortune",
-        "url": "https://fortune.com/2026/12/20/inflation-outlook-2027-fed-rates-corporate-america-price-hikes-trump-tariffs-oil-iran-war/",
-        "published": "2026-12-20T23:57:03Z",
+        "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+        "published": "2026-12-21T05:04:04Z",
         "sentiment": "danger"
       },
       {
-        "title": "A U-2 Pilot Took 928 Photos of Cuba in Six Minutes, and Interpreters Found Soviet Missiles in Them the Next Day",
-        "source": "Fstoppers",
-        "url": "https://fstoppers.com/historical/u-2-pilot-took-928-photos-cuba-six-minutes-and-interpreters-found-soviet-905365",
-        "published": "2026-12-20T22:03:01Z",
-        "sentiment": "watch"
+        "title": "Oil prices were at a 4-month low. Now Middle East attacks are driving them up.",
+        "source": "Yahoo Entertainment",
+        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html",
+        "published": "2026-12-21T04:48:29Z",
+        "sentiment": "danger"
       },
       {
-        "title": "COP31 Didn’t Work, So Now Let’s Do Climate Clubs",
-        "source": "Wattsupwiththat.com",
-        "url": "https://wattsupwiththat.com/2026/12/20/cop31-didnt-work-so-now-lets-do-climate-clubs/",
-        "published": "2026-12-20T22:00:00Z",
-        "sentiment": "watch"
+        "title": "Two ships carrying 40 Indian seafarers targeted in attacks; all safe: Sonowal",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/news/two-ships-carrying-40-indian-seafarers-targeted-in-attacks-all-safe-sonowal/article71840066.ece",
+        "published": "2026-12-21T04:43:13Z",
+        "sentiment": "danger"
       },
       {
-        "title": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
-        "published": "2026-12-20T22:00:00Z",
+        "title": "3 Oil Stocks to Watch as Brent Holds Above $90",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/ff9de122012387e1",
+        "published": "2026-12-21T04:20:18Z",
         "sentiment": "watch"
       }
     ],
@@ -101,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "red",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
