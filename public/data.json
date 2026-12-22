@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T14:54:21.022Z",
+    "generated_at": "2026-12-22T20:45:25.585Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,31 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low/",
-        "published": "2026-12-21T13:30:57Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Here’s 175 gifts Amazon is still shipping on time for Christmas: Tech, toys, home, and beauty (Up to 50% off)",
-        "source": "9to5Toys",
-        "url": "https://9to5toys.com/2026/12/21/175-gifts-amazon-is-still-shipping-on-time-for-christmas/",
-        "published": "2026-12-21T13:13:09Z",
+        "title": "Oil Extends Gains as Supply Risks Mount",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article/",
+        "published": "2026-12-21T20:25:35Z",
         "sentiment": "watch"
       },
       {
-        "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
-        "source": "Insurance Journal",
-        "url": "https://www.insurancejournal.com/news/international/2026/12/21/896639.htm",
-        "published": "2026-12-21T12:49:51Z",
+        "title": "Refinery Attacks Push Russia Oil Output to 23 Year Low",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/refinery_attacks_push_russia_oil_output_to_23_year_low-21-dec-2026-185364-article/",
+        "published": "2026-12-21T20:00:00Z",
         "sentiment": "danger"
       },
       {
-        "title": "Analysts Introduce New Metric to Assess Oil Fundamentals",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/analysts_introduce_new_metric_to_assess_oil_fundamentals-21-dec-2026-185361-article/",
-        "published": "2026-12-21T12:47:02Z",
+        "title": "Venezuela’s Oil Revival Raises Questions Over Who Really Benefits",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
+        "published": "2026-12-21T20:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "20 Last Minute Christmas Gift Ideas, No Shipping Required",
+        "source": "Mental Floss",
+        "url": "https://www.mentalfloss.com/holidays/christmas/last-minute-christmas-gift-ideas",
+        "published": "2026-12-21T19:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "100+ Amazon Deals Before Christmas: Up to 85% Off!",
+        "source": "Southernsavers.com",
+        "url": "https://www.southernsavers.com/100-amazon-deals-before-christmas-up-to-85-off/",
+        "published": "2026-12-21T18:25:03Z",
         "sentiment": "watch"
       }
     ],
