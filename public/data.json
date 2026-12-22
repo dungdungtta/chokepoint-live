@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T06:58:03.654Z",
+    "generated_at": "2026-12-22T14:54:21.022Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "The big ‘yes’ to an electoral law that will change the picture, wiretapping day, what they are saying (and expecting), a farewell to a much-loved man",
-        "source": "Protothema.gr",
-        "url": "https://en.protothema.gr/2026/12/21/the-big-yes-to-an-electoral-law-that-will-change-the-picture-wiretapping-day-what-they-are-saying-and-expecting-a-farewell-to-a-much-loved-man/",
-        "published": "2026-12-21T05:27:12Z",
+        "title": "Refinery Attacks Push Russia’s Oil Output to 23-Year Low",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/refinery-attacks-push-russias-oil-output-to-23-year-low/",
+        "published": "2026-12-21T13:30:57Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Here’s 175 gifts Amazon is still shipping on time for Christmas: Tech, toys, home, and beauty (Up to 50% off)",
+        "source": "9to5Toys",
+        "url": "https://9to5toys.com/2026/12/21/175-gifts-amazon-is-still-shipping-on-time-for-christmas/",
+        "published": "2026-12-21T13:13:09Z",
         "sentiment": "watch"
       },
       {
-        "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-        "published": "2026-12-21T05:04:04Z",
+        "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+        "source": "Insurance Journal",
+        "url": "https://www.insurancejournal.com/news/international/2026/12/21/896639.htm",
+        "published": "2026-12-21T12:49:51Z",
         "sentiment": "danger"
       },
       {
-        "title": "Oil prices were at a 4-month low. Now Middle East attacks are driving them up.",
-        "source": "Yahoo Entertainment",
-        "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html",
-        "published": "2026-12-21T04:48:29Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Two ships carrying 40 Indian seafarers targeted in attacks; all safe: Sonowal",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/news/two-ships-carrying-40-indian-seafarers-targeted-in-attacks-all-safe-sonowal/article71840066.ece",
-        "published": "2026-12-21T04:43:13Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "3 Oil Stocks to Watch as Brent Holds Above $90",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/ff9de122012387e1",
-        "published": "2026-12-21T04:20:18Z",
+        "title": "Analysts Introduce New Metric to Assess Oil Fundamentals",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/analysts_introduce_new_metric_to_assess_oil_fundamentals-21-dec-2026-185361-article/",
+        "published": "2026-12-21T12:47:02Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Liaoning aircraft carrier conducts record two-month-long combat training deployment: Chinese Navy",
+        "source": "Economictimes.com",
+        "url": "https://m.economictimes.com/news/defence/liaoning-aircraft-carrier-conducts-record-two-month-long-combat-training-deployment-chinese-navy/articleshow/136924151.cms",
+        "published": "2026-12-21T13:32:05Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
+        "published": "2026-12-21T13:00:21Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Links 12/20/2026",
         "source": "Nakedcapitalism.com",
@@ -82,26 +89,12 @@
         "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/18/sabah-s-waters-near-balabac-shaping-up-as-a-critical-chokepoint",
         "published": "2026-12-18T00:00:00Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "Japan drops controversial plan to alter strict nuclear weapons ban",
-        "source": "ABC News (AU)",
-        "url": "https://www.abc.net.au/news/2026-12-18/japan-shelves-plans-to-alter-nuclear-ban/107499178",
-        "published": "2026-12-17T19:28:12Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Futures Surge On AI Deal Blitz Ahead Of Lutnick Grilling And Micron Earnings; BOE Surprises With Hold",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/markets/futures-surge-ai-deal-blitz-ahead-lutnick-grilling-and-micron-earnings-boe-surprises-hold",
-        "published": "2026-12-17T13:17:53Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
