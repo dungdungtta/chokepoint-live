@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T07:19:51.827Z",
+    "generated_at": "2026-12-23T15:06:17.452Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,56 @@
   "news": {
     "hormuz": [
       {
-        "title": "India's oil map after Hormuz: More suppliers, a bigger bill and the same dependence",
-        "source": "The Times of India",
-        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-map-after-hormuz-more-suppliers-a-bigger-bill-and-the-same-dependence/freeform/136941684/",
-        "published": "2026-12-22T06:32:57Z",
+        "title": "Bone Conduction Hearing Aids for Seniors for $168 + free shipping",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Bone-Conduction-Hearing-Aids-for-Seniors-for-168-free-shipping/22530072.html",
+        "published": "2026-12-22T14:56:57Z",
         "sentiment": "watch"
       },
       {
-        "title": "The political and judicial thriller over wiretapping, the evidence, the testimonies, political responsibility and the rocky road to the elections",
-        "source": "Protothema.gr",
-        "url": "https://en.protothema.gr/2026/12/22/the-political-and-judicial-thriller-over-wiretapping-the-evidence-the-testimonies-political-responsibility-and-the-rocky-road-to-the-elections/",
-        "published": "2026-12-22T06:21:41Z",
+        "title": "Saudi Port Attacked as Houthis Step Up Strikes",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article/",
+        "published": "2026-12-22T14:55:38Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+        "source": "DW (English)",
+        "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
+        "published": "2026-12-22T14:39:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "25\" x 19\" Under Sink Mat for $8 + free shipping w/ Prime",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/25-x-19-Under-Sink-Mat-for-8-free-shipping-w-Prime/22530022.html",
+        "published": "2026-12-22T14:15:06Z",
         "sentiment": "watch"
       },
       {
-        "title": "The 10 Biggest Market Stories of 2026: SpaceX IPO, Nvidia Turmoil, Iran Oil Shock and Five RBA Rate Hikes",
-        "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/biggest-market-stories-2026-1881524",
-        "published": "2026-12-22T06:17:11Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "The Average American Knows Nothing About How the World Works â And That’s the Real Emergency",
-        "source": "Naturalnews.com",
-        "url": "https://www.naturalnews.com/2026-12-22-average-american-knows-nothing-how-world-works.html",
-        "published": "2026-12-22T06:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
-        "published": "2026-12-22T05:50:00Z",
+        "title": "Dissecting the zoonosis outbreak detection and response chain: Canine rabies as a model for One Health systemic delay analysis",
+        "source": "Plos.org",
+        "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014948",
+        "published": "2026-12-22T14:00:00Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps",
+        "published": "2026-12-22T13:27:25Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Trump bet on quick victories abroad, instead he faced repeated setbacks",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/trump-bet-on-quick-victories-abroad-instead-he-faced-repeated-setbacks-126122200462_1.html",
+        "published": "2026-12-22T07:53:43Z",
+        "sentiment": "watch"
+      },
       {
         "title": "We Forgot Something Important When We Introduced Capitalism To China",
         "source": "Americanthinker.com",
@@ -82,26 +96,12 @@
         "url": "https://m.economictimes.com/news/defence/liaoning-aircraft-carrier-conducts-record-two-month-long-combat-training-deployment-chinese-navy/articleshow/136924151.cms",
         "published": "2026-12-21T13:32:05Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
-        "published": "2026-12-21T13:00:21Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Links 12/20/2026",
-        "source": "Nakedcapitalism.com",
-        "url": "https://www.nakedcapitalism.com/2026/12/links-12-20-2026.html",
-        "published": "2026-12-20T11:58:01Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "yellow",
+    "hormuz": "amber",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
