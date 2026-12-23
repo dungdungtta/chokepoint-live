@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T01:11:49.773Z",
+    "generated_at": "2026-12-23T07:19:51.827Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,56 @@
   "news": {
     "hormuz": [
       {
-        "title": "Aussie airlines accused of price gouging over the Christmas period - as Qantas warns of fee hikes in 2027",
-        "source": "Dailymail.com",
-        "url": "https://www.dailymail.com/news/article-16386899/qantas-virgin-jetstar-flight-prices-discounts.html",
-        "published": "2026-12-22T00:59:39Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Iran Choked Hormuz, India Turned To American Gas, And It May Never Turn Back",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/energy/iran-choked-hormuz-india-turned-american-gas-and-it-may-never-turn-back",
-        "published": "2026-12-22T00:20:00Z",
+        "title": "India's oil map after Hormuz: More suppliers, a bigger bill and the same dependence",
+        "source": "The Times of India",
+        "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-map-after-hormuz-more-suppliers-a-bigger-bill-and-the-same-dependence/freeform/136941684/",
+        "published": "2026-12-22T06:32:57Z",
         "sentiment": "watch"
       },
       {
-        "title": "A rare look at the Iranian island caught in the fight for the Strait of Hormuz",
-        "source": "PBS",
-        "url": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
-        "published": "2026-12-21T23:35:59Z",
+        "title": "The political and judicial thriller over wiretapping, the evidence, the testimonies, political responsibility and the rocky road to the elections",
+        "source": "Protothema.gr",
+        "url": "https://en.protothema.gr/2026/12/22/the-political-and-judicial-thriller-over-wiretapping-the-evidence-the-testimonies-political-responsibility-and-the-rocky-road-to-the-elections/",
+        "published": "2026-12-22T06:21:41Z",
         "sentiment": "watch"
       },
       {
-        "title": "Select Accs: 90-Ct Sports Research Triple Strength Omega-3 Fish Oil Softgels $17.30 & More w/ S&S",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20550201-select-accs-90-ct-sports-research-triple-strength-omega-3-fish-oil-softgels-17-30-more-w-s-s",
-        "published": "2026-12-21T23:23:08Z",
+        "title": "The 10 Biggest Market Stories of 2026: SpaceX IPO, Nvidia Turmoil, Iran Oil Shock and Five RBA Rate Hikes",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/biggest-market-stories-2026-1881524",
+        "published": "2026-12-22T06:17:11Z",
         "sentiment": "watch"
       },
       {
-        "title": "Oil Extends Gains as Supply Risks Mount",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article/",
-        "published": "2026-12-21T20:25:35Z",
+        "title": "The Average American Knows Nothing About How the World Works â And That’s the Real Emergency",
+        "source": "Naturalnews.com",
+        "url": "https://www.naturalnews.com/2026-12-22-average-american-knows-nothing-how-world-works.html",
+        "published": "2026-12-22T06:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+        "published": "2026-12-22T05:50:00Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "We Forgot Something Important When We Introduced Capitalism To China",
+        "source": "Americanthinker.com",
+        "url": "https://www.americanthinker.com/articles/2026/12/we-forgot-something-important-when-we-introduced-capitalism-to-china/",
+        "published": "2026-12-22T05:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+        "published": "2026-12-22T03:35:45Z",
+        "sentiment": "danger"
+      },
       {
         "title": "Liaoning aircraft carrier conducts record two-month-long combat training deployment: Chinese Navy",
         "source": "Economictimes.com",
@@ -82,27 +96,13 @@
         "url": "https://www.nakedcapitalism.com/2026/12/links-12-20-2026.html",
         "published": "2026-12-20T11:58:01Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "China Parades Its Shark-Nosed Reaper Rival, Days Before The US Restarts The Reaper Line",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/geopolitical/china-parades-its-shark-nosed-reaper-rival-days-us-restarts-reaper-line",
-        "published": "2026-12-20T02:30:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Sabah’s waters near Balabac shaping up as a critical chokepoint",
-        "source": "Free Malaysia Today",
-        "url": "https://www.freemalaysiatoday.com/category/opinion/2026/12/18/sabah-s-waters-near-balabac-shaping-up-as-a-critical-chokepoint",
-        "published": "2026-12-18T00:00:00Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
-    "taiwan": "yellow",
+    "hormuz": "yellow",
+    "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
     "panama": "yellow",
