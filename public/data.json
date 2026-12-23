@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T20:45:25.585Z",
+    "generated_at": "2026-12-23T01:11:49.773Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
+        "title": "Aussie airlines accused of price gouging over the Christmas period - as Qantas warns of fee hikes in 2027",
+        "source": "Dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16386899/qantas-virgin-jetstar-flight-prices-discounts.html",
+        "published": "2026-12-22T00:59:39Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Iran Choked Hormuz, India Turned To American Gas, And It May Never Turn Back",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/energy/iran-choked-hormuz-india-turned-american-gas-and-it-may-never-turn-back",
+        "published": "2026-12-22T00:20:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "A rare look at the Iranian island caught in the fight for the Strait of Hormuz",
+        "source": "PBS",
+        "url": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
+        "published": "2026-12-21T23:35:59Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Select Accs: 90-Ct Sports Research Triple Strength Omega-3 Fish Oil Softgels $17.30 & More w/ S&S",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20550201-select-accs-90-ct-sports-research-triple-strength-omega-3-fish-oil-softgels-17-30-more-w-s-s",
+        "published": "2026-12-21T23:23:08Z",
+        "sentiment": "watch"
+      },
+      {
         "title": "Oil Extends Gains as Supply Risks Mount",
         "source": "Rigzone",
         "url": "https://www.rigzone.com/news/wire/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article/",
         "published": "2026-12-21T20:25:35Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Refinery Attacks Push Russia Oil Output to 23 Year Low",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/refinery_attacks_push_russia_oil_output_to_23_year_low-21-dec-2026-185364-article/",
-        "published": "2026-12-21T20:00:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Venezuela’s Oil Revival Raises Questions Over Who Really Benefits",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Oil-Revival-Raises-Questions-Over-Who-Really-Benefits.html",
-        "published": "2026-12-21T20:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "20 Last Minute Christmas Gift Ideas, No Shipping Required",
-        "source": "Mental Floss",
-        "url": "https://www.mentalfloss.com/holidays/christmas/last-minute-christmas-gift-ideas",
-        "published": "2026-12-21T19:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "100+ Amazon Deals Before Christmas: Up to 85% Off!",
-        "source": "Southernsavers.com",
-        "url": "https://www.southernsavers.com/100-amazon-deals-before-christmas-up-to-85-off/",
-        "published": "2026-12-21T18:25:03Z",
         "sentiment": "watch"
       }
     ],
