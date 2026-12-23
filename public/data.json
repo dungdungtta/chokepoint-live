@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T15:06:17.452Z",
+    "generated_at": "2026-12-23T20:44:19.417Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Bone Conduction Hearing Aids for Seniors for $168 + free shipping",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Bone-Conduction-Hearing-Aids-for-Seniors-for-168-free-shipping/22530072.html",
-        "published": "2026-12-22T14:56:57Z",
+        "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+        "published": "2026-12-22T20:19:08Z",
         "sentiment": "watch"
       },
       {
-        "title": "Saudi Port Attacked as Houthis Step Up Strikes",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/saudi_port_attacked_as_houthis_step_up_strikes-22-dec-2026-185375-article/",
-        "published": "2026-12-22T14:55:38Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Iran-US conflict: Will tensions escalate again in 2027?",
-        "source": "DW (English)",
-        "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
-        "published": "2026-12-22T14:39:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "25\" x 19\" Under Sink Mat for $8 + free shipping w/ Prime",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/25-x-19-Under-Sink-Mat-for-8-free-shipping-w-Prime/22530022.html",
-        "published": "2026-12-22T14:15:06Z",
+        "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+        "published": "2026-12-22T20:09:49Z",
         "sentiment": "watch"
       },
       {
-        "title": "Dissecting the zoonosis outbreak detection and response chain: Canine rabies as a model for One Health systemic delay analysis",
-        "source": "Plos.org",
-        "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014948",
-        "published": "2026-12-22T14:00:00Z",
+        "title": "Efurden 4200W Portable Inverter Generator, Gas Generator for Outdoor Camping and Home Backup Use, Super Quiet Low Oil Shutdown, ECO Mode $369.99 + Free Shipping",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20574858-efurden-4200w-portable-inverter-generator-gas-generator-for-outdoor-camping-and-home-backup-use-super-quiet-low-oil-shutdown-eco-mode-369-99-free-shipping",
+        "published": "2026-12-22T19:06:30Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
+        "published": "2026-12-22T18:00:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "European shares rise while fresh AI fears hit New York",
+        "source": "The Irish Times",
+        "url": "https://www.irishtimes.com/business/2026/12/22/european-shares-rise-while-fresh-ai-fears-hit-new-york/",
+        "published": "2026-12-22T17:55:55Z",
         "sentiment": "watch"
       }
     ],
