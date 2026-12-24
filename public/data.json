@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T07:17:25.610Z",
+    "generated_at": "2026-12-24T15:01:10.865Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Bali police seize 1,530 bottles of suspected substandard oil",
-        "source": "Antaranews.com",
-        "url": "https://en.antaranews.com/news/451190/bali-police-seize-1530-bottles-of-suspected-substandard-oil",
-        "published": "2026-12-23T07:16:41Z",
+        "title": "Inside Panasonic's new TOUGHBOOK training and testing center",
+        "source": "Windows Central",
+        "url": "https://www.windowscentral.com/hardware/laptops/panasonic-toughbook-testing-facility-tour-2026",
+        "published": "2026-12-23T14:38:51Z",
         "sentiment": "watch"
       },
       {
-        "title": "Stocks stumble as US chip curbs revive AI doubts",
-        "source": "The Irish Times",
-        "url": "https://www.irishtimes.com/business/markets/2026/12/23/stocks-stumble-as-us-chip-curbs-revive-ai-doubts/",
-        "published": "2026-12-23T07:02:30Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Gold rate on December 23: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities",
-        "source": "Livemint",
-        "url": "https://www.livemint.com/money/gold-rate-on-december-23-check-how-much-22k-gold-prices-cost-at-malabar-gold-kalyan-jewellers-tanishq-across-cities-11798005591785.html",
-        "published": "2026-12-23T06:16:35Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Energy Security Trumps Climate Fears, Again",
-        "source": "Wattsupwiththat.com",
-        "url": "https://wattsupwiththat.com/2026/12/22/energy-security-trumps-climate-fears-again/",
-        "published": "2026-12-23T06:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Riyadh under fire: the US-Saudi missile warning deal and the widening war in Saudi Arabia",
-        "source": "Naturalnews.com",
-        "url": "https://www.naturalnews.com/2026-12-23-riyadh-under-fire-the-us-saudi-missile-warning-deal.html",
-        "published": "2026-12-23T06:00:00Z",
+        "title": "Iran’s Truckers Mark One Month on Strike with Support from Treasury Sec. Bessent",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/middle-east/2026/12/23/irans-truckers-mark-one-month-on-strike-with-support-from-treasury-sec-bessent/",
+        "published": "2026-12-23T14:38:22Z",
         "sentiment": "danger"
+      },
+      {
+        "title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
+        "published": "2026-12-23T13:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Mideast LNG Export Recovery Hinges on Aging Fleet",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/mideast_lng_export_recovery_hinges_on_aging_fleet-23-dec-2026-185384-article/",
+        "published": "2026-12-23T12:46:22Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Wednesday: Hili dialogue",
+        "source": "Whyevolutionistrue.com",
+        "url": "https://whyevolutionistrue.com/2026/12/23/wednesday-hili-dialogue-611/",
+        "published": "2026-12-23T12:45:20Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
+        "source": "War on the Rocks",
+        "url": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
+        "published": "2026-12-23T08:30:41Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps",
         "source": "Zerohedge.com",
@@ -89,13 +96,6 @@
         "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
         "published": "2026-12-22T03:35:45Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "Liaoning aircraft carrier conducts record two-month-long combat training deployment: Chinese Navy",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/news/defence/liaoning-aircraft-carrier-conducts-record-two-month-long-combat-training-deployment-chinese-navy/articleshow/136924151.cms",
-        "published": "2026-12-21T13:32:05Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
