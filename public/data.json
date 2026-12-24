@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T20:44:19.417Z",
+    "generated_at": "2026-12-24T00:56:43.708Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
-        "published": "2026-12-22T20:19:08Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
-        "published": "2026-12-22T20:09:49Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Efurden 4200W Portable Inverter Generator, Gas Generator for Outdoor Camping and Home Backup Use, Super Quiet Low Oil Shutdown, ECO Mode $369.99 + Free Shipping",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20574858-efurden-4200w-portable-inverter-generator-gas-generator-for-outdoor-camping-and-home-backup-use-super-quiet-low-oil-shutdown-eco-mode-369-99-free-shipping",
-        "published": "2026-12-22T19:06:30Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
-        "published": "2026-12-22T18:00:00Z",
+        "title": "U.S. Military Strikes, Disables Eighth Ship Attempting to Breach Iran Blockade — 175 Vessels Redirected",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/politics/2026/12/22/u-s-military-strikes-disables-eighth-ship-attempting-to-breach-iran-blockade-175-vessels-redirected/",
+        "published": "2026-12-23T00:29:34Z",
         "sentiment": "danger"
       },
       {
-        "title": "European shares rise while fresh AI fears hit New York",
-        "source": "The Irish Times",
-        "url": "https://www.irishtimes.com/business/2026/12/22/european-shares-rise-while-fresh-ai-fears-hit-new-york/",
-        "published": "2026-12-22T17:55:55Z",
+        "title": "All I want for Christmas is you (two)! Zoo welcomes penguin chicks named Mariah and Carey",
+        "source": "Dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16389379/Zoo-penguin-chicks-Mariah-Carey.html",
+        "published": "2026-12-23T00:09:38Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
+        "published": "2026-12-23T00:00:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Supercharged, Fuel-Injected Ford 427ci SOHC Cammer V8 Engine",
+        "source": "Bringatrailer.com",
+        "url": "https://bringatrailer.com/listing/engine-395/",
+        "published": "2026-12-22T23:49:14Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "This year, certainty became political snake oil",
+        "source": "Crikey",
+        "url": "https://www.crikey.com.au/2026/12/23/2026-global-uncertainty-ai-supply-chains-populism-china-trump/",
+        "published": "2026-12-22T23:39:21Z",
         "sentiment": "watch"
       }
     ],
