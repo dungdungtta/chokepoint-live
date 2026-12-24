@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T15:01:10.865Z",
+    "generated_at": "2026-12-24T20:40:47.136Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Inside Panasonic's new TOUGHBOOK training and testing center",
-        "source": "Windows Central",
-        "url": "https://www.windowscentral.com/hardware/laptops/panasonic-toughbook-testing-facility-tour-2026",
-        "published": "2026-12-23T14:38:51Z",
+        "title": "Varifocal liquid lens slims and speeds photography optics",
+        "source": "New Atlas",
+        "url": "https://newatlas.com/photography/flat-liquid-lens-nanoparticles/",
+        "published": "2026-12-23T20:06:13Z",
         "sentiment": "watch"
       },
       {
-        "title": "Iran’s Truckers Mark One Month on Strike with Support from Treasury Sec. Bessent",
-        "source": "Breitbart News",
-        "url": "https://www.breitbart.com/middle-east/2026/12/23/irans-truckers-mark-one-month-on-strike-with-support-from-treasury-sec-bessent/",
-        "published": "2026-12-23T14:38:22Z",
+        "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+        "published": "2026-12-23T19:50:40Z",
         "sentiment": "danger"
       },
       {
-        "title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
-        "published": "2026-12-23T13:00:00Z",
+        "title": "Cornered into Conflict: 40 days to win the war? (VIDEOS, PHOTOS)",
+        "source": "Rt-english.com",
+        "url": "https://rt-english.com/news/650501-ukraine-conflict-zelensky-russia-strikes/",
+        "published": "2026-12-23T19:22:17Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "3 great edible food gifts for the holidays that can survive the mail",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/food-drink/3-great-edible-food-gifts-holidays-can-survive-mail",
+        "published": "2026-12-23T19:05:02Z",
         "sentiment": "watch"
       },
       {
-        "title": "Mideast LNG Export Recovery Hinges on Aging Fleet",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/mideast_lng_export_recovery_hinges_on_aging_fleet-23-dec-2026-185384-article/",
-        "published": "2026-12-23T12:46:22Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Wednesday: Hili dialogue",
-        "source": "Whyevolutionistrue.com",
-        "url": "https://whyevolutionistrue.com/2026/12/23/wednesday-hili-dialogue-611/",
-        "published": "2026-12-23T12:45:20Z",
+        "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+        "published": "2026-12-23T18:36:43Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "A leaked G20 note shows China's true position on Taiwan",
+        "source": "ABC News (AU)",
+        "url": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
+        "published": "2026-12-23T18:00:00Z",
+        "sentiment": "watch"
+      },
       {
         "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
         "source": "War on the Rocks",
@@ -89,20 +96,13 @@
         "url": "https://www.americanthinker.com/articles/2026/12/we-forgot-something-important-when-we-introduced-capitalism-to-china/",
         "published": "2026-12-22T05:00:00Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
-        "published": "2026-12-22T03:35:45Z",
-        "sentiment": "danger"
       }
     ],
     "malacca": []
   },
   "zones": {
     "hormuz": "amber",
-    "taiwan": "amber",
+    "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
     "panama": "yellow",
