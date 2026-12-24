@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T00:56:43.708Z",
+    "generated_at": "2026-12-24T07:17:25.610Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,39 +26,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "U.S. Military Strikes, Disables Eighth Ship Attempting to Breach Iran Blockade — 175 Vessels Redirected",
-        "source": "Breitbart News",
-        "url": "https://www.breitbart.com/politics/2026/12/22/u-s-military-strikes-disables-eighth-ship-attempting-to-breach-iran-blockade-175-vessels-redirected/",
-        "published": "2026-12-23T00:29:34Z",
+        "title": "Bali police seize 1,530 bottles of suspected substandard oil",
+        "source": "Antaranews.com",
+        "url": "https://en.antaranews.com/news/451190/bali-police-seize-1530-bottles-of-suspected-substandard-oil",
+        "published": "2026-12-23T07:16:41Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Stocks stumble as US chip curbs revive AI doubts",
+        "source": "The Irish Times",
+        "url": "https://www.irishtimes.com/business/markets/2026/12/23/stocks-stumble-as-us-chip-curbs-revive-ai-doubts/",
+        "published": "2026-12-23T07:02:30Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Gold rate on December 23: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities",
+        "source": "Livemint",
+        "url": "https://www.livemint.com/money/gold-rate-on-december-23-check-how-much-22k-gold-prices-cost-at-malabar-gold-kalyan-jewellers-tanishq-across-cities-11798005591785.html",
+        "published": "2026-12-23T06:16:35Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Energy Security Trumps Climate Fears, Again",
+        "source": "Wattsupwiththat.com",
+        "url": "https://wattsupwiththat.com/2026/12/22/energy-security-trumps-climate-fears-again/",
+        "published": "2026-12-23T06:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Riyadh under fire: the US-Saudi missile warning deal and the widening war in Saudi Arabia",
+        "source": "Naturalnews.com",
+        "url": "https://www.naturalnews.com/2026-12-23-riyadh-under-fire-the-us-saudi-missile-warning-deal.html",
+        "published": "2026-12-23T06:00:00Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "All I want for Christmas is you (two)! Zoo welcomes penguin chicks named Mariah and Carey",
-        "source": "Dailymail.com",
-        "url": "https://www.dailymail.com/news/article-16389379/Zoo-penguin-chicks-Mariah-Carey.html",
-        "published": "2026-12-23T00:09:38Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Iranian Oil Still Moved Through Iraq in November Despite U.S. Blockade, FGE Says",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Iranian-Oil-Still-Moved-Through-Iraq-in-November-Despite-US-Blockade-FGE-Says.html",
-        "published": "2026-12-23T00:00:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Supercharged, Fuel-Injected Ford 427ci SOHC Cammer V8 Engine",
-        "source": "Bringatrailer.com",
-        "url": "https://bringatrailer.com/listing/engine-395/",
-        "published": "2026-12-22T23:49:14Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "This year, certainty became political snake oil",
-        "source": "Crikey",
-        "url": "https://www.crikey.com.au/2026/12/23/2026-global-uncertainty-ai-supply-chains-populism-china-trump/",
-        "published": "2026-12-22T23:39:21Z",
-        "sentiment": "watch"
       }
     ],
     "taiwan": [
