@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T00:51:42.423Z",
+    "generated_at": "2026-12-25T07:33:25.445Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,39 +26,39 @@
   "news": {
     "hormuz": [
       {
+        "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
+        "source": "Economictimes.com",
+        "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
+        "published": "2026-12-24T05:26:30Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Rupee rises 8 paise to 92.71 against US dollar as crude oil prices fall",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/finance/news/rupee-rises-8-paise-to-92-71-against-us-dollar-as-crude-oil-prices-fall-126122400186_1.html",
+        "published": "2026-12-24T04:55:57Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851511.ece",
+        "published": "2026-12-24T04:43:26Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Oil prices fall over 3% as Trump rules out immediate action against Iran",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html",
+        "published": "2026-12-24T03:35:45Z",
+        "sentiment": "watch"
+      },
+      {
         "title": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
         "source": "Fox News",
         "url": "https://www.foxnews.com/politics/trump-blocks-newsoms-green-agenda-climate-tax-californias-gas-price-battle-continues",
         "published": "2026-12-23T22:11:54Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "Oil Falls as Trump Eases Iran Strike Fears",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/",
-        "published": "2026-12-23T21:42:11Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
-        "published": "2026-12-23T21:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Varifocal liquid lens slims and speeds photography optics",
-        "source": "New Atlas",
-        "url": "https://newatlas.com/photography/flat-liquid-lens-nanoparticles/",
-        "published": "2026-12-23T20:06:13Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
-        "published": "2026-12-23T19:50:40Z",
-        "sentiment": "danger"
       }
     ],
     "taiwan": [
@@ -101,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "yellow",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
