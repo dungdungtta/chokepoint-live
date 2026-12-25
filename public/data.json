@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T20:40:47.136Z",
+    "generated_at": "2026-12-25T00:51:42.423Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,6 +26,27 @@
   "news": {
     "hormuz": [
       {
+        "title": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/politics/trump-blocks-newsoms-green-agenda-climate-tax-californias-gas-price-battle-continues",
+        "published": "2026-12-23T22:11:54Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Oil Falls as Trump Eases Iran Strike Fears",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/",
+        "published": "2026-12-23T21:42:11Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+        "published": "2026-12-23T21:00:00Z",
+        "sentiment": "watch"
+      },
+      {
         "title": "Varifocal liquid lens slims and speeds photography optics",
         "source": "New Atlas",
         "url": "https://newatlas.com/photography/flat-liquid-lens-nanoparticles/",
@@ -38,27 +59,6 @@
         "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
         "published": "2026-12-23T19:50:40Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "Cornered into Conflict: 40 days to win the war? (VIDEOS, PHOTOS)",
-        "source": "Rt-english.com",
-        "url": "https://rt-english.com/news/650501-ukraine-conflict-zelensky-russia-strikes/",
-        "published": "2026-12-23T19:22:17Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "3 great edible food gifts for the holidays that can survive the mail",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/food-drink/3-great-edible-food-gifts-holidays-can-survive-mail",
-        "published": "2026-12-23T19:05:02Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
-        "published": "2026-12-23T18:36:43Z",
-        "sentiment": "watch"
       }
     ],
     "taiwan": [
