@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T07:33:25.445Z",
+    "generated_at": "2026-12-25T15:14:28.913Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,35 @@
   "news": {
     "hormuz": [
       {
-        "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/markets/forex/forex-news/rupee-rises-8-paise-to-92-71-against-us-dollar-in-early-trade/articleshow/137003841.cms",
-        "published": "2026-12-24T05:26:30Z",
+        "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+        "published": "2026-12-24T15:08:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Backpack-sized battery helps NY businesses save on electricity bills",
+        "source": "Boston Herald",
+        "url": "https://www.bostonherald.com/2026/12/24/new-york-battery-power/",
+        "published": "2026-12-24T13:20:25Z",
         "sentiment": "watch"
       },
       {
-        "title": "Rupee rises 8 paise to 92.71 against US dollar as crude oil prices fall",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/finance/news/rupee-rises-8-paise-to-92-71-against-us-dollar-as-crude-oil-prices-fall-126122400186_1.html",
-        "published": "2026-12-24T04:55:57Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851511.ece",
-        "published": "2026-12-24T04:43:26Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Oil prices fall over 3% as Trump rules out immediate action against Iran",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html",
-        "published": "2026-12-24T03:35:45Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/politics/trump-blocks-newsoms-green-agenda-climate-tax-californias-gas-price-battle-continues",
-        "published": "2026-12-23T22:11:54Z",
+        "title": "Lenmen Graphene-Infused Weighted Heating Pad for Neck & Shoulders for $36 + free shipping",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/products/Lenmen/Lenmen-Graphene-Infused-Weighted-Heating-Pad-for-Neck-Shoulders/576018.html",
+        "published": "2026-12-24T12:45:22Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Futures Rise As US-China Truce Extension Keeps Santa Rally Alive, Oil Slides",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
+        "published": "2026-12-24T13:24:49Z",
+        "sentiment": "watch"
+      },
       {
         "title": "A leaked G20 note shows China's true position on Taiwan",
         "source": "ABC News (AU)",
@@ -89,19 +82,12 @@
         "url": "https://www.business-standard.com/world-news/trump-bet-on-quick-victories-abroad-instead-he-faced-repeated-setbacks-126122200462_1.html",
         "published": "2026-12-22T07:53:43Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "We Forgot Something Important When We Introduced Capitalism To China",
-        "source": "Americanthinker.com",
-        "url": "https://www.americanthinker.com/articles/2026/12/we-forgot-something-important-when-we-introduced-capitalism-to-china/",
-        "published": "2026-12-22T05:00:00Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "yellow",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
