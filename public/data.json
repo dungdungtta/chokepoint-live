@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T06:45:22.804Z",
+    "generated_at": "2026-12-26T13:49:03.074Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,39 +26,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "Fuel retailers face ₹1.4 trillion funding needs in FY27 as costs rise",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/industry/news/fuel-retailers-face-1-4-trillion-funding-needs-in-fy27-as-costs-rise-126122500161_1.html",
-        "published": "2026-12-25T06:12:51Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Kamarajar Port Ltd signs 30-year pact with Bothra Shipping to upgrade and operate general cargo berth-1",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/kamarajar-port-ltd-signs-30-year-pact-with-bothra-shipping-to-upgrade-and-operate-general-cargo-berth-1/article71855524.ece",
-        "published": "2026-12-25T04:10:35Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Fanttik Z10 Pro Cordless Hedge Trimmer w/ 6\" Shrubbery & 3.5\" Grass Shear Blades $25.99 + Free Shipping w/ Prime or on $35+",
+        "title": "2.8-Lb Tiki Cat Born Carnivore High Protein Dry Cat Food (Chicken, Herring & Salmon) $7.03 w/ Coupon and S&S + Free Shipping w/ Prime or on $35+",
         "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20586048-fanttik-z10-pro-cordless-hedge-trimmer-w-6-shrubbery-3-5-grass-shear-blades-25-99-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-25T03:59:23Z",
+        "url": "https://slickdeals.net/f/20587098-2-8-lb-tiki-cat-born-carnivore-high-protein-dry-cat-food-chicken-herring-salmon-7-03-w-coupon-and-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-25T12:05:37Z",
         "sentiment": "watch"
       },
       {
-        "title": "Trump hurls broadside at MAGA darling: 'He's gotta get his messaging straight'",
-        "source": "Raw Story",
-        "url": "https://www.rawstory.com/trump-john-mcentee/",
-        "published": "2026-12-25T00:41:01Z",
+        "title": "Strikes reported across Middle East as blast kills",
+        "source": "Israelnationalnews.com",
+        "url": "https://www.israelnationalnews.com/news/439554",
+        "published": "2026-12-25T11:22:13Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Chinese Oil Company Expands in Peru",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/chinese_oil_company_expands_in_peru-25-dec-2026-185386-article/",
+        "published": "2026-12-25T11:00:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "2022 Ducati Streetfighter V4S",
-        "source": "Bringatrailer.com",
-        "url": "https://bringatrailer.com/listing/2022-ducati-streetfighter-v4s-4/",
-        "published": "2026-12-24T20:50:11Z",
+        "title": "15.25-Oz Duncan Hines Classic Dark Chocolate Fudge Cake Mix $1.03 w/ S&S",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20586720-15-25-oz-duncan-hines-classic-dark-chocolate-fudge-cake-mix-1-03-w-s-s",
+        "published": "2026-12-25T09:11:12Z",
         "sentiment": "watch"
+      },
+      {
+        "title": "$89.99 KEEN Utility Kenton Safety Shoes & Work Boots Warehouse Clearance Box Damaged(RRP $226) + Free AU Shipping @ AWB Outlet",
+        "source": "Ozbargain.com.au",
+        "url": "https://www.ozbargain.com.au/node/990424",
+        "published": "2026-12-25T08:59:30Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
@@ -101,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "yellow",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
