@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T13:49:03.074Z",
+    "generated_at": "2026-12-26T18:43:53.524Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,39 +26,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "2.8-Lb Tiki Cat Born Carnivore High Protein Dry Cat Food (Chicken, Herring & Salmon) $7.03 w/ Coupon and S&S + Free Shipping w/ Prime or on $35+",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20587098-2-8-lb-tiki-cat-born-carnivore-high-protein-dry-cat-food-chicken-herring-salmon-7-03-w-coupon-and-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-25T12:05:37Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Strikes reported across Middle East as blast kills",
-        "source": "Israelnationalnews.com",
-        "url": "https://www.israelnationalnews.com/news/439554",
-        "published": "2026-12-25T11:22:13Z",
+        "title": "How is Iran exporting oil despite the US naval blockade?",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
+        "published": "2026-12-25T18:18:20Z",
         "sentiment": "danger"
       },
       {
-        "title": "Chinese Oil Company Expands in Peru",
-        "source": "Rigzone",
-        "url": "https://www.rigzone.com/news/wire/chinese_oil_company_expands_in_peru-25-dec-2026-185386-article/",
-        "published": "2026-12-25T11:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "15.25-Oz Duncan Hines Classic Dark Chocolate Fudge Cake Mix $1.03 w/ S&S",
+        "title": "3-Pack M&G 4-Color Retractable Ballpoint Pens (0.7mm Fine Point) $2.39 w/ S&S + Free Shipping w/ Prime or on $35+",
         "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20586720-15-25-oz-duncan-hines-classic-dark-chocolate-fudge-cake-mix-1-03-w-s-s",
-        "published": "2026-12-25T09:11:12Z",
+        "url": "https://slickdeals.net/f/20588358-3-pack-m-g-4-color-retractable-ballpoint-pens-0-7mm-fine-point-2-39-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-25T17:48:34Z",
         "sentiment": "watch"
       },
       {
-        "title": "$89.99 KEEN Utility Kenton Safety Shoes & Work Boots Warehouse Clearance Box Damaged(RRP $226) + Free AU Shipping @ AWB Outlet",
-        "source": "Ozbargain.com.au",
-        "url": "https://www.ozbargain.com.au/node/990424",
-        "published": "2026-12-25T08:59:30Z",
+        "title": "World@2026: A year of global turbulence as Trump tests the limits of power",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/world-news/world-2026-a-year-of-global-turbulence-as-trump-tests-the-limits-of-power-126122500664_1.html",
+        "published": "2026-12-25T17:20:45Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Strait of Hormuz Latest News Update: Iran Claims Tankers Ablaze After Mine Strikes as Oil Holds Near $90",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
+        "published": "2026-12-25T15:05:39Z",
         "sentiment": "danger"
+      },
+      {
+        "title": "Drivers Catch Christmas Break On Gas Prices Even As Iran Claims New Tanker Hits",
+        "source": "The Daily Caller",
+        "url": "https://dailycaller.com/2026/12/25/gas-prices-falling-christmas-iran-tanker-attacks-strait-of-hormuz-aaa/",
+        "published": "2026-12-25T15:05:00Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
