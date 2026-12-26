@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T20:39:58.283Z",
+    "generated_at": "2026-12-26T00:38:42.677Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,6 +26,20 @@
   "news": {
     "hormuz": [
       {
+        "title": "2022 Ducati Streetfighter V4S",
+        "source": "Bringatrailer.com",
+        "url": "https://bringatrailer.com/listing/2022-ducati-streetfighter-v4s-4/",
+        "published": "2026-12-24T20:50:11Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Diesel prices dip below $5 for the first time since July",
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
+        "published": "2026-12-24T20:46:41Z",
+        "sentiment": "watch"
+      },
+      {
         "title": "Jack Black Balm Squad Intense Therapy SPF 25 Lip Balm 4-Piece Set for $21 + free shipping",
         "source": "Dealnews.com",
         "url": "https://www.dealnews.com/Jack-Black-Balm-Squad-Intense-Therapy-SPF-25-Lip-Balm-4-Piece-Set-for-21-free-shipping/22535783.html",
@@ -44,20 +58,6 @@
         "source": "Dealnews.com",
         "url": "https://www.dealnews.com/Perlier-Mandorla-Almond-Elasticizing-Body-Oil-for-29-free-shipping/22535717.html",
         "published": "2026-12-24T19:06:38Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "These Zombie Energy Projects Are Rising From the Dead",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
-        "published": "2026-12-24T18:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "4-Oz OGX Renewing Argan Oil of Morocco Weightless Healing Dry Oil Spray $4.12 w/ S&S + Free Shipping w/ Prime or on $35+",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20584062-4-oz-ogx-renewing-argan-oil-of-morocco-weightless-healing-dry-oil-spray-4-12-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-24T16:44:38Z",
         "sentiment": "watch"
       }
     ],
