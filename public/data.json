@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T08:35:37.206Z",
+    "generated_at": "2026-12-27T15:42:00.131Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Indian Oil Marketing Companies Funding Gap FY27: Indian OMCs Face ₹1.4 Lakh Crore Funding Need in FY27 as Crude Volatility Raises Debt Risks, ETEnergyworld",
-        "source": "The Times of India",
-        "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/indian-omcs-face-1-4-lakh-crore-funding-requirement-in-fy27-amid-crude-price-volatility-careedge/137054706",
-        "published": "2026-12-26T08:03:07Z",
+        "title": "Cyberattacks on luxury yachts are rising, lawyers and advisers tell FT",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/luxury-yacht-cyberattacks-cctv-blackmail-ft",
+        "published": "2026-12-26T14:33:27Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Groundbreaking report details Italy’s complicity in the Gaza genocide",
+        "source": "Mondoweiss",
+        "url": "https://mondoweiss.net/2026/12/groundbreaking-report-details-italys-complicity-in-the-gaza-genocide/",
+        "published": "2026-12-26T14:30:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up",
-        "source": "Livemint",
-        "url": "https://www.livemint.com/companies/news/indian-oil-companies-face-rising-debt-risks-in-fy27-as-crude-costs-lpg-losses-and-capex-pile-up-11798266552377.html",
-        "published": "2026-12-26T07:14:20Z",
+        "title": "Kobalt 16-oz. Smooth Face Fiberglass Claw Hammer for $13 + free shipping w/ $25",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Kobalt-16-oz-Smooth-Face-Fiberglass-Claw-Hammer-for-13-free-shipping-w-25/22539929.html",
+        "published": "2026-12-26T13:16:49Z",
         "sentiment": "watch"
       },
       {
-        "title": "Vincent Durac: Another turbulent and violent year in Middle East nears an end",
-        "source": "The Irish Times",
-        "url": "https://www.irishtimes.com/life-style/people/2026/12/26/another-turbulent-and-violent-year-in-middle-east-nears-an-end/",
-        "published": "2026-12-26T06:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Diesel price reprieve nears end as futures reverse, geopolitical risks resurface",
-        "source": "Naturalnews.com",
-        "url": "https://www.naturalnews.com/2026-12-26-diesel-reprieve-nears-end-as-futures-reverse.html",
-        "published": "2026-12-26T06:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "11.5-Oz Hellmann's Avocado Oil Mayonnaise Dressing Squeeze Bottle $2.32 w/ S&S + Free Shipping w/ Prime or on $35+",
+        "title": "4-Count SheaMoisture African Black Soap Bar $10.70 w/ S&S",
         "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20590194-11-5-oz-hellmann-s-avocado-oil-mayonnaise-dressing-squeeze-bottle-2-32-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-26T05:55:26Z",
+        "url": "https://slickdeals.net/f/20591049-4-count-sheamoisture-african-black-soap-bar-10-70-w-s-s",
+        "published": "2026-12-26T13:02:03Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "West Asia crisis shapes India's energy landscape in 2026 as fuel imports diversify and domestic exploration gains momentum",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/news/west-asia-crisis-shapes-indias-energy-landscape-in-2026-as-fuel-imports-diversify-and-domestic-exploration-gains-momentum/article71858945.ece",
+        "published": "2026-12-26T11:34:18Z",
         "sentiment": "watch"
       }
     ],
@@ -101,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "yellow",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
