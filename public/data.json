@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T20:08:58.866Z",
+    "generated_at": "2026-12-27T23:58:34.005Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -25,6 +25,13 @@
   },
   "news": {
     "hormuz": [
+      {
+        "title": "8-Oz Neutrogena Gentle Foaming Face Wash w/ Glycerin $3.83 w/ S&S + Free Shipping w/ Prime or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20592297-8-oz-neutrogena-gentle-foaming-face-wash-w-glycerin-3-83-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-26T20:41:06Z",
+        "sentiment": "watch"
+      },
       {
         "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
         "source": "CNBC",
@@ -51,13 +58,6 @@
         "source": "Dealnews.com",
         "url": "https://www.dealnews.com/Kobalt-16-oz-Smooth-Face-Fiberglass-Claw-Hammer-for-13-free-shipping-w-25/22539929.html",
         "published": "2026-12-26T13:16:49Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "4-Count SheaMoisture African Black Soap Bar $10.70 w/ S&S",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20591049-4-count-sheamoisture-african-black-soap-bar-10-70-w-s-s",
-        "published": "2026-12-26T13:02:03Z",
         "sentiment": "watch"
       }
     ],
