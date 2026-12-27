@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T15:42:00.131Z",
+    "generated_at": "2026-12-27T20:08:58.866Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -25,6 +25,13 @@
   },
   "news": {
     "hormuz": [
+      {
+        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+        "published": "2026-12-26T16:55:20Z",
+        "sentiment": "danger"
+      },
       {
         "title": "Cyberattacks on luxury yachts are rising, lawyers and advisers tell FT",
         "source": "The Next Web",
@@ -51,13 +58,6 @@
         "source": "Slickdeals.net",
         "url": "https://slickdeals.net/f/20591049-4-count-sheamoisture-african-black-soap-bar-10-70-w-s-s",
         "published": "2026-12-26T13:02:03Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "West Asia crisis shapes India's energy landscape in 2026 as fuel imports diversify and domestic exploration gains momentum",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/news/west-asia-crisis-shapes-indias-energy-landscape-in-2026-as-fuel-imports-diversify-and-domestic-exploration-gains-momentum/article71858945.ece",
-        "published": "2026-12-26T11:34:18Z",
         "sentiment": "watch"
       }
     ],
