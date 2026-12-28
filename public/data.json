@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T23:58:34.005Z",
+    "generated_at": "2026-12-28T06:00:23.396Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "8-Oz Neutrogena Gentle Foaming Face Wash w/ Glycerin $3.83 w/ S&S + Free Shipping w/ Prime or on $35+",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20592297-8-oz-neutrogena-gentle-foaming-face-wash-w-glycerin-3-83-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-26T20:41:06Z",
+        "title": "From crisis management to energy security: India's oil sector outlook 2027",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/from-crisis-management-to-energy-security-india-s-oil-sector-outlook-2027-126122700176_1.html",
+        "published": "2026-12-27T05:55:32Z",
         "sentiment": "watch"
       },
       {
-        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-        "published": "2026-12-26T16:55:20Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Cyberattacks on luxury yachts are rising, lawyers and advisers tell FT",
-        "source": "The Next Web",
-        "url": "https://thenextweb.com/news/luxury-yacht-cyberattacks-cctv-blackmail-ft",
-        "published": "2026-12-26T14:33:27Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Groundbreaking report details Italy’s complicity in the Gaza genocide",
-        "source": "Mondoweiss",
-        "url": "https://mondoweiss.net/2026/12/groundbreaking-report-details-italys-complicity-in-the-gaza-genocide/",
-        "published": "2026-12-26T14:30:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Kobalt 16-oz. Smooth Face Fiberglass Claw Hammer for $13 + free shipping w/ $25",
+        "title": "Penguin Wellness Calm Duo Peppermint Lavender CBD Cream & Mint CBD Oil for $78 + free shipping on orders over $75",
         "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Kobalt-16-oz-Smooth-Face-Fiberglass-Claw-Hammer-for-13-free-shipping-w-25/22539929.html",
-        "published": "2026-12-26T13:16:49Z",
+        "url": "https://www.dealnews.com/Penguin-Wellness-Calm-Duo-Peppermint-Lavender-CBD-Cream-Mint-CBD-Oil-for-78-free-shipping-on-orders-over-75/22533067.html",
+        "published": "2026-12-27T05:01:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "'Russia has about 45 and we have one': Trump voices frustration over US icebreaker fleet; why it matters",
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/defence/international/russia-has-about-45-and-we-have-one-trump-voices-frustration-over-us-icebreaker-fleet-why-it-matters/articleshow/137075138.cms",
+        "published": "2026-12-27T05:00:10Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "How the US Economic War Broke Iran’s Once-Praised Health System",
+        "source": "Rsn.org",
+        "url": "https://www.rsn.org/001/how-the-us-economic-war-broke-irans-oncepraised-health-system.html",
+        "published": "2026-12-27T03:38:03Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "8-Oz Her Fantasy Box Unscented Hydrating Body Oil $9.47 & More w/ S&S + Free Shipping w/ Prime or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20593143-8-oz-her-fantasy-box-unscented-hydrating-body-oil-9-47-more-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-27T02:49:49Z",
         "sentiment": "watch"
       }
     ],
