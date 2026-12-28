@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T06:00:23.396Z",
+    "generated_at": "2026-12-28T16:21:52.952Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,31 @@
   "news": {
     "hormuz": [
       {
-        "title": "From crisis management to energy security: India's oil sector outlook 2027",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/economy/news/from-crisis-management-to-energy-security-india-s-oil-sector-outlook-2027-126122700176_1.html",
-        "published": "2026-12-27T05:55:32Z",
+        "title": "Riyadh Braces for Surge in Land Development as White Land Fee Deadline Nears",
+        "source": "Aawsat.com",
+        "url": "https://english.aawsat.com/business/5357383-riyadh-braces-surge-land-development-white-land-fee-deadline-nears",
+        "published": "2026-12-27T14:50:21Z",
         "sentiment": "watch"
       },
       {
-        "title": "Penguin Wellness Calm Duo Peppermint Lavender CBD Cream & Mint CBD Oil for $78 + free shipping on orders over $75",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Penguin-Wellness-Calm-Duo-Peppermint-Lavender-CBD-Cream-Mint-CBD-Oil-for-78-free-shipping-on-orders-over-75/22533067.html",
-        "published": "2026-12-27T05:01:00Z",
+        "title": "Global shipping banks on resilience",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/economy/logistics/global-shipping-banks-on-resilience/article71862333.ece",
+        "published": "2026-12-27T14:23:13Z",
         "sentiment": "watch"
       },
       {
-        "title": "'Russia has about 45 and we have one': Trump voices frustration over US icebreaker fleet; why it matters",
-        "source": "The Times of India",
-        "url": "https://timesofindia.indiatimes.com/defence/international/russia-has-about-45-and-we-have-one-trump-voices-frustration-over-us-icebreaker-fleet-why-it-matters/articleshow/137075138.cms",
-        "published": "2026-12-27T05:00:10Z",
+        "title": "1965 Chrysler 300L Hardtop",
+        "source": "Bringatrailer.com",
+        "url": "https://bringatrailer.com/listing/1965-chrysler-300l-7/",
+        "published": "2026-12-27T13:50:06Z",
         "sentiment": "watch"
       },
       {
-        "title": "How the US Economic War Broke Iran’s Once-Praised Health System",
-        "source": "Rsn.org",
-        "url": "https://www.rsn.org/001/how-the-us-economic-war-broke-irans-oncepraised-health-system.html",
-        "published": "2026-12-27T03:38:03Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "8-Oz Her Fantasy Box Unscented Hydrating Body Oil $9.47 & More w/ S&S + Free Shipping w/ Prime or on $35+",
+        "title": "$3.99: Neutrogena Oil Free Pink Grapefruit Acne Face Scrub, 6.7 oz at Woot!",
         "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20593143-8-oz-her-fantasy-box-unscented-hydrating-body-oil-9-47-more-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-27T02:49:49Z",
+        "url": "https://slickdeals.net/f/20594898-3-99-neutrogena-oil-free-pink-grapefruit-acne-face-scrub-6-7-oz-at-woot",
+        "published": "2026-12-27T13:30:02Z",
         "sentiment": "watch"
       }
     ],
@@ -101,7 +94,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "yellow",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
