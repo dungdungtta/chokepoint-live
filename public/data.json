@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T07:44:52.328Z",
+    "generated_at": "2026-12-29T15:59:58.447Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,75 +26,68 @@
   "news": {
     "hormuz": [
       {
-        "title": "Trump says US military has launched a strike on Cuba and ‘destroyed’ a facility in Havana's port",
-        "source": "TheJournal.ie",
-        "url": "https://www.thejournal.ie/trump-us-military-strike-cuba-7270179-Dec2026/",
-        "published": "2026-12-28T07:33:03Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Government shifts focus to highway upkeep, shipbuilding capacity expansion in 2027",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/news/economy/infrastructure/government-shifts-focus-to-highway-upkeep-shipbuilding-capacity-expansion-in-2027/articleshow/137099755.cms",
-        "published": "2026-12-28T06:31:51Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "The Sculptures We Loved in 2026 (106 Photos)",
-        "source": "Streetartutopia.com",
-        "url": "https://streetartutopia.com/2026/12/28/106-most-loved-sculptures-statues-2026/",
-        "published": "2026-12-28T06:30:32Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Govt prioritises highway upkeep, shipbuilding capacity expansion in 2027",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/industry/news/govt-prioritises-highway-upkeep-shipbuilding-capacity-expansion-in-2027-126122800283_1.html",
-        "published": "2026-12-28T06:29:48Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Iran rules out uranium transfer as US seeks direct talks",
-        "source": "Hurriyet Daily News",
-        "url": "https://www.hurriyetdailynews.com/iran-rules-out-uranium-transfer-as-us-seeks-direct-talks-231086",
-        "published": "2026-12-28T06:10:47Z",
+        "title": "Icy Hot & Aspercreme Pain Relief Deals at Target: $3 off w/ Target Circle coupon + free shipping on eligible items",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Icy-Hot-Aspercreme-Pain-Relief-Deals-at-Target-3-off-w-Target-Circle-coupon-free-shipping-on-eligible-items/22545501.html",
+        "published": "2026-12-28T15:55:55Z",
         "sentiment": "neutral"
+      },
+      {
+        "title": "India holds its ground in a difficult year",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/opinion/india-holds-its-ground-in-a-difficult-year/article71866038.ece",
+        "published": "2026-12-28T15:44:42Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "US-Cuba relations: Nearly seven decades of tensions",
+        "source": "VOA News",
+        "url": "https://www.voanews.com/a/us-cuba-relations-nearly-seven-decades-of-tensions/8240866.html",
+        "published": "2026-12-28T14:06:31Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "MARK ALMOND: Trump is behaving like a senile old man whose half-cocked war with Cuba could end in a hostage crisis",
+        "source": "Dailymail.com",
+        "url": "https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html",
+        "published": "2026-12-28T13:51:27Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "Taiwan Fires Back At Trump Over 'Erroneous Remarks' Saying Island Belongs To China",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/geopolitical/taiwan-fires-back-trump-over-erroneous-remarks-saying-island-belongs-china",
+        "published": "2026-12-28T14:45:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "MARK ALMOND: Trump is behaving like a senile old man whose half-cocked war with Cuba could end in a hostage crisis",
+        "source": "Dailymail.com",
+        "url": "https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html",
+        "published": "2026-12-28T13:51:27Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs",
+        "published": "2026-12-28T13:14:12Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill He Won't Sign but Will Let Become Law",
+        "source": "Ibtimes.com.au",
+        "url": "https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101",
+        "published": "2026-12-28T11:40:50Z",
+        "sentiment": "danger"
+      },
       {
         "title": "Futures Rise As US-China Truce Extension Keeps Santa Rally Alive, Oil Slides",
         "source": "Zerohedge.com",
         "url": "https://www.zerohedge.com/markets/futures-rise-us-china-truce-extension-keeps-santa-rally-alive-oil-slides",
         "published": "2026-12-24T13:24:49Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "A leaked G20 note shows China's true position on Taiwan",
-        "source": "ABC News (AU)",
-        "url": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
-        "published": "2026-12-23T18:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
-        "source": "War on the Rocks",
-        "url": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
-        "published": "2026-12-23T08:30:41Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps",
-        "published": "2026-12-22T13:27:25Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Trump bet on quick victories abroad, instead he faced repeated setbacks",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/world-news/trump-bet-on-quick-victories-abroad-instead-he-faced-repeated-setbacks-126122200462_1.html",
-        "published": "2026-12-22T07:53:43Z",
         "sentiment": "watch"
       }
     ],
@@ -102,7 +95,7 @@
   },
   "zones": {
     "hormuz": "amber",
-    "taiwan": "yellow",
+    "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
     "panama": "yellow",
