@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T16:21:52.952Z",
+    "generated_at": "2026-12-29T00:44:58.400Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,31 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Riyadh Braces for Surge in Land Development as White Land Fee Deadline Nears",
-        "source": "Aawsat.com",
-        "url": "https://english.aawsat.com/business/5357383-riyadh-braces-surge-land-development-white-land-fee-deadline-nears",
-        "published": "2026-12-27T14:50:21Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Global shipping banks on resilience",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/economy/logistics/global-shipping-banks-on-resilience/article71862333.ece",
-        "published": "2026-12-27T14:23:13Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "1965 Chrysler 300L Hardtop",
-        "source": "Bringatrailer.com",
-        "url": "https://bringatrailer.com/listing/1965-chrysler-300l-7/",
-        "published": "2026-12-27T13:50:06Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "$3.99: Neutrogena Oil Free Pink Grapefruit Acne Face Scrub, 6.7 oz at Woot!",
+        "title": "Febreze Plug Scent Booster Starter Kit w/ 2 Gain Original Refills $8.35 w/ Coupon + S&S",
         "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20594898-3-99-neutrogena-oil-free-pink-grapefruit-acne-face-scrub-6-7-oz-at-woot",
-        "published": "2026-12-27T13:30:02Z",
+        "url": "https://slickdeals.net/f/20596740-febreze-plug-scent-booster-starter-kit-w-2-gain-original-refills-8-35-w-coupon-s-s",
+        "published": "2026-12-28T00:22:10Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+        "source": "CNA",
+        "url": "https://www.channelnewsasia.com/business/bank-japan-debated-inflationary-impact-weak-yen-december-summary-shows-6738791",
+        "published": "2026-12-28T00:17:49Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Ulta Love Your Skin Sale: Up to 50% off + free shipping w/ $35",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Ulta-Love-Your-Skin-Sale-Up-to-50-off-free-shipping-w-35/22542863.html",
+        "published": "2026-12-27T22:30:12Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "A three-coalition strategy to restore Red Sea security",
+        "source": "Wnd.com",
+        "url": "https://www.wnd.com/2026/12/three-coalition-strategy-restore-red-sea-security/",
+        "published": "2026-12-27T22:16:13Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "S’pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes",
+        "source": "The Straits Times",
+        "url": "https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes",
+        "published": "2026-12-27T22:02:52Z",
         "sentiment": "watch"
       }
     ],
