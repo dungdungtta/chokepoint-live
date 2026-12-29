@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T15:59:58.447Z",
+    "generated_at": "2026-12-29T22:09:59.071Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,31 +26,31 @@
   "news": {
     "hormuz": [
       {
-        "title": "Icy Hot & Aspercreme Pain Relief Deals at Target: $3 off w/ Target Circle coupon + free shipping on eligible items",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Icy-Hot-Aspercreme-Pain-Relief-Deals-at-Target-3-off-w-Target-Circle-coupon-free-shipping-on-eligible-items/22545501.html",
-        "published": "2026-12-28T15:55:55Z",
-        "sentiment": "neutral"
+        "title": "US Opens New Front Against Cuba, Warning Of More Action As Russia, China, Iran Ties Raise Stakes",
+        "source": "Radio Free Europe/ Radio Liberty",
+        "url": "https://www.rferl.org/a/us-cuba-strikes-trump-russia-china-iran/33929518.html",
+        "published": "2026-12-28T21:41:11Z",
+        "sentiment": "danger"
       },
       {
-        "title": "India holds its ground in a difficult year",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/opinion/india-holds-its-ground-in-a-difficult-year/article71866038.ece",
-        "published": "2026-12-28T15:44:42Z",
+        "title": "Trump Bookends Turbulent Year With Donroe",
+        "source": "The Daily Caller",
+        "url": "https://dailycaller.com/2026/12/28/trump-donroe-doctrine-cuba-venezuela-maduro/",
+        "published": "2026-12-28T21:19:29Z",
         "sentiment": "watch"
       },
       {
-        "title": "US-Cuba relations: Nearly seven decades of tensions",
-        "source": "VOA News",
-        "url": "https://www.voanews.com/a/us-cuba-relations-nearly-seven-decades-of-tensions/8240866.html",
-        "published": "2026-12-28T14:06:31Z",
+        "title": "Crude Falls as Stronger Dollar Limits Gains",
+        "source": "Rigzone",
+        "url": "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/",
+        "published": "2026-12-28T20:35:27Z",
         "sentiment": "watch"
       },
       {
-        "title": "MARK ALMOND: Trump is behaving like a senile old man whose half-cocked war with Cuba could end in a hostage crisis",
-        "source": "Dailymail.com",
-        "url": "https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html",
-        "published": "2026-12-28T13:51:27Z",
+        "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/",
+        "published": "2026-12-28T20:09:24Z",
         "sentiment": "danger"
       }
     ],
