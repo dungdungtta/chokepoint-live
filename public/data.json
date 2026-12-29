@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T00:44:58.400Z",
+    "generated_at": "2026-12-29T07:44:52.328Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,39 +26,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "Febreze Plug Scent Booster Starter Kit w/ 2 Gain Original Refills $8.35 w/ Coupon + S&S",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20596740-febreze-plug-scent-booster-starter-kit-w-2-gain-original-refills-8-35-w-coupon-s-s",
-        "published": "2026-12-28T00:22:10Z",
+        "title": "Trump says US military has launched a strike on Cuba and ‘destroyed’ a facility in Havana's port",
+        "source": "TheJournal.ie",
+        "url": "https://www.thejournal.ie/trump-us-military-strike-cuba-7270179-Dec2026/",
+        "published": "2026-12-28T07:33:03Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Government shifts focus to highway upkeep, shipbuilding capacity expansion in 2027",
+        "source": "Economictimes.com",
+        "url": "https://m.economictimes.com/news/economy/infrastructure/government-shifts-focus-to-highway-upkeep-shipbuilding-capacity-expansion-in-2027/articleshow/137099755.cms",
+        "published": "2026-12-28T06:31:51Z",
         "sentiment": "watch"
       },
       {
-        "title": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
-        "source": "CNA",
-        "url": "https://www.channelnewsasia.com/business/bank-japan-debated-inflationary-impact-weak-yen-december-summary-shows-6738791",
-        "published": "2026-12-28T00:17:49Z",
+        "title": "The Sculptures We Loved in 2026 (106 Photos)",
+        "source": "Streetartutopia.com",
+        "url": "https://streetartutopia.com/2026/12/28/106-most-loved-sculptures-statues-2026/",
+        "published": "2026-12-28T06:30:32Z",
         "sentiment": "watch"
       },
       {
-        "title": "Ulta Love Your Skin Sale: Up to 50% off + free shipping w/ $35",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Ulta-Love-Your-Skin-Sale-Up-to-50-off-free-shipping-w-35/22542863.html",
-        "published": "2026-12-27T22:30:12Z",
+        "title": "Govt prioritises highway upkeep, shipbuilding capacity expansion in 2027",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/industry/news/govt-prioritises-highway-upkeep-shipbuilding-capacity-expansion-in-2027-126122800283_1.html",
+        "published": "2026-12-28T06:29:48Z",
         "sentiment": "watch"
       },
       {
-        "title": "A three-coalition strategy to restore Red Sea security",
-        "source": "Wnd.com",
-        "url": "https://www.wnd.com/2026/12/three-coalition-strategy-restore-red-sea-security/",
-        "published": "2026-12-27T22:16:13Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "S’pore investors, home owners can look to upcoming Fed minutes for clues on further rate hikes",
-        "source": "The Straits Times",
-        "url": "https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes",
-        "published": "2026-12-27T22:02:52Z",
-        "sentiment": "watch"
+        "title": "Iran rules out uranium transfer as US seeks direct talks",
+        "source": "Hurriyet Daily News",
+        "url": "https://www.hurriyetdailynews.com/iran-rules-out-uranium-transfer-as-us-seeks-direct-talks-231086",
+        "published": "2026-12-28T06:10:47Z",
+        "sentiment": "neutral"
       }
     ],
     "taiwan": [
@@ -101,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "yellow",
+    "hormuz": "amber",
     "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
