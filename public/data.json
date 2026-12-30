@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T17:35:52.616Z",
+    "generated_at": "2026-12-30T22:58:42.253Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,38 +26,38 @@
   "news": {
     "hormuz": [
       {
-        "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
-        "published": "2026-12-29T17:30:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "\"Even If You Asked Somebody To Write Fiction\": Tanker Boss Marvels As Hormuz Crisis Doubles Profits To $27 Billion",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/energy/even-if-you-asked-somebody-write-fiction-tanker-boss-marvels-hormuz-crisis-doubles-profits",
-        "published": "2026-12-29T17:25:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Amazon Basic Care 200-mg Ibuprofen Tablets 100-Count for $1.99 via Sub & Save + free shipping w/ Prime",
+        "title": "KN95 5-Layer Face Masks 50-Pack for $10 + free shipping w/ Prime",
         "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Amazon-Basic-Care-200-mg-Ibuprofen-Tablets-100-Count-for-1-99-via-Sub-Save-free-shipping-w-Prime/22548648.html",
-        "published": "2026-12-29T16:12:59Z",
+        "url": "https://www.dealnews.com/KN95-5-Layer-Face-Masks-50-Pack-for-10-free-shipping-w-Prime/22549148.html",
+        "published": "2026-12-29T22:38:41Z",
         "sentiment": "watch"
       },
       {
-        "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
-        "published": "2026-12-29T16:08:35Z",
+        "title": "The Russia-Size Hole in Trump’s Cuba Strategy",
+        "source": "The Atlantic",
+        "url": "https://www.theatlantic.com/national-security/2026/12/russia-cuba-trump-putin/689991/?utm_source=feed",
+        "published": "2026-12-29T22:01:12Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+        "published": "2026-12-29T22:00:00Z",
         "sentiment": "danger"
       },
       {
-        "title": "Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-fall-on-fo-expiry-rupee-weakens-to-six-week-low/article71868474.ece",
-        "published": "2026-12-29T15:20:09Z",
+        "title": "Cuba’s Leading Neuroscientist on the Global Health Impacts of Trump’s Blockade",
+        "source": "Progressive.org",
+        "url": "https://progressive.org/latest/cubas-leading-neuroscientist-on-the-global-health-impacts-of-trumps-blockade-escalante-122826/",
+        "published": "2026-12-29T21:24:53Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/379f92e23ad816d5",
+        "published": "2026-12-29T21:02:17Z",
         "sentiment": "watch"
       }
     ],
