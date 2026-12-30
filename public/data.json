@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T09:58:02.497Z",
+    "generated_at": "2026-12-30T17:35:52.616Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,87 +26,87 @@
   "news": {
     "hormuz": [
       {
-        "title": "Biggest car news stories 2026: huge events that shook the motoring world",
-        "source": "AutoExpress",
-        "url": "https://www.autoexpress.co.uk/review-year/371171/biggest-car-news-stories-2026-huge-events-shook-motoring-world",
-        "published": "2026-12-29T09:55:21Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Oil rises as Hormuz tanker attacks revive supply concerns",
-        "source": "RTE",
-        "url": "https://www.rte.ie/news/business/2026/1229/1604213-world-oil-prices/",
-        "published": "2026-12-29T09:49:03Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
+        "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
         "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html",
-        "published": "2026-12-29T09:45:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/",
-        "published": "2026-12-29T08:56:22Z",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
+        "published": "2026-12-29T17:30:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Indian sailor killed in Hormuz drone attack",
-        "source": "Rt-english.com",
-        "url": "https://rt-english.com/india/650773-indian-sailor-hormuz-attack/",
-        "published": "2026-12-29T08:13:24Z",
+        "title": "\"Even If You Asked Somebody To Write Fiction\": Tanker Boss Marvels As Hormuz Crisis Doubles Profits To $27 Billion",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/energy/even-if-you-asked-somebody-write-fiction-tanker-boss-marvels-hormuz-crisis-doubles-profits",
+        "published": "2026-12-29T17:25:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Amazon Basic Care 200-mg Ibuprofen Tablets 100-Count for $1.99 via Sub & Save + free shipping w/ Prime",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Amazon-Basic-Care-200-mg-Ibuprofen-Tablets-100-Count-for-1-99-via-Sub-Save-free-shipping-w-Prime/22548648.html",
+        "published": "2026-12-29T16:12:59Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/",
+        "published": "2026-12-29T16:08:35Z",
         "sentiment": "danger"
+      },
+      {
+        "title": "Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-fall-on-fo-expiry-rupee-weakens-to-six-week-low/article71868474.ece",
+        "published": "2026-12-29T15:20:09Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Great Hemispheric Resource Grab: Is Cuban Cobalt Next On Trump's Radar",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/commodities/great-hemispheric-resource-grab-cuban-cobalt-next-trumps-radar",
+        "published": "2026-12-29T16:10:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "China urges Trump to stop military action in Cuba and warns of heading down 'a dangerous path'",
+        "source": "Dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16399735/China-urges-Trump-stop-military-action-Cuba-warns-heading-dangerous-path.html",
+        "published": "2026-12-29T14:56:36Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
+        "published": "2026-12-29T13:49:17Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Futures Slip As Global Bond Rout Sends 10Y Yield To 5.10% Ahead Of Year's Final Coupon Auction",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+        "published": "2026-12-29T13:25:24Z",
+        "sentiment": "watch"
+      },
       {
         "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
         "source": "Al Jazeera English",
         "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties",
         "published": "2026-12-29T06:31:25Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "Trump's Cuba strikes give autocrats a playbook to act against neighbours",
-        "source": "ABC News (AU)",
-        "url": "https://www.abc.net.au/news/2026-12-29/donald-trumps-cuba-strikes-give-autocrats-a-playbook/107542446",
-        "published": "2026-12-29T01:55:04Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Taiwan Fires Back At Trump Over 'Erroneous Remarks' Saying Island Belongs To China",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/geopolitical/taiwan-fires-back-trump-over-erroneous-remarks-saying-island-belongs-china",
-        "published": "2026-12-28T14:45:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "MARK ALMOND: Trump is behaving like a senile old man whose half-cocked war with Cuba could end in a hostage crisis",
-        "source": "Dailymail.com",
-        "url": "https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html",
-        "published": "2026-12-28T13:51:27Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs",
-        "published": "2026-12-28T13:14:12Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
-    "taiwan": "red",
+    "hormuz": "amber",
+    "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
     "panama": "yellow",
-    "korea": "amber"
+    "korea": "yellow"
   },
   "thresholds": {
     "brent_alert": 110,
