@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T11:38:53.043Z",
+    "generated_at": "2026-12-31T19:04:00.906Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Houthis claim new strikes on Saudi energy facilities",
-        "source": "Rt-english.com",
-        "url": "https://rt-english.com/news/650824-houthis-saudi-energy-facilities-strikes/",
-        "published": "2026-12-30T11:23:55Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
-        "published": "2026-12-30T10:49:17Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Oil falls over 1% as investors shrug off recent attacks",
-        "source": "RTE",
-        "url": "https://www.rte.ie/news/business/2026/1230/1604310-world-oil-prices/",
-        "published": "2026-12-30T10:08:10Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/",
-        "published": "2026-12-30T09:59:04Z",
+        "title": "Verb 4-Piece Limitless Shine Hair Care Kit for $39 + free shipping",
+        "source": "Dealnews.com",
+        "url": "https://www.dealnews.com/Verb-4-Piece-Limitless-Shine-Hair-Care-Kit-for-39-free-shipping/22551427.html",
+        "published": "2026-12-30T18:45:11Z",
         "sentiment": "watch"
       },
       {
-        "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
-        "published": "2026-12-30T09:30:00Z",
+        "title": "2026 economic year in review",
+        "source": "Rt-english.com",
+        "url": "https://rt-english.com/business/650851-2026-economic-year-review/",
+        "published": "2026-12-30T18:03:40Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
+        "published": "2026-12-30T17:47:13Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
+        "published": "2026-12-30T17:24:00Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Year in Review: How the Strait of Hormuz Became Shipping’s Defining Crisis of 2026",
+        "source": "WWD",
+        "url": "https://wwd.com/sourcing-journal/logistics/year-in-review-strait-of-hormuz-2026-iran-war-disruptions-cargo-1239515186/",
+        "published": "2026-12-30T17:00:00Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Exclusive -- National Security Group Touts Trump’s 2026 Foreign Policy Achievements",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/politics/2026/12/30/exclusive-national-security-group-touts-trumps-2026-foreign-policy-achievements/",
+        "published": "2026-12-30T14:38:58Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Great Hemispheric Resource Grab: Is Cuban Cobalt Next On Trump's Radar",
         "source": "Zerohedge.com",
@@ -89,19 +96,12 @@
         "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
         "published": "2026-12-29T13:25:24Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties",
-        "published": "2026-12-29T06:31:25Z",
-        "sentiment": "danger"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
+    "hormuz": "amber",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
