@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T03:37:41.231Z",
+    "generated_at": "2026-12-31T11:38:53.043Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,39 +26,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "Houthis demand evacuation of Saudi Arabia's Red Sea ports",
-        "source": "Israelnationalnews.com",
-        "url": "https://www.israelnationalnews.com/news/439936",
-        "published": "2026-12-30T03:17:29Z",
-        "sentiment": "watch"
+        "title": "Houthis claim new strikes on Saudi energy facilities",
+        "source": "Rt-english.com",
+        "url": "https://rt-english.com/news/650824-houthis-saudi-energy-facilities-strikes/",
+        "published": "2026-12-30T11:23:55Z",
+        "sentiment": "danger"
       },
       {
-        "title": "'Half-baked at best': Ex-GOP chair picks apart Trump White House's third Cuba excuse",
-        "source": "Raw Story",
-        "url": "https://www.rawstory.com/michael-steele-2678888832/",
-        "published": "2026-12-30T02:47:57Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+        "title": "Why Iran has warned South Korea over naval operations near Hormuz",
         "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
-        "published": "2026-12-30T02:30:36Z",
+        "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
+        "published": "2026-12-30T10:49:17Z",
         "sentiment": "danger"
       },
       {
-        "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
-        "published": "2026-12-30T02:08:06Z",
+        "title": "Oil falls over 1% as investors shrug off recent attacks",
+        "source": "RTE",
+        "url": "https://www.rte.ie/news/business/2026/1230/1604310-world-oil-prices/",
+        "published": "2026-12-30T10:08:10Z",
         "sentiment": "danger"
       },
       {
-        "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
-        "published": "2026-12-30T01:32:20Z",
-        "sentiment": "danger"
+        "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
+        "source": "gcaptain.com",
+        "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/",
+        "published": "2026-12-30T09:59:04Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+        "published": "2026-12-30T09:30:00Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
