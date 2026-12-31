@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T22:58:42.253Z",
+    "generated_at": "2026-12-31T03:37:41.231Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,39 +26,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "KN95 5-Layer Face Masks 50-Pack for $10 + free shipping w/ Prime",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/KN95-5-Layer-Face-Masks-50-Pack-for-10-free-shipping-w-Prime/22549148.html",
-        "published": "2026-12-29T22:38:41Z",
+        "title": "Houthis demand evacuation of Saudi Arabia's Red Sea ports",
+        "source": "Israelnationalnews.com",
+        "url": "https://www.israelnationalnews.com/news/439936",
+        "published": "2026-12-30T03:17:29Z",
         "sentiment": "watch"
       },
       {
-        "title": "The Russia-Size Hole in Trump’s Cuba Strategy",
-        "source": "The Atlantic",
-        "url": "https://www.theatlantic.com/national-security/2026/12/russia-cuba-trump-putin/689991/?utm_source=feed",
-        "published": "2026-12-29T22:01:12Z",
+        "title": "'Half-baked at best': Ex-GOP chair picks apart Trump White House's third Cuba excuse",
+        "source": "Raw Story",
+        "url": "https://www.rawstory.com/michael-steele-2678888832/",
+        "published": "2026-12-30T02:47:57Z",
         "sentiment": "watch"
       },
       {
-        "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
-        "published": "2026-12-29T22:00:00Z",
+        "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+        "published": "2026-12-30T02:30:36Z",
         "sentiment": "danger"
       },
       {
-        "title": "Cuba’s Leading Neuroscientist on the Global Health Impacts of Trump’s Blockade",
-        "source": "Progressive.org",
-        "url": "https://progressive.org/latest/cubas-leading-neuroscientist-on-the-global-health-impacts-of-trumps-blockade-escalante-122826/",
-        "published": "2026-12-29T21:24:53Z",
+        "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+        "source": "Economictimes.com",
+        "url": "https://m.economictimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+        "published": "2026-12-30T02:08:06Z",
         "sentiment": "danger"
       },
       {
-        "title": "Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/379f92e23ad816d5",
-        "published": "2026-12-29T21:02:17Z",
-        "sentiment": "watch"
+        "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
+        "published": "2026-12-30T01:32:20Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
@@ -101,7 +101,7 @@
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "red",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
