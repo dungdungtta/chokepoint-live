@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T00:44:24.025Z",
+    "generated_at": "2027-01-01T07:42:43.795Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,56 @@
   "news": {
     "hormuz": [
       {
-        "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
-        "source": "CNA",
-        "url": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941",
-        "published": "2026-12-31T00:19:29Z",
+        "title": "Homeowners Took Apart Old Wooden Pallets and Turned Them Into Hardwood Flooring for Their Kitchen and Living Room",
+        "source": "Homedit.com",
+        "url": "https://www.homedit.com/homeowners-took-apart-old-wooden-pallets-and-turned-them-into-hardwood-flooring-for-their-kitchen-and-living-room/",
+        "published": "2026-12-31T07:39:19Z",
         "sentiment": "watch"
       },
       {
-        "title": "1970 Mercedes-Benz 280SL",
-        "source": "Bringatrailer.com",
-        "url": "https://bringatrailer.com/listing/1970-mercedes-benz-280sl-206/",
-        "published": "2026-12-31T00:10:07Z",
+        "title": "Top 5 Middle East Stories of 2026",
+        "source": "Juancole.com",
+        "url": "https://www.juancole.com/2026/12/middle-east-stories.html",
+        "published": "2026-12-31T05:15:05Z",
         "sentiment": "watch"
       },
       {
-        "title": "Gallery: Striking images from 2026",
-        "source": "RTE",
-        "url": "https://www.rte.ie/news/2026/1231/1603726-gallery-2026-year-in-review/",
-        "published": "2026-12-31T00:00:00Z",
+        "title": "2-Pack 25-Count Neutrogena Hydro Boost Micellar Cleansing & Makeup Remover Wipes w/ Hyaluronic Acid (50 Total) $6.58 w/ S&S + Free Shipping w/ Prime or on $35+ (0 replies)",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20610735-2-pack-25-count-neutrogena-hydro-boost-micellar-cleansing-makeup-remover-wipes-w-hyaluronic-acid-50-total-6-58-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-31T04:32:07Z",
         "sentiment": "watch"
       },
       {
-        "title": "FG urged to scrutinise Chinese takeover of NNPC refineries",
-        "source": "The Punch",
-        "url": "https://punchng.com/fg-urged-to-scrutinise-chinese-takeover-of-nnpc-refineries/",
-        "published": "2026-12-30T23:50:35Z",
+        "title": "Sensex, Nifty open higher; Hindalco jumps nearly 4%",
+        "source": "BusinessLine",
+        "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-hindalco-jumps-nearly-4/article71875261.ece",
+        "published": "2026-12-31T04:10:16Z",
         "sentiment": "watch"
       },
       {
-        "title": "Donald Trump Claims He Has a 'Strong Feeling' Vladimir Putin Wants to 'End the War' With Ukraine After Releasing 1,000 Prisoners",
-        "source": "Radaronline.com",
-        "url": "https://radaronline.com/p/donald-trump-strong-feeling-vladimir-putin-wants-end-war-ukraine/",
-        "published": "2026-12-30T23:35:00Z",
-        "sentiment": "danger"
+        "title": "Brent, WTI set for biggest annual gains since 2021 despite December losses",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/373e51b2aa877b49",
+        "published": "2026-12-31T03:36:01Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+        "published": "2026-12-31T05:39:43Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "China, after being bombed",
+        "source": "Peoplesreview.com.np",
+        "url": "https://peoplesreview.com.np/2026/12/31/china-after-being-bombed/",
+        "published": "2026-12-31T04:20:00Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Exclusive -- National Security Group Touts Trump’s 2026 Foreign Policy Achievements",
         "source": "Breitbart News",
@@ -82,26 +96,12 @@
         "url": "https://www.dailymail.com/news/article-16399735/China-urges-Trump-stop-military-action-Cuba-warns-heading-dangerous-path.html",
         "published": "2026-12-29T14:56:36Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-        "source": "Al Jazeera English",
-        "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
-        "published": "2026-12-29T13:49:17Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Futures Slip As Global Bond Rout Sends 10Y Yield To 5.10% Ahead Of Year's Final Coupon Auction",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
-        "published": "2026-12-29T13:25:24Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "yellow",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
