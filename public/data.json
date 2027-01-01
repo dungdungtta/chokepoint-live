@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T07:42:43.795Z",
+    "generated_at": "2027-01-01T16:08:08.601Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,56 @@
   "news": {
     "hormuz": [
       {
-        "title": "Homeowners Took Apart Old Wooden Pallets and Turned Them Into Hardwood Flooring for Their Kitchen and Living Room",
-        "source": "Homedit.com",
-        "url": "https://www.homedit.com/homeowners-took-apart-old-wooden-pallets-and-turned-them-into-hardwood-flooring-for-their-kitchen-and-living-room/",
-        "published": "2026-12-31T07:39:19Z",
+        "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+        "published": "2026-12-31T16:00:50Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html",
+        "published": "2026-12-31T16:00:00Z",
         "sentiment": "watch"
       },
       {
-        "title": "Top 5 Middle East Stories of 2026",
-        "source": "Juancole.com",
-        "url": "https://www.juancole.com/2026/12/middle-east-stories.html",
-        "published": "2026-12-31T05:15:05Z",
+        "title": "RBI Financial Stability Report flags inflation risks: Will interest rates rise further in 2027? Expert weighs in",
+        "source": "Livemint",
+        "url": "https://www.livemint.com/money/personal-finance/rbi-financial-stability-report-flags-inflation-risks-will-interest-rates-rise-further-in-2027-expert-weighs-in-11798731270751.html",
+        "published": "2026-12-31T15:43:26Z",
         "sentiment": "watch"
       },
       {
-        "title": "2-Pack 25-Count Neutrogena Hydro Boost Micellar Cleansing & Makeup Remover Wipes w/ Hyaluronic Acid (50 Total) $6.58 w/ S&S + Free Shipping w/ Prime or on $35+ (0 replies)",
-        "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20610735-2-pack-25-count-neutrogena-hydro-boost-micellar-cleansing-makeup-remover-wipes-w-hyaluronic-acid-50-total-6-58-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-31T04:32:07Z",
+        "title": "Video of Bridget Achieng Breaking Down after Being Stuck in Turkey Moves Kenyans",
+        "source": "Breaking NEWS in KENYA for Today Right Now & Kenyan News | TUKO",
+        "url": "https://www.tuko.co.ke/entertainment/celebrities/651359-video-bridget-achieng-breaking-stuck-turkey-moves-kenyans/",
+        "published": "2026-12-31T15:36:43Z",
         "sentiment": "watch"
       },
       {
-        "title": "Sensex, Nifty open higher; Hindalco jumps nearly 4%",
-        "source": "BusinessLine",
-        "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-hindalco-jumps-nearly-4/article71875261.ece",
-        "published": "2026-12-31T04:10:16Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Brent, WTI set for biggest annual gains since 2021 despite December losses",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/373e51b2aa877b49",
-        "published": "2026-12-31T03:36:01Z",
+        "title": "Xi Jinping Gives Feel-Good New Year's Speech Celebrating 'Steady and Solid Advances'",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/asia/2026/12/31/xi-jinping-gives-feel-good-new-years-speech-celebrating-steady-and-solid-advances/",
+        "published": "2026-12-31T15:33:14Z",
         "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "What Trump Wants From Cuba",
+        "source": "The Atlantic",
+        "url": "https://www.theatlantic.com/podcasts/2026/12/what-trump-wants-from-cuba/689993/?utm_source=feed",
+        "published": "2026-12-31T13:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Oil Prices Jump 4.5% as Trump Weighs New Iran Strikes",
+        "source": "OilPrice.com",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+        "published": "2026-12-31T07:47:19Z",
+        "sentiment": "danger"
+      },
       {
         "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
         "source": "CNBC",
@@ -82,26 +96,12 @@
         "url": "https://www.breitbart.com/politics/2026/12/30/exclusive-national-security-group-touts-trumps-2026-foreign-policy-achievements/",
         "published": "2026-12-30T14:38:58Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "Great Hemispheric Resource Grab: Is Cuban Cobalt Next On Trump's Radar",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/commodities/great-hemispheric-resource-grab-cuban-cobalt-next-trumps-radar",
-        "published": "2026-12-29T16:10:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "China urges Trump to stop military action in Cuba and warns of heading down 'a dangerous path'",
-        "source": "Dailymail.com",
-        "url": "https://www.dailymail.com/news/article-16399735/China-urges-Trump-stop-military-action-Cuba-warns-heading-dangerous-path.html",
-        "published": "2026-12-29T14:56:36Z",
-        "sentiment": "danger"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "yellow",
+    "hormuz": "amber",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
