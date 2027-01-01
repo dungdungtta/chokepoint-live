@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T19:04:00.906Z",
+    "generated_at": "2027-01-01T00:44:24.025Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,39 +26,39 @@
   "news": {
     "hormuz": [
       {
-        "title": "Verb 4-Piece Limitless Shine Hair Care Kit for $39 + free shipping",
-        "source": "Dealnews.com",
-        "url": "https://www.dealnews.com/Verb-4-Piece-Limitless-Shine-Hair-Care-Kit-for-39-free-shipping/22551427.html",
-        "published": "2026-12-30T18:45:11Z",
+        "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
+        "source": "CNA",
+        "url": "https://www.channelnewsasia.com/business/australian-shares-set-smallest-annual-gain-2014-inflation-rate-hikes-bite-6743941",
+        "published": "2026-12-31T00:19:29Z",
         "sentiment": "watch"
       },
       {
-        "title": "2026 economic year in review",
-        "source": "Rt-english.com",
-        "url": "https://rt-english.com/business/650851-2026-economic-year-review/",
-        "published": "2026-12-30T18:03:40Z",
+        "title": "1970 Mercedes-Benz 280SL",
+        "source": "Bringatrailer.com",
+        "url": "https://bringatrailer.com/listing/1970-mercedes-benz-280sl-206/",
+        "published": "2026-12-31T00:10:07Z",
         "sentiment": "watch"
       },
       {
-        "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
-        "published": "2026-12-30T17:47:13Z",
+        "title": "Gallery: Striking images from 2026",
+        "source": "RTE",
+        "url": "https://www.rte.ie/news/2026/1231/1603726-gallery-2026-year-in-review/",
+        "published": "2026-12-31T00:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "FG urged to scrutinise Chinese takeover of NNPC refineries",
+        "source": "The Punch",
+        "url": "https://punchng.com/fg-urged-to-scrutinise-chinese-takeover-of-nnpc-refineries/",
+        "published": "2026-12-30T23:50:35Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Donald Trump Claims He Has a 'Strong Feeling' Vladimir Putin Wants to 'End the War' With Ukraine After Releasing 1,000 Prisoners",
+        "source": "Radaronline.com",
+        "url": "https://radaronline.com/p/donald-trump-strong-feeling-vladimir-putin-wants-end-war-ukraine/",
+        "published": "2026-12-30T23:35:00Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "U.S. Navy Assesses Threat to Merchant Shipping Near Cuba as ‘Low’",
-        "source": "gcaptain.com",
-        "url": "https://gcaptain.com/u-s-navy-assesses-threat-to-merchant-shipping-near-cuba-as-low/",
-        "published": "2026-12-30T17:24:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Year in Review: How the Strait of Hormuz Became Shipping’s Defining Crisis of 2026",
-        "source": "WWD",
-        "url": "https://wwd.com/sourcing-journal/logistics/year-in-review-strait-of-hormuz-2026-iran-war-disruptions-cargo-1239515186/",
-        "published": "2026-12-30T17:00:00Z",
-        "sentiment": "watch"
       }
     ],
     "taiwan": [
