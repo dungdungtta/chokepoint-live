@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T16:08:08.601Z",
+    "generated_at": "2027-01-01T22:17:59.128Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,49 @@
   "news": {
     "hormuz": [
       {
-        "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
-        "source": "Fox News",
-        "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
-        "published": "2026-12-31T16:00:50Z",
+        "title": "Report: Trump to Decide ‘Within Days’ on Iran Strikes — Tehran Warns Its Forces Are ‘Locked and Loaded’",
+        "source": "Breitbart News",
+        "url": "https://www.breitbart.com/politics/2026/12/31/report-trump-to-decide-within-days-on-iran-strikes-tehran-warns-its-forces-are-locked-and-loaded/",
+        "published": "2026-12-31T22:02:25Z",
         "sentiment": "danger"
       },
       {
-        "title": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html",
-        "published": "2026-12-31T16:00:00Z",
+        "title": "Iran Warns Trump Its Military Is 'Locked and Loaded' and Vows to Unleash Capabilities That Will 'Surprise' Him — as Prez Weighs Fresh Attacks",
+        "source": "Radaronline.com",
+        "url": "https://radaronline.com/p/iran-warns-trump-its-military-is-locked-and-loaded-and-vows-to-unleash-capabilities-that-will-surprise-him-as-prez-weighs-fresh-attacks/",
+        "published": "2026-12-31T21:18:48Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "No One Knows What's Coming",
+        "source": "Stuffwithstuff.com",
+        "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+        "published": "2026-12-31T21:00:27Z",
         "sentiment": "watch"
       },
       {
-        "title": "RBI Financial Stability Report flags inflation risks: Will interest rates rise further in 2027? Expert weighs in",
-        "source": "Livemint",
-        "url": "https://www.livemint.com/money/personal-finance/rbi-financial-stability-report-flags-inflation-risks-will-interest-rates-rise-further-in-2027-expert-weighs-in-11798731270751.html",
-        "published": "2026-12-31T15:43:26Z",
-        "sentiment": "watch"
+        "title": "Why Trump is considering new strikes on Iran",
+        "source": "CNN",
+        "url": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
+        "published": "2026-12-31T19:52:13Z",
+        "sentiment": "danger"
       },
       {
-        "title": "Video of Bridget Achieng Breaking Down after Being Stuck in Turkey Moves Kenyans",
-        "source": "Breaking NEWS in KENYA for Today Right Now & Kenyan News | TUKO",
-        "url": "https://www.tuko.co.ke/entertainment/celebrities/651359-video-bridget-achieng-breaking-stuck-turkey-moves-kenyans/",
-        "published": "2026-12-31T15:36:43Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Xi Jinping Gives Feel-Good New Year's Speech Celebrating 'Steady and Solid Advances'",
-        "source": "Breitbart News",
-        "url": "https://www.breitbart.com/asia/2026/12/31/xi-jinping-gives-feel-good-new-years-speech-celebrating-steady-and-solid-advances/",
-        "published": "2026-12-31T15:33:14Z",
-        "sentiment": "watch"
+        "title": "Iran 'ready for war' as Trump weighs fresh military action",
+        "source": "ABC News (AU)",
+        "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
+        "published": "2026-12-31T19:09:38Z",
+        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "Xi Rings In New Year With Taiwan Reunification Talk As Chip Bill & \"Donroe Doctrine\" Push World Up Escalation Ladder",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/geopolitical/xi-rings-new-year-taiwan-reunification-talk-chip-bill-donroe-doctrine-push-world",
+        "published": "2026-12-31T16:40:00Z",
+        "sentiment": "danger"
+      },
       {
         "title": "What Trump Wants From Cuba",
         "source": "The Atlantic",
@@ -89,19 +96,12 @@
         "url": "https://peoplesreview.com.np/2026/12/31/china-after-being-bombed/",
         "published": "2026-12-31T04:20:00Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "Exclusive -- National Security Group Touts Trump’s 2026 Foreign Policy Achievements",
-        "source": "Breitbart News",
-        "url": "https://www.breitbart.com/politics/2026/12/30/exclusive-national-security-group-touts-trumps-2026-foreign-policy-achievements/",
-        "published": "2026-12-30T14:38:58Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "amber",
+    "hormuz": "red",
     "taiwan": "amber",
     "malacca": "yellow",
     "suez": "amber",
