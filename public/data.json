@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-02T02:51:57.422Z",
+    "generated_at": "2027-01-02T10:07:12.199Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,56 @@
   "news": {
     "hormuz": [
       {
-        "title": "Investors should prepare for uncertainty, not try to predict catastrophe – Christian Carrillo",
-        "source": "New Zealand Herald",
-        "url": "https://www.nzherald.co.nz/business/personal-finance/investment/investors-should-prepare-for-uncertainty-not-try-to-predict-catastrophe-christian-carrillo/premium/GVSVQQE7MRFMHDY4OTX2BLXYHQ/",
-        "published": "2027-01-01T02:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Two Indian seafarers missing after Liberia-flagged oil tanker attacked near Strait of Hormuz: Shipping Minister Sonowal",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/industry/transportation/shipping-/-transport/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/articleshow/137213746.cms",
-        "published": "2027-01-01T01:49:34Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "6.5\" ULG Professional Hair Cutting Scissors (Blue) $6.74 w/ S&S + Free Shipping w/ Prime or on $35+",
+        "title": "33.8-Fl Oz Listerine Total Care Anticavity Mouthwash $4.89 w/ S&S",
         "source": "Slickdeals.net",
-        "url": "https://slickdeals.net/f/20613729-6-5-ulg-professional-hair-cutting-scissors-blue-6-74-w-s-s-free-shipping-w-prime-or-on-35",
-        "published": "2026-12-31T23:14:43Z",
+        "url": "https://slickdeals.net/f/20615097-33-8-fl-oz-listerine-total-care-anticavity-mouthwash-4-89-w-s-s",
+        "published": "2027-01-01T09:19:17Z",
         "sentiment": "watch"
       },
       {
-        "title": "Rubio: No Hostile Nation Will Threaten Americans. Why Trump Hit Cuba",
-        "source": "Thegatewaypundit.com",
-        "url": "https://www.thegatewaypundit.com/2026/12/rubio-no-hostile-nation-will-threaten-americans-why/",
-        "published": "2026-12-31T23:00:10Z",
+        "title": "Trump says he has 'nothing imminent' planned for Iran but warns 'they are misbehaving'",
+        "source": "Dailymail.com",
+        "url": "https://www.dailymail.com/news/article-16405303/Trump-imminent-planned-Iran-warns-misbehaving.html",
+        "published": "2027-01-01T08:45:09Z",
         "sentiment": "danger"
       },
       {
-        "title": "Report: Trump to Decide ‘Within Days’ on Iran Strikes — Tehran Warns Its Forces Are ‘Locked and Loaded’",
-        "source": "Breitbart News",
-        "url": "https://www.breitbart.com/politics/2026/12/31/report-trump-to-decide-within-days-on-iran-strikes-tehran-warns-its-forces-are-locked-and-loaded/",
-        "published": "2026-12-31T22:02:25Z",
-        "sentiment": "danger"
+        "title": "Hotel Booking Platforms Reshape Price Competition in Saudi Market",
+        "source": "Aawsat.com",
+        "url": "https://english.aawsat.com/business/5359117-hotel-booking-platforms-reshape-price-competition-saudi-market",
+        "published": "2027-01-01T08:30:44Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Select Accounts: 32-Oz Sports Research Organic Coconut MCT Oil $15.76 & More w/ S&S + Free Shipping w/ Prime or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20614890-select-accounts-32-oz-sports-research-organic-coconut-mct-oil-15-76-more-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2027-01-01T08:04:41Z",
+        "sentiment": "watch"
       }
     ],
     "taiwan": [
+      {
+        "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+        "source": "Fox News",
+        "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+        "published": "2027-01-01T10:00:05Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
+        "source": "Abcnews.com",
+        "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
+        "published": "2027-01-01T08:27:36Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "About those Cuban drones...",
+        "source": "Americanthinker.com",
+        "url": "https://www.americanthinker.com/blog/2027/01/about-those-cuban-drones/",
+        "published": "2027-01-01T05:00:00Z",
+        "sentiment": "watch"
+      },
       {
         "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
         "source": "Al Jazeera English",
@@ -75,34 +89,13 @@
         "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-jan-3-2027/",
         "published": "2026-12-31T23:29:08Z",
         "sentiment": "watch"
-      },
-      {
-        "title": "2026 Greatest Hits: The Most Popular Articles Of The Past Year And A Look Ahead",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/markets/2026-greatest-hits-most-popular-articles-past-year-and-look-ahead",
-        "published": "2026-12-31T23:20:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Xi Rings In New Year With Taiwan Reunification Talk As Chip Bill & \"Donroe Doctrine\" Push World Up Escalation Ladder",
-        "source": "Zerohedge.com",
-        "url": "https://www.zerohedge.com/geopolitical/xi-rings-new-year-taiwan-reunification-talk-chip-bill-donroe-doctrine-push-world",
-        "published": "2026-12-31T16:40:00Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "What Trump Wants From Cuba",
-        "source": "The Atlantic",
-        "url": "https://www.theatlantic.com/podcasts/2026/12/what-trump-wants-from-cuba/689993/?utm_source=feed",
-        "published": "2026-12-31T13:00:00Z",
-        "sentiment": "watch"
       }
     ],
     "malacca": []
   },
   "zones": {
-    "hormuz": "red",
-    "taiwan": "amber",
+    "hormuz": "amber",
+    "taiwan": "yellow",
     "malacca": "yellow",
     "suez": "amber",
     "panama": "yellow",
