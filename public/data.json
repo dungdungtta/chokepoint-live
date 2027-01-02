@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T22:17:59.128Z",
+    "generated_at": "2027-01-02T02:51:57.422Z",
     "source": "direct",
     "ttl_seconds": 900
   },
@@ -26,42 +26,63 @@
   "news": {
     "hormuz": [
       {
+        "title": "Investors should prepare for uncertainty, not try to predict catastrophe – Christian Carrillo",
+        "source": "New Zealand Herald",
+        "url": "https://www.nzherald.co.nz/business/personal-finance/investment/investors-should-prepare-for-uncertainty-not-try-to-predict-catastrophe-christian-carrillo/premium/GVSVQQE7MRFMHDY4OTX2BLXYHQ/",
+        "published": "2027-01-01T02:00:00Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Two Indian seafarers missing after Liberia-flagged oil tanker attacked near Strait of Hormuz: Shipping Minister Sonowal",
+        "source": "Economictimes.com",
+        "url": "https://m.economictimes.com/industry/transportation/shipping-/-transport/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/articleshow/137213746.cms",
+        "published": "2027-01-01T01:49:34Z",
+        "sentiment": "danger"
+      },
+      {
+        "title": "6.5\" ULG Professional Hair Cutting Scissors (Blue) $6.74 w/ S&S + Free Shipping w/ Prime or on $35+",
+        "source": "Slickdeals.net",
+        "url": "https://slickdeals.net/f/20613729-6-5-ulg-professional-hair-cutting-scissors-blue-6-74-w-s-s-free-shipping-w-prime-or-on-35",
+        "published": "2026-12-31T23:14:43Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "Rubio: No Hostile Nation Will Threaten Americans. Why Trump Hit Cuba",
+        "source": "Thegatewaypundit.com",
+        "url": "https://www.thegatewaypundit.com/2026/12/rubio-no-hostile-nation-will-threaten-americans-why/",
+        "published": "2026-12-31T23:00:10Z",
+        "sentiment": "danger"
+      },
+      {
         "title": "Report: Trump to Decide ‘Within Days’ on Iran Strikes — Tehran Warns Its Forces Are ‘Locked and Loaded’",
         "source": "Breitbart News",
         "url": "https://www.breitbart.com/politics/2026/12/31/report-trump-to-decide-within-days-on-iran-strikes-tehran-warns-its-forces-are-locked-and-loaded/",
         "published": "2026-12-31T22:02:25Z",
         "sentiment": "danger"
-      },
-      {
-        "title": "Iran Warns Trump Its Military Is 'Locked and Loaded' and Vows to Unleash Capabilities That Will 'Surprise' Him — as Prez Weighs Fresh Attacks",
-        "source": "Radaronline.com",
-        "url": "https://radaronline.com/p/iran-warns-trump-its-military-is-locked-and-loaded-and-vows-to-unleash-capabilities-that-will-surprise-him-as-prez-weighs-fresh-attacks/",
-        "published": "2026-12-31T21:18:48Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "No One Knows What's Coming",
-        "source": "Stuffwithstuff.com",
-        "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
-        "published": "2026-12-31T21:00:27Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Why Trump is considering new strikes on Iran",
-        "source": "CNN",
-        "url": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
-        "published": "2026-12-31T19:52:13Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "Iran 'ready for war' as Trump weighs fresh military action",
-        "source": "ABC News (AU)",
-        "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
-        "published": "2026-12-31T19:09:38Z",
-        "sentiment": "danger"
       }
     ],
     "taiwan": [
+      {
+        "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+        "source": "Al Jazeera English",
+        "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
+        "published": "2026-12-31T23:47:25Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "This week on \"Sunday Morning\" (Jan. 3)",
+        "source": "CBS News",
+        "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-jan-3-2027/",
+        "published": "2026-12-31T23:29:08Z",
+        "sentiment": "watch"
+      },
+      {
+        "title": "2026 Greatest Hits: The Most Popular Articles Of The Past Year And A Look Ahead",
+        "source": "Zerohedge.com",
+        "url": "https://www.zerohedge.com/markets/2026-greatest-hits-most-popular-articles-past-year-and-look-ahead",
+        "published": "2026-12-31T23:20:00Z",
+        "sentiment": "watch"
+      },
       {
         "title": "Xi Rings In New Year With Taiwan Reunification Talk As Chip Bill & \"Donroe Doctrine\" Push World Up Escalation Ladder",
         "source": "Zerohedge.com",
@@ -74,27 +95,6 @@
         "source": "The Atlantic",
         "url": "https://www.theatlantic.com/podcasts/2026/12/what-trump-wants-from-cuba/689993/?utm_source=feed",
         "published": "2026-12-31T13:00:00Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "Oil Prices Jump 4.5% as Trump Weighs New Iran Strikes",
-        "source": "OilPrice.com",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
-        "published": "2026-12-31T07:47:19Z",
-        "sentiment": "danger"
-      },
-      {
-        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-        "published": "2026-12-31T05:39:43Z",
-        "sentiment": "watch"
-      },
-      {
-        "title": "China, after being bombed",
-        "source": "Peoplesreview.com.np",
-        "url": "https://peoplesreview.com.np/2026/12/31/china-after-being-bombed/",
-        "published": "2026-12-31T04:20:00Z",
         "sentiment": "watch"
       }
     ],
